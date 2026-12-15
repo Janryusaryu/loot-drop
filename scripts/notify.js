@@ -24,7 +24,9 @@ function message(want,p){
  // Nothing new: remind people what's still worth grabbing, best first.
  const best=(a,b)=>!!b.top-!!a.top||(Date.parse(a.ends)||9e15)-(Date.parse(b.ends)||9e15);
  const pick=g=>want.includes(g)?items.filter(i=>fits(i,p)&&group(i)===g).sort(best):[];
- const free=pick('free'),cheap=pick('cheap'),cash=pick('money'),more=l=>l.length>1?` + ${l.length-1} more`:'';
+ // Rotate through the best few each day, so the reminder isn't the same game every time.
+ const day=Math.floor(now/864e5),spin=l=>{const t=l.slice(0,5);if(!t.length)return l;const k=day%t.length;return[t[k],...l.filter(i=>i!==t[k])]};
+ const free=spin(pick('free')),cheap=spin(pick('cheap')),cash=spin(pick('money')),more=l=>l.length>1?` + ${l.length-1} more`:'';
  const bits=[free.length&&`Don’t forget to claim ${free[0].name}${more(free)}.`,cheap.length&&`Still cheap: ${name(cheap[0])}${more(cheap)}.`,cash.length&&`Game money still live: ${cash[0].game}${more(cash)}.`].filter(Boolean);
  return{title:'No new deals in Loot Drop today',body:bits.length?bits.join(' '):'Older deals are still in the app.'};
 }
