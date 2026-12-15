@@ -20,9 +20,13 @@ const few=(l,f=name)=>l.slice(0,3).map(f).join(', ')+(l.length>3?` + ${l.length-
 // Always says whether anything is new, so people know if it's worth opening.
 function message(want,p){
  const mine=fresh.filter(i=>fits(i,p)&&want.includes(group(i)));
- if(mine.length)return{title:`${mine.length} new deal${mine.length>1?'s':''} in Loot Drop`,body:(want.includes('free')&&!mine.some(i=>group(i)==='free')?'No new free games, but: ':'')+few(mine)};
- const still=want.includes('free')?items.filter(i=>fits(i,p)&&group(i)==='free'):[];
- return{title:'Nothing new in Loot Drop today',body:still.length?`No new free games, but ${still.length} still free to claim: `+few(still,i=>i.name):'Older deals are still in the app.'};
+ if(mine.length)return{title:`${mine.length} new deal${mine.length>1?'s':''} in Loot Drop`,body:(want.includes('free')&&!mine.some(i=>group(i)==='free')?'No new free games today, but: ':'')+few(mine)};
+ // Nothing new: remind people what's still worth grabbing, best first.
+ const best=(a,b)=>!!b.top-!!a.top||(Date.parse(a.ends)||9e15)-(Date.parse(b.ends)||9e15);
+ const pick=g=>want.includes(g)?items.filter(i=>fits(i,p)&&group(i)===g).sort(best):[];
+ const free=pick('free'),cheap=pick('cheap'),cash=pick('money'),more=l=>l.length>1?` + ${l.length-1} more`:'';
+ const bits=[free.length&&`Don’t forget to claim ${free[0].name}${more(free)}.`,cheap.length&&`Still cheap: ${name(cheap[0])}${more(cheap)}.`,cash.length&&`Game money still live: ${cash[0].game}${more(cash)}.`].filter(Boolean);
+ return{title:'No new deals in Loot Drop today',body:bits.length?bits.join(' '):'Older deals are still in the app.'};
 }
 const KEYS=['free','cheap','money'];
 // Every mix of picks except "none". A missing tag counts as picked.
