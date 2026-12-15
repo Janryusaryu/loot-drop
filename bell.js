@@ -24,10 +24,13 @@ async function open(){
  let o;try{o=await ready}catch(e){return show('Nearly ready',e==='setup'?'<p>Notifications aren’t switched on yet. Check back soon.</p>':'<p>Couldn’t load notifications. Check your signal and tap the bell again.</p>')}
  if(!o.Notifications.isPushSupported())return show('Not on this browser','<p>Try Chrome on Android, or update your iPhone to iOS 16.4 or newer.</p>');
  const tags=o.User.getTags()||{};
- if(on())return show('Notifications','<p>You’re set up ✓ One message a day, just after 5pm. Choose what it tells you about:</p>'+picker(tags)+'<div class="row act"><button class="btn" data-save>Save</button><button class="got" data-off>Turn off</button></div>');
- show('Get a daily message','<p>One message a day, just after 5pm, saying what’s new. Choose what you want:</p>'+picker(tags)+'<div class="row act"><button class="btn" data-on>Turn on</button></div>');
+ if(on())return show('Notifications','<p>You’re set up ✓ One message a day, just after 5pm. Choose what it tells you about:</p>'+picker(tags)+'<p>Platform: the one you picked on the main page.</p>'+'<div class="row act"><button class="btn" data-save>Save</button><button class="got" data-off>Turn off</button></div>');
+ show('Get a daily message','<p>One message a day, just after 5pm, saying what’s new. Choose what you want:</p>'+picker(tags)+'<p>It follows the platform you picked on the main page.</p>'+'<div class="row act"><button class="btn" data-on>Turn on</button></div>');
 }
-const chosen=()=>Object.fromEntries(PICKS.map(([k])=>[k,d.querySelector(`[data-k="${k}"]`)?.checked?'1':'0']));
+/* The platform comes from the app's PC / PlayStation / ... chips. */
+const plat=()=>{try{return localStorage.getItem('lootPlat')||'all'}catch(e){return 'all'}};
+const chosen=()=>({...Object.fromEntries(PICKS.map(([k])=>[k,d.querySelector(`[data-k="${k}"]`)?.checked?'1':'0'])),plat:plat()});
+window.lootPlat=p=>{if(on())os.User.addTag('plat',p||'all')};
 async function turnOn(b){const t=chosen();b.textContent='Turning on…';
  try{/* Ask straight after the tap: phones only allow it then. */
   if(!os.Notifications.permission)await os.Notifications.requestPermission();

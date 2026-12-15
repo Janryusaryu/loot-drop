@@ -197,7 +197,7 @@ function sheet(){const i=items.find(x=>idOf(x)===open);if(!i)return;const w=when
 $('cats').innerHTML=CATS.map(([k,n,g])=>`<button class="cat" data-cat="${k}" aria-pressed="${k==='all'}">${ic(g)}${n}</button>`).join('');
 const go=c=>{cat=c;game='';render()};
 $('cats').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.cat)};
-$('plats').onclick=e=>{const b=e.target.closest('button');if(!b)return;plat=b.dataset.p;try{localStorage.setItem('lootPlat',plat)}catch(x){}game='';render()};
+$('plats').onclick=e=>{const b=e.target.closest('button');if(!b)return;plat=b.dataset.p;try{localStorage.setItem('lootPlat',plat)}catch(x){}window.lootPlat?.(plat);game='';render()};
 $('tools').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('hide' in b.dataset)hide=!hide;else game=game===b.dataset.g?'':b.dataset.g;render()};
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
 const slide=(r,d)=>r.scrollBy({left:d*r.clientWidth*.8,behavior:calm.matches?'auto':'smooth'});

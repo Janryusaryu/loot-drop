@@ -10,31 +10,35 @@ let before=[];try{before=list(execFileSync('git',['show',`${process.env.BEFORE||
 const old=new Set(before.filter(i=>!(Date.parse(i.starts)>now-864e5)).map(i=>i.id));
 const items=list(fs.readFileSync('deals.json','utf8')).filter(live);
 const fresh=items.filter(i=>!old.has(i.id)).sort((a,b)=>(b.kind==='free')-(a.kind==='free')||!!b.top-!!a.top);
+// Game money with no platform suits everyone. Games with no platform are PC.
+const PLATS=['all','pc','ps','xbox','switch','mobile'];
+const fits=(i,p)=>p==='all'||i.cat==='money'&&!i.platform||(i.platform||'pc')===p;
 const group=i=>i.cat==='money'?'money':i.kind==='free'?'free':'cheap';
 const name=i=>(i.cat==='money'?`${i.game}: ${i.name}`:i.name)+(i.kind==='free'?' (free)':i.price?` (${i.price})`:'');
 const few=(l,f=name)=>l.slice(0,3).map(f).join(', ')+(l.length>3?` + ${l.length-3} more`:'');
 
 // Always says whether anything is new, so people know if it's worth opening.
-function message(want){
- const mine=fresh.filter(i=>want.includes(group(i)));
+function message(want,p){
+ const mine=fresh.filter(i=>fits(i,p)&&want.includes(group(i)));
  if(mine.length)return{title:`${mine.length} new deal${mine.length>1?'s':''} in Loot Drop`,body:(want.includes('free')&&!mine.some(i=>group(i)==='free')?'No new free games, but: ':'')+few(mine)};
- const still=want.includes('free')?items.filter(i=>group(i)==='free'):[];
+ const still=want.includes('free')?items.filter(i=>fits(i,p)&&group(i)==='free'):[];
  return{title:'Nothing new in Loot Drop today',body:still.length?`No new free games, but ${still.length} still free to claim: `+few(still,i=>i.name):'Older deals are still in the app.'};
 }
 const KEYS=['free','cheap','money'];
 // Every mix of picks except "none". A missing tag counts as picked.
-const mixes=test?[null]:[1,2,3,4,5,6,7].map(n=>KEYS.filter((k,b)=>n&1<<b));
-const filters=want=>KEYS.flatMap((k,n)=>[...(n?[{operator:'AND'}]:[]),{field:'tag',key:k,relation:want.includes(k)?'!=':'=',value:'0'}]);
+const mixes=test?[null]:[1,2,3,4,5,6,7].flatMap(n=>PLATS.map(p=>[KEYS.filter((k,b)=>n&1<<b),p]));
+const filters=(want,p)=>[...KEYS.flatMap(k=>[{field:'tag',key:k,relation:want.includes(k)?'!=':'=',value:'0'},{operator:'AND'}]),{field:'tag',key:'plat',relation:'=',value:p}];
 
 (async()=>{
  const app_id=JSON.parse(fs.readFileSync('config.json','utf8')).oneSignalAppId,key=(process.env.ONESIGNAL_API_KEY||'').trim();
  if(!dry&&(!app_id||!key)){console.log('OneSignal is not set up yet.');process.exit(test?1:0)}
  let bad=0;
- for(const want of mixes){
-  const m=want?message(want):{title:'Loot Drop',body:'Test worked! You will get new deals here.'};
+ for(const mix of mixes){
+  const [want,p]=mix||[];
+  const m=want?message(want,p):{title:'Loot Drop',body:'Test worked! You will get new deals here.'};
   const body={app_id,target_channel:'push',headings:{en:m.title},contents:{en:m.body},url:site,chrome_web_icon:site+'icons/icon-192.png',ttl:43200,
-   ...(want?{filters:filters(want)}:{included_segments:['Total Subscriptions']})};
-  const who=want?want.join('+'):'everyone';
+   ...(want?{filters:filters(want,p)}:{included_segments:['Total Subscriptions']})};
+  const who=want?want.join('+')+' on '+p:'everyone';
   if(dry){console.log(who,'|',m.title,'|',m.body);continue}
   try{const r=await fetch('https://api.onesignal.com/notifications?c=push',{method:'POST',headers:{Authorization:'Key '+key,'Content-Type':'application/json'},body:JSON.stringify(body)});
    const j=await r.json().catch(()=>({}));
