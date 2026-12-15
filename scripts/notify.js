@@ -37,13 +37,13 @@ const filters=(want,p)=>[...KEYS.flatMap(k=>[{field:'tag',key:k,relation:want.in
   const [want,p]=mix||[];
   const m=want?message(want,p):{title:'Loot Drop',body:'Test worked! You will get new deals here.'};
   const body={app_id,target_channel:'push',headings:{en:m.title},contents:{en:m.body},url:site,chrome_web_icon:site+'icons/icon-192.png',ttl:43200,
-   ...(want?{filters:filters(want,p)}:{included_segments:['Total Subscriptions']})};
+   ...(want?{filters:filters(want,p)}:{filters:[{field:'tag',key:'plat',relation:'exists'}]})};
   const who=want?want.join('+')+' on '+p:'everyone';
   if(dry){console.log(who,'|',m.title,'|',m.body);continue}
   try{const r=await fetch('https://api.onesignal.com/notifications?c=push',{method:'POST',headers:{Authorization:'Key '+key,'Content-Type':'application/json'},body:JSON.stringify(body)});
    const j=await r.json().catch(()=>({}));
    if(!r.ok){bad++;console.log(`${who}: failed (${r.status}) ${JSON.stringify(j.errors||'')}`)}
-   else console.log(`${who}: ${j.id?'sent':'nobody with these picks'}`)}
+   else console.log(`${who}: ${j.id?'sent':'nobody with these picks'}`+(j.errors&&!j.id?' '+JSON.stringify(j.errors):''))}
   catch(e){bad++;console.log(`${who}: failed (${e.message})`)}
  }
  if(bad)process.exit(1);
