@@ -11,7 +11,9 @@ let os=null;
 const ready=new Promise(async(ok,no)=>{try{
  const id=(await (await fetch('config.json',{cache:'no-cache'})).json()).oneSignalAppId;if(!id)return no('setup');
  window.OneSignalDeferred=window.OneSignalDeferred||[];
- OneSignalDeferred.push(async o=>{try{await o.init({appId:id,serviceWorkerPath:'push/OneSignalSDKWorker.js',serviceWorkerParam:{scope:location.pathname.replace(/[^/]*$/,'')+'push/'}});os=o;ok(o)}catch(e){no(e)}});
+ /* OneSignal reads the worker path from the site root, so it must include /loot-drop/. */
+ const dir=location.pathname.replace(/[^/]*$/,'');
+ OneSignalDeferred.push(async o=>{try{await o.init({appId:id,serviceWorkerPath:dir.slice(1)+'push/OneSignalSDKWorker.js',serviceWorkerParam:{scope:dir+'push/'}});os=o;ok(o)}catch(e){no(e)}});
  const s=document.createElement('script');s.src='https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';s.defer=true;s.onerror=()=>no('load');document.head.appendChild(s);
 }catch(e){no(e)}});
 ready.catch(()=>{});
