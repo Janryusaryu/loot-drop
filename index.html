@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Free and dirt-cheap games and game money, refreshed daily.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffb703">
+<meta name="apple-mobile-web-app-title" content="Loot Drop">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<title>Loot Drop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8ec,#15120e);--ink:light-dark(#1d1a16,#f7efe0);--soft:light-dark(#6b6257,#b5a993);--card:light-dark(#fff,#221d17);--line:light-dark(#eadfcc,#3a3127);--gold:#ffb703;--gink:#2a1d00;--teal:light-dark(#00796b,#3ddbc8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip;--gut:max(16px,calc((100vw - 1180px)/2))}
+button{font:inherit;color:inherit}
+h1,h2,h3,p{margin:0}
+[hidden]{display:none!important}
+.top{background:var(--gold);color:var(--gink);padding:calc(18px + env(safe-area-inset-top,0px)) var(--gut) 20px}
+.bell{margin-left:auto;flex:none;width:48px;height:48px;border:0;border-radius:50%;background:var(--gink);color:var(--gold);display:grid;place-items:center;cursor:pointer}.bell svg{width:24px;height:24px}
+.box{width:100%;height:96px;font:14px ui-monospace,monospace;border:2px solid var(--line);border-radius:12px;padding:10px;background:var(--bg);color:var(--ink);resize:none}
+.in ol{margin:0;padding-left:22px}.in .act .btn{border:0}
+.hero{display:flex;gap:16px;align-items:center}
+.chest{width:84px;height:auto;flex:none}
+h1{font:400 clamp(30px,8vw,44px)/1.05 Bungee,Outfit,sans-serif}
+.sub{font-weight:600;line-height:1.3;margin-top:2px}.chk{font-size:14px;margin-top:4px}
+.cats{background:var(--gold);color:var(--gink);padding-bottom:16px}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);padding:4px var(--gut) 10px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{flex:none;scroll-snap-align:start}
+.cat{display:grid;justify-items:center;align-content:center;gap:4px;width:92px;height:84px;border:0;border-radius:16px;background:rgba(42,29,0,.1);font-weight:800;font-size:14px;line-height:1.1;cursor:pointer}
+.cat svg{width:30px;height:30px}
+.cat[aria-pressed=true]{background:var(--gink);color:var(--gold)}
+.tools{padding:14px var(--gut) 0;display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-weight:600;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}.top :focus-visible,.cats :focus-visible{outline-color:var(--gink)}
+.shelf{padding-top:22px}
+.hd{display:flex;align-items:center;gap:8px;padding:0 var(--gut) 8px}
+.hd h2{font:400 clamp(20px,5.5vw,26px)/1.1 Bungee,Outfit,sans-serif;flex:1}
+.hd small{display:block;font:600 14px/1.3 Outfit,sans-serif;color:var(--soft);margin-top:3px}
+.all{border:0;background:none;font-weight:800;min-height:44px;padding:0 4px;color:var(--teal);cursor:pointer;white-space:nowrap}
+.nav{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--card);cursor:pointer;display:none;place-items:center}
+.nav svg{width:18px;height:18px}
+@media(hover:hover) and (min-width:640px){.nav{display:grid}}
+.tile{position:relative;width:clamp(148px,41vw,188px);padding:0;border:0;background:none;text-align:start;cursor:pointer;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start}
+.art{position:relative;display:block;aspect-ratio:3/4;border-radius:16px;overflow:hidden;box-shadow:0 3px 0 var(--line)}
+.art svg,.art img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}
+.tag{position:absolute;left:8px;bottom:8px;border-radius:9px;padding:5px 10px;font:400 17px/1.1 Bungee,sans-serif;background:var(--gold);color:var(--gink);max-width:calc(100% - 16px)}
+.tag.cheap{background:#00796b;color:#fff}
+.store{display:inline-block;font-size:13px;line-height:1.4;font-weight:800;padding:2px 9px;border-radius:999px;color:#fff;white-space:nowrap}
+.art .store{position:absolute;left:8px;top:8px;max-width:calc(100% - 16px);overflow:hidden;text-overflow:ellipsis}
+.nm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:800;line-height:1.2;margin-top:10px}
+.wh{display:block;font-size:14px;font-weight:600;color:var(--soft);margin-top:2px}
+.soon{color:light-dark(#b93419,#ff8a70)!important}
+.done .art svg,.done .art img{opacity:.35}
+.tick{position:absolute;right:8px;bottom:8px;background:#00695c;color:#fff;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;font-weight:800}
+.feat{width:min(86vw,560px);position:relative}
+.feat .art{aspect-ratio:16/10}
+.feat .art::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(20,14,4,.88))}
+.feat .cap{position:absolute;left:16px;right:16px;bottom:14px;z-index:1;color:#fff;display:grid;gap:4px;justify-items:start}
+.feat .cap b{font-size:clamp(20px,5.6vw,28px);line-height:1.1;font-weight:800}
+.feat .cap .tag{position:static}.feat .cap i{font-style:normal;font-weight:600;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:20px 14px;padding:4px var(--gut) 0}
+.grid .tile{width:100%}
+.empty{text-align:center;color:var(--soft);padding:48px 16px}
+main{padding-bottom:28px;min-height:50vh}
+footer{color:var(--soft);font-size:14px;padding:18px var(--gut) 32px;border-top:2px solid var(--line)}footer p+p{margin-top:6px}footer a{color:inherit;font-weight:600}
+dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:90dvh;border-radius:24px 24px 0 0;background:var(--card);color:var(--ink);overflow-y:auto}
+dialog::backdrop{background:rgba(20,14,4,.6)}
+@media(min-width:640px){dialog{margin:auto;border-radius:24px}}
+dialog .art{aspect-ratio:16/9;border-radius:0;box-shadow:none}
+.x{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:0;background:var(--gink);color:#fff;cursor:pointer;display:grid;place-items:center;z-index:2}.x svg{width:18px;height:18px}
+.in{padding:16px 18px max(20px,env(safe-area-inset-bottom,0px));display:grid;gap:10px}
+.row{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.in h2{font-size:24px;line-height:1.15;font-weight:800}
+.big{font:400 24px/1.1 Bungee,sans-serif}.big s{font:600 16px Outfit,sans-serif;color:var(--soft);margin-left:6px}
+.btn,.got,.copy{font-weight:800;min-height:48px;padding:0 20px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
+.btn{background:var(--gold);color:var(--gink);border:0}.act>*{flex:1 1 140px}
+.got,.copy{background:transparent;border:2px solid var(--line)}.copy{min-height:44px;padding:0 12px;font-size:14px}
+.got[aria-pressed=true]{border-color:var(--teal);color:var(--teal)}
+.codes{list-style:none;margin:0;padding:0}
+.codes li{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.codes li>div{flex:1 1 150px}
+.codes b{display:block;font:700 16px ui-monospace,monospace;overflow-wrap:anywhere;user-select:all}
+.codes span{font-size:14px;color:var(--soft)}
+.codes em{font-style:normal}
+.ty{display:inline-block;font:800 13px/1.3 Outfit,sans-serif;padding:3px 9px;border-radius:7px;white-space:nowrap}
+.codes .ty{color:inherit;font-size:13px;margin-bottom:3px}
+.codes .ty.livestream,.ty.livestream{background:#b3261e;color:#fff}.codes .ty.new,.ty.new{background:var(--gold);color:var(--gink)}.codes .ty.event,.ty.event{background:#5b3fd6;color:#fff}.codes .ty.starter,.ty.starter{background:#00695c;color:#fff}.codes .ty.older,.ty.older{background:var(--line);color:var(--ink)}
+.key{display:grid;gap:8px;margin:4px 0 0;padding:14px 16px;border:2px solid var(--line);border-radius:18px;background:var(--card)}
+.key div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px;align-items:center;font-size:15px}.key .ty{justify-self:start}
+
+.key{border:0;padding:0;background:none}
+.codes a{color:inherit}
+</style>
+</head>
+<body>
+<header class="top"><div class="hero"><svg class="chest" viewBox="0 0 160 140" role="img" aria-label="Loot Drop logo: a treasure chest"><ellipse cx="80" cy="132" rx="62" ry="7" fill="#2a1d00" opacity=".25"/><rect x="18" y="66" width="124" height="62" rx="10" fill="#8a4b14"/><rect x="18" y="66" width="124" height="14" fill="#6b3a0f"/><rect x="30" y="66" width="12" height="62" fill="#2a1d00" opacity=".85"/><rect x="118" y="66" width="12" height="62" fill="#2a1d00" opacity=".85"/><path d="M14 66 Q80 24 146 66 Z" fill="#a85d1c"/><path d="M14 66 Q80 24 146 66" fill="none" stroke="#2a1d00" stroke-width="5" opacity=".85"/><rect x="66" y="74" width="28" height="30" rx="6" fill="#2a1d00"/><rect x="71" y="79" width="18" height="20" rx="4" fill="#ffb703"/><circle cx="80" cy="87" r="3.5" fill="#2a1d00"/><rect x="78.5" y="88" width="3" height="7" fill="#2a1d00"/></svg><div><h1>Loot Drop</h1><p class="sub">Free and dirt-cheap games and game money</p><p class="chk" id="chk">Loading today’s loot…</p></div><button class="bell" id="bell" aria-label="Notifications"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a2 2 0 0 0-2 2v.6A6.500 6.500 0 0 0 5.500 11v5L3 18.500V20h18v-1.500L18.500 16v-5A6.500 6.500 0 0 0 14 4.600V4a2 2 0 0 0-2-2zM9.500 21a2.500 2.500 0 0 0 5 0z"/></svg></button></div></header>
+<nav class="cats" aria-label="Categories"><div class="rail" id="cats"></div></nav>
+<div class="tools" id="tools"></div>
+<main id="list"><p class="empty">Opening the chest…</p></main>
+<footer><p><b>About:</b> Loot Drop is a personal project I made for my family, close friends and me. It isn’t built for everyone. Deals refresh daily, but the app itself only changes as and when I get to it.</p><p><b>Notifications</b> are only for family and friends. If you don’t know me, please don’t send me your code. Use the daily reminder in the bell instead.</p><p>Ideas are welcome: leave one in <a href="https://github.com/janryusaryu/loot-drop/issues">Suggestions on GitHub</a>.</p><p><b>Stay safe:</b> “free V-Bucks” or “free Robux” generators are scams. Never give your password to get a deal.</p><p>Refreshed every day just after 5pm UK time. Pictures are Loot Drop’s own drawings, not official game art.</p></footer>
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+<dialog id="bd" aria-labelledby="bt"></dialog>
+<script>
+{
+const $=i=>document.getElementById(i);
+const COL={steam:'#1b2838',epic:'#2f2f2f',gog:'#7b2bd1',prime:'#0a6ea6',amazon:'#0a6ea6',humble:'#b32020',fanatical:'#a84600',fortnite:'#5b3fd6',roblox:'#b3261e',genshin:'#2c6e8f',honkai:'#4a3a9c',zenless:'#3d3d3d',wuthering:'#1f5f5b',silver:'#4d5663'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>typeof u==='string'&&u.startsWith('https://')?u:'';
+const P=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`,C=(x,y,r,f,e='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${e}/>`,R=(x,y,w,h,f,r=0,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${e}/>`;
+const stars=(f='#fff')=>[[30,40],[80,90],[130,30],[190,70],[250,35],[275,110],[50,140],[225,135]].map(([x,y],k)=>C(x,y,k%3+1.5,f)).join('');
+/* Original scenes, 300x400. The subject sits between y=110 and y=290 so wide crops keep it. */
+const ART={
+ship:['#f08a4b','#ffd08a',()=>C(215,150,42,'#fff1c9')+P('M0 250Q75 235 150 250T300 250V400H0Z','#1f5c73')+P('M70 238H232L206 282H98Z','#4a2a16')+P('M70 238H232L228 248H74Z','#7a4a26')+R(146,112,7,128,'#3a2010')+P('M142 124Q92 170 98 222H142Z','#fbead0')+P('M157 124Q222 168 216 222H157Z','#e6cda6')+P('M153 112h34l-9 9 9 9h-34Z','#b3261e')+P('M0 284Q50 270 100 284T200 284T300 284V400H0Z','#17465a')+P('M0 326Q50 312 100 326T200 326T300 326V400H0Z','#0f3343')],
+dino:['#f6b34d','#fbe3a0',()=>C(80,140,36,'#fff6d6')+P('M0 260L60 190L120 250L190 170L300 260V400H0Z','#c9853b')+P('M0 280Q150 250 300 280V400H0Z','#4c7a3a')+P('M84 300Q96 232 150 226Q184 222 190 176Q192 138 232 138Q270 140 272 162Q270 172 238 174Q226 178 224 214Q220 262 196 276L198 322H176L170 284H146L140 322H118L116 286Q86 290 30 322Q52 292 84 300Z','#264a35')+C(240,152,4,'#ffd54a')+P('M0 322Q150 300 300 322V400H0Z','#335a2a')],
+road:['#5cc4c9','#fbe9b8',()=>C(230,130,30,'#fff8dc')+P('M0 240L70 180L130 230L210 160L300 235V400H0Z','#d98a4e')+P('M0 258Q150 240 300 258V400H0Z','#eab766')+P('M120 400L146 250H158L230 400Z','#8a6a4a')+R(78,206,120,62,'#f3efe0',14)+R(78,238,120,30,'#d6452a',6)+R(90,216,36,20,'#2c5566',5)+R(134,216,26,20,'#2c5566',5)+R(168,216,26,20,'#2c5566',5)+R(92,196,70,8,'#6b3a0f',3)+C(106,270,15,'#26221c')+C(106,270,6,'#cfc6b4')+C(172,270,15,'#26221c')+C(172,270,6,'#cfc6b4')],
+space:['#1b1d4a','#7a2f55',()=>stars()+C(210,150,58,'#c45a3a')+P('M158 176A58 58 0 0 0 262 176Q210 196 158 176Z','#8f3a2a')+P('M120 250L150 120L180 250Z','#cfd6de')+P('M150 120L180 250H150Z','#8f99a8')+C(150,186,13,'#ffb703')+P('M120 220L84 268H122ZM180 220L216 268H178Z','#5b6675')+P('M132 252H168L150 316Z','#ff8a3d')+P('M0 330L70 296L150 330L230 290L300 326V400H0Z','#2b1430')],
+monster:['#3a0f1e','#a3262a',()=>C(150,130,60,'#d9483b','opacity=".55"')+P('M60 320Q50 170 100 140L92 96L124 128Q150 118 176 128L208 96L200 140Q250 170 240 320Z','#1a0a12')+P('M104 182L138 198L106 206ZM196 182L162 198L194 206Z','#ffd54a')+P('M108 232Q150 266 192 232L184 254L172 244L162 262L150 248L138 262L128 244L116 254Z','#f7efe0')+P('M0 320Q150 296 300 320V400H0Z','#12060c')],
+towers:['#8fb7c9','#f4d9b0',()=>R(30,150,56,250,'#5d7482')+R(226,130,50,270,'#5d7482')+R(108,220,90,180,'#33475a')+P('M112 208L196 176L214 222L130 254Z','#e0703a')+P('M132 160L190 130L206 162L148 192Z','#ffb703')+R(92,120,26,26,'#d6452a',3,'transform="rotate(24 105 133)"')+R(206,96,22,22,'#f7efe0',3,'transform="rotate(-18 217 107)"')+C(244,270,24,'#2a2a33')+C(237,262,7,'#8a8f9c')+[0,1,2,3].map(k=>R(122,262+k*32,62,12,'#ffd98a',2)).join('')],
+bunny:['#9ed3ee','#e3f3c8',()=>P('M0 270Q80 230 160 264T300 250V400H0Z','#7fb552')+P('M122 178Q98 96 124 92Q146 96 144 172ZM158 172Q158 96 180 92Q204 98 178 178Z','#f5e6d8')+P('M127 166Q114 112 126 110Q136 114 136 164ZM166 164Q168 114 178 110Q188 114 174 166Z','#f2a7a0')+P('M98 318Q92 240 150 236Q208 240 202 318Z','#f5e6d8')+C(150,204,44,'#fffaf2')+C(134,200,5,'#2a1d00')+C(166,200,5,'#2a1d00')+P('M143 214H157L150 222Z','#e0707a')+P('M196 250L240 284L190 276Z','#f08a3c')+P('M236 278Q252 262 256 270Q262 278 244 288Z','#3f7a2c')+P('M0 316Q150 296 300 316V400H0Z','#5f9a3c')],
+mystery:['#5b3fd6','#b65ad6',()=>stars('#ffd54a')+P('M70 190L150 154L230 190L150 226Z','#ffd25a')+P('M70 190L150 226V312L70 276Z','#ffb703')+P('M230 190L150 226V312L230 276Z','#d98f00')+P('M102 205L182 169L198 176L118 212V294L102 287Z','#b3261e')+`<text x="192" y="272" font-family="Bungee,sans-serif" font-size="54" fill="#2a1d00" text-anchor="middle" transform="skewY(-12) translate(0 42)">?</text>`],
+corridor:['#15202c','#31495a',()=>P('M0 0H300V400H0Z','#1b2a38')+P('M96 130H204V270H96Z','#5d8a94')+P('M0 400L96 270H204L300 400Z','#26394a')+P('M0 40L96 130V270L0 400ZM300 40L204 130V270L300 400Z','#223444')+R(128,120,44,8,'#e9f7d6')+P('M150 160Q170 160 170 186L178 270H122L130 186Q130 160 150 160Z','#0a1016')+C(143,182,3,'#ff5a4a')+C(157,182,3,'#ff5a4a')+P('M20 150L60 168V300L20 340ZM280 150L240 168V300L280 340Z','#162430')],
+temple:['#e8a04a','#fbe1a6',()=>C(150,136,48,'#fff4cf')+P('M0 250Q60 180 110 240H190Q250 170 300 250V400H0Z','#3f6f45')+P('M60 300H240L222 262H78ZM84 262H216L200 226H100ZM106 226H194L182 192H118Z','#a88c62')+P('M150 192H182L194 226H200L216 262H222L240 300H150Z','#7e6644')+P('M132 300V262Q150 242 168 262V300Z','#241a10')+P('M0 300Q150 284 300 300V400H0Z','#2c5232')+P('M0 400V250Q40 290 44 400ZM300 400V240Q262 290 256 400Z','#1d3a24')],
+castle:['#7cc4ee','#fdf0b0',()=>C(60,130,26,'#fff','opacity=".8"')+C(90,136,32,'#fff','opacity=".8"')+P('M0 280Q90 220 180 270T300 250V400H0Z','#6fae45')+R(96,190,108,86,'#d9c7a8')+R(150,190,54,86,'#b89f7c')+R(80,160,36,116,'#eadcc2')+R(184,160,36,116,'#c7b08c')+P('M74 160L98 116L122 160ZM178 160L202 116L226 160Z','#8a3fb0')+P('M134 276V240Q150 222 166 240V276Z','#4a2a16')+P('M150 290L176 312L150 348L124 312Z','#e84a6a')+P('M150 290L176 312H150ZM124 312H150V348Z','#ff8fa3')+P('M0 340Q150 326 300 346V400H0Z','#4c8a30')],
+tunnel:['#2a2f2b','#6b5a34',()=>P('M0 0H300V400H0Z','#1d211f')+P('M40 300V190Q150 60 260 190V300Z','#4a4631')+P('M70 300V200Q150 100 230 200V300Z','#8a7440')+R(98,172,104,110,'#3e4a44',12)+R(110,186,80,40,'#ffe9a0',6)+R(147,186,6,40,'#3e4a44')+C(116,252,10,'#fff3c4')+C(184,252,10,'#fff3c4')+P('M110 400L136 284H144L132 400ZM190 400L164 284H156L168 400Z','#a09a86')+P('M0 300H300V312H0Z','#2c2a22')],
+noir:['#27304a','#8d93b8',()=>C(206,138,44,'#f1ecd8')+P('M0 400V220H36V180L54 150L72 180V230H104V200H130V400Z','#1a2034')+P('M300 400V210H262V170H232V240H196V400Z','#1a2034')+R(146,120,34,200,'#111626')+P('M140 124L163 78L186 124Z','#111626')+C(163,148,12,'#ffd98a')+P('M162 140H164V149L170 153L169 155L162 150Z','#111626')+[[18,250],[44,250],[18,280],[214,262],[246,200],[272,240],[110,236]].map(([x,y])=>R(x,y,10,14,'#ffd98a')).join('')+P('M0 320Q150 304 300 320V400H0Z','#0c101c')+P('M78 400V334Q78 306 98 304Q118 306 118 334V400Z','#2f3650')+P('M72 304H124L116 296V278H80V296Z','#2f3650')],
+coins:['#1d7fb8','#7fd4ee',()=>[[92,272],[92,256],[92,240],[206,272],[206,256],[150,280],[150,264],[150,248],[150,232],[150,216]].map(([x,y])=>`<ellipse cx="${x}" cy="${y+7}" rx="40" ry="14" fill="#a86a00"/><ellipse cx="${x}" cy="${y}" rx="40" ry="14" fill="#ffc93c"/><ellipse cx="${x}" cy="${y}" rx="27" ry="8" fill="#e09a00"/>`).join('')+C(150,152,38,'#a86a00')+C(146,150,38,'#ffc93c')+C(146,150,27,'#e09a00')+P('M146 130L152 143L166 145L156 154L158 168L146 161L134 168L136 154L126 145L140 143Z','#fff3c4')+P('M0 300H300V400H0Z','#145a86')],
+gift:['#2a5d9c','#a8d8f0',()=>stars()+P('M0 276Q150 250 300 276V400H0Z','#eef7fc')+P('M236 270L204 270L220 226L208 226L226 186L214 186L236 146L258 186L246 186L264 226L252 226L268 270Z','#1f6b4a')+R(66,200,130,96,'#c62f36',6)+R(58,180,146,30,'#e2474c',6)+R(120,180,22,116,'#ffd54a')+P('M131 180Q84 168 92 142Q112 130 131 180Q150 130 170 142Q178 168 131 180Z','#ffd54a')+P('M0 326Q150 300 300 326V400H0Z','#cfe6f2')],
+blocks:['#3aa0d8','#bfe8f5',()=>[[90,260,'#3fa34d'],[150,290,'#e0a52e'],[210,260,'#c8443a'],[150,230,'#7a56c8'],[150,170,'#ffb703']].map(([x,y,f])=>P(`M${x} ${y-34}L${x+40} ${y-14}L${x} ${y+6}L${x-40} ${y-14}Z`,f)+P(`M${x-40} ${y-14}L${x} ${y+6}V${y+46}L${x-40} ${y+26}Z`,f)+P(`M${x-40} ${y-14}L${x} ${y+6}V${y+46}L${x-40} ${y+26}Z`,'rgba(0,0,0,.18)')+P(`M${x+40} ${y-14}L${x} ${y+6}V${y+46}L${x+40} ${y+26}Z`,f)+P(`M${x+40} ${y-14}L${x} ${y+6}V${y+46}L${x+40} ${y+26}Z`,'rgba(0,0,0,.36)')).join('')],
+meadow:['#5cb6e8','#fff0c4',()=>P('M110 140L190 140L176 164L160 196L140 190L120 166Z','#8f9a78')+P('M106 140Q150 116 194 140Z','#7fbf5a')+R(140,108,20,26,'#f1e6cc')+P('M134 110L150 92L166 110Z','#d06a4a')+P('M0 270Q90 220 170 262T300 240V400H0Z','#8cc861')+P('M0 310Q120 270 300 310V400H0Z','#5fa544')+P('M150 226L160 252L186 262L160 272L150 298L140 272L114 262L140 252Z','#fff')+P('M150 226L160 252L186 262H150ZM150 298L140 272L114 262H150Z','#a8e0f5')],
+comet:['#14123c','#4b3a9c',()=>stars()+P('M20 330L190 150L214 174Z','#ffcf70','opacity=".9"')+P('M60 340L196 158L212 176Z','#fff3c4')+C(206,160,32,'#ffb703')+C(198,152,18,'#ffe9a0')+`<ellipse cx="96" cy="150" rx="62" ry="14" fill="none" stroke="#b79cf0" stroke-width="6" transform="rotate(-16 96 150)"/>`+C(96,150,30,'#7d63cf')+P('M0 340Q150 300 300 340V400H0Z','#0b0a26')],
+neon:['#1c1a22','#4a2f6a',()=>R(0,150,80,250,'#15131b')+R(220,130,80,270,'#15131b')+R(96,186,108,214,'#26222f')+R(108,200,84,34,'#f7e14a',4)+P('M124 208h12v18h-12zM144 208h12v18h-12zM164 208h12v18h-12z','#1c1a22')+R(18,170,44,90,'#ff4f7a',6)+R(26,180,28,16,'#1c1a22')+R(26,206,28,16,'#1c1a22')+R(26,232,28,16,'#1c1a22')+R(236,160,48,20,'#3ddbc8',5)+R(236,190,48,44,'#ff8a3d',5)+R(124,260,52,60,'#ffd98a')+R(147,260,6,60,'#26222f')+P('M0 320H300V400H0Z','#0d0b12')+P('M110 330H190L214 400H86Z','#f7e14a','opacity=".25"')],
+waves:['#1f4a5c','#9fd0cf',()=>C(220,130,30,'#f2fbf4')+P('M0 250L80 170L140 240L200 190L300 260V400H0Z','#2f6b74')+[0,1,2].map(k=>`<path d="M20 ${226+k*30}Q62 ${176+k*30} 105 ${226+k*30}T190 ${226+k*30}T280 ${226+k*30}" fill="none" stroke="${['#e9fbf2','#8fe0d0','#45b5a8'][k]}" stroke-width="${12-k*2}" stroke-linecap="round"/>`).join('')+P('M0 320Q75 300 150 320T300 320V400H0Z','#123440')],
+sword:['#7a4fb0','#f5b58a',()=>P('M0 270L90 170L160 250L230 180L300 260V400H0Z','#4a3276')+P('M0 300Q150 270 300 300V400H0Z','#2c5a3c')+P('M140 260V120L150 98L160 120V260Z','#e6edf2')+P('M150 98L160 120V260H150Z','#a9b8c6')+R(116,256,68,12,'#ffb703',5)+R(143,268,14,34,'#6b3a0f',4)+C(150,306,10,'#ffb703')+P('M104 316Q150 284 196 316V340H104Z','#6d7076')],
+race:['#f26a4b','#ffd98a',()=>C(150,170,56,'#fff1c9')+P('M0 236H300V400H0Z','#4a3b52')+P('M60 400L140 236H160L240 400Z','#26202c')+P('M96 290L114 248H186L204 290L212 318H88Z','#d62839')+P('M118 254H182L192 284H108Z','#bfe3ee')+R(84,300,132,28,'#a01c2a',8)+C(104,310,9,'#fff3c4')+C(196,310,9,'#fff3c4')+R(92,324,26,18,'#111',4)+R(182,324,26,18,'#111',4)],
+puzzle:['#4bb3a7','#fdf0c4',()=>[[70,130,'#e0703a'],[154,130,'#ffb703'],[70,214,'#5b3fd6'],[154,214,'#d6452a']].map(([x,y,f],k)=>R(x,y,76,76,f,10,k===3?'transform="rotate(12 192 252)"':'')).join('')+C(150,168,14,'#e0703a')+C(108,210,14,'#5b3fd6')],
+farm:['#8fd0ee','#fff3c8',()=>C(60,134,28,'#ffd54a')+P('M0 260Q150 226 300 260V400H0Z','#9ccb5c')+R(110,190,100,84,'#b3362c')+P('M100 194L130 152H190L220 194Z','#6b2018')+R(142,222,36,52,'#f7efe0')+[0,1,2,3].map(k=>P(`M${-20+k*90} 400L${60+k*55} 286H${72+k*55}L${20+k*90} 400Z`,'#6b4a26')).join('')],
+sport:['#57b5e6','#d6f2f5',()=>R(0,150,300,60,'#51606e')+[...Array(20)].map((_,k)=>C(12+k*15,168+k%3*12,5,['#ffd54a','#f7efe0','#d6452a'][k%3])).join('')+P('M0 206H300V400H0Z','#4d9a45')+P('M0 250H300V300H0Z','#5aab50')+C(150,262,46,'#fbfbf7')+P('M150 240L170 254L162 278H138L130 254Z','#26221c')+P('M150 216V240M196 252L170 254M178 298L162 278M122 298L138 278M104 252L130 254','none','stroke="#26221c" stroke-width="5"')]};
+const GUESS=[[/silver palace|detective|noir/i,'noir'],[/winterfest|present|gift/i,'gift'],[/v-bucks|fortnite/i,'coins'],[/roblox|robux|minecraft|lego/i,'blocks'],[/genshin/i,'meadow'],[/star rail/i,'comet'],[/zenless/i,'neon'],[/wuthering/i,'waves'],[/mystery/i,'mystery'],[/tomb|ruin|temple/i,'temple'],[/space|star|galax|alien|40,000/i,'space'],[/dead|blood|horror|evil|doom/i,'monster'],[/race|racing|car|drift|rally|forza/i,'race'],[/farm|valley|harvest/i,'farm'],[/football|fc |nba|golf|sport/i,'sport'],[/metro|train|war/i,'tunnel'],[/dino|jurassic|ark/i,'dino'],[/ship|pirate|sea/i,'ship'],[/puzzle|block/i,'puzzle'],[/castle|kingdom/i,'castle']];
+const artKey=i=>Object.hasOwn(ART,i.art)?i.art:(GUESS.find(([r])=>r.test((i.game||'')+' '+i.name))||[0,'sword'])[1];
+/* A published picture can replace a drawing: "img":"art/name.jpg" */
+const pic=i=>{const [a,b,f]=ART[artKey(i)],ok=typeof i.img==='string'&&/^art\/[\w.-]+$/.test(i.img);return `<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="background:linear-gradient(${a},${b} 62%)">${f()}</svg>`+(ok?`<img src="${esc(i.img)}" alt="" loading="lazy" onerror="this.remove()">`:'')};
+const I={all:'M3 10L12 3l9 7v11h-6v-7H9v7H3z',free:'M3 9h18v4H3zM5 14h6v7H5zM13 14h6v7h-6zM12 8C5 8 6 2 9 3c2 0 3 5 3 5s1-5 3-5c3-1 4 5-3 5z',cheap:'M3 3h9l9 9-9 9-9-9zM8 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',money:'M12 2l9 7-9 13L3 9z',soon:'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5l4 3-1 2-5-4V7z',pop:'M12 2l3 7 7 .6-5.400 4.700L18.300 22 12 18l-6.300 4 1.700-7.700L2 9.600 9 9z',l:'M15 4l-8 8 8 8 2-2-6-6 6-6z',r:'M9 4l8 8-8 8-2-2 6-6-6-6z',x:'M5 3l7 7 7-7 2 2-7 7 7 7-2 2-7-7-7 7-2-2 7-7-7-7z'};
+const ic=n=>`<svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="${I[n]}"/></svg>`;
+const idOf=i=>String(i.id||i.name||''),money=i=>i.cat==='money',label=i=>String(i.game||i.store||'Store');
+let items=[],cat='all',game='',hide=false,claimed=new Set(),ready=false,open='';
+try{claimed=new Set(JSON.parse(localStorage.getItem('lootClaimed')||'[]'))}catch(e){}
+const save=()=>{try{localStorage.setItem('lootClaimed',JSON.stringify([...claimed]))}catch(e){}};
+const span=ms=>{const m=Math.max(1,Math.round(ms/6e4));if(m<60)return m+'m';const h=Math.floor(m/60);return h<48?h+'h '+m%60+'m':Math.floor(h/24)+' days'};
+function when(i){const n=Date.now(),s=Date.parse(i.starts),e=Date.parse(i.ends);
+ if(e<=n)return{over:true};if(s>n)return{t:'Starts in '+span(s-n),later:true};
+ return isNaN(e)?{t:i.codes?'Codes inside':'No end date given'}:{t:'Ends in '+span(e-n),soon:e-n<1728e5}}
+const TYPES={livestream:['Livestream','From a live show. Ends fast.'],new:['New','Out in the last 2 weeks.'],event:['Event','From a special event.'],starter:['New account','Always on. Great for new players. Works once on any account.'],older:['Older','Still listed as working. You may have used it.']};
+const tkey=c=>Object.hasOwn(TYPES,c.type)?c.type:'older',order=Object.keys(TYPES);
+const liveCodes=i=>(Array.isArray(i.codes)?i.codes:[]).filter(c=>!(Date.parse(c.ends)<=Date.now())).sort((a,b)=>order.indexOf(tkey(a))-order.indexOf(tkey(b)));
+const col=i=>COL[label(i).toLowerCase().split(/[ :]/)[0]]||'#555';
+const tag=i=>`<span class="tag ${i.kind==='free'?'free':'cheap'}">${i.kind==='free'?'FREE':esc(i.price||'Cheap')}</span>`;
+const badge=i=>`<span class="store" style="background:${col(i)}">${esc(label(i))}</span>`;
+function tile(i){const w=when(i),got=claimed.has(idOf(i));return `<button class="tile${got?' done':''}" data-id="${esc(idOf(i))}"><span class="art">${pic(i)}${badge(i)}${tag(i)}${got?'<span class="tick" aria-label="Claimed">✓</span>':''}</span><span class="nm">${esc(i.name)}</span><span class="wh${w.soon?' soon':''}">${esc(w.t)}</span></button>`}
+function feat(i){const w=when(i);return `<button class="tile feat" data-id="${esc(idOf(i))}"><span class="art">${pic(i)}${badge(i)}</span><span class="cap">${tag(i)}<b>${esc(i.name)}</b><i>${esc(w.t)}</i></span></button>`}
+const shelf=(t,sub,list,to,f=tile)=>list.length?`<section class="shelf"><div class="hd"><h2>${t}${sub?`<small>${sub}</small>`:''}</h2>${to?`<button class="all" data-cat="${to}" aria-label="See all: ${t}">See all</button>`:''}<button class="nav" data-d="-1" aria-label="Scroll ${t} left">${ic('l')}</button><button class="nav" data-d="1" aria-label="Scroll ${t} right">${ic('r')}</button></div><div class="rail" data-rail="${t}">${list.map(f).join('')}</div></section>`:'';
+const CATS=[['all','Home','all'],['free','Free games','free'],['cheap','Cheap games','cheap'],['money','Game money','money'],['pop','Popular','pop'],['soon','Ending soon','soon']];
+const PICK={free:i=>!money(i)&&i.kind==='free',cheap:i=>!money(i)&&i.kind!=='free',money,pop:i=>!money(i)&&i.fans>0,soon:i=>!!when(i).soon};
+const byEnd=(a,b)=>Date.parse(a.ends)-Date.parse(b.ends),byFans=(a,b)=>b.fans-a.fans;
+function pool(c,src){const l=src.filter(PICK[c]);return c==='pop'?l.sort(byFans):c==='soon'?l.sort(byEnd):l}
+function render(){if(!ready)return;
+ const keep={};document.querySelectorAll('#list [data-rail]').forEach(r=>keep[r.dataset.rail]=r.scrollLeft);
+ const live=items.filter(i=>!when(i).over),src=live.filter(i=>!(hide&&claimed.has(idOf(i))));
+ $('cats').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===cat));
+ const names=cat==='money'?[...new Set(live.filter(money).map(label))]:[];
+ $('tools').innerHTML=names.map(n=>`<button class="chip" data-g="${esc(n)}" aria-pressed="${n===game}">${esc(n)}</button>`).join('')+`<button class="chip" data-hide aria-pressed="${hide}">Hide claimed</button>`;
+ let h;
+ if(cat==='all'){const top=src.filter(i=>i.top&&!when(i).later),t=top.length?top:src.slice(0,5);
+  h=shelf('Today’s top loot','',t,'',feat)+shelf('Ending soon','Grab these first',pool('soon',src),'soon')+shelf('Free games','Claim once, keep forever',pool('free',src),'free')+shelf('Game money','Codes and bonuses',pool('money',src),'money')+shelf('Cheap games','Big names, tiny prices',pool('cheap',src),'cheap')+shelf('Popular games','Today’s deals with the most Steam reviews',pool('pop',src),'pop')}
+ else{const l=pool(cat,src).filter(i=>!game||label(i)===game);h=l.length?`<section class="shelf"><div class="hd"><h2>${CATS.find(c=>c[0]===cat)[1]}${cat==='pop'?'<small>Today’s deals with the most Steam reviews</small>':''}</h2></div><div class="grid">${l.map(tile).join('')}</div></section>`:''}
+ $('list').innerHTML=h||'<p class="empty">Nothing here right now. Try another category.</p>';
+ document.querySelectorAll('#list [data-rail]').forEach(r=>{if(keep[r.dataset.rail])r.scrollLeft=keep[r.dataset.rail]})}
+function sheet(){const i=items.find(x=>idOf(x)===open);if(!i)return;const w=when(i),got=claimed.has(open),url=safe(i.url),cs=liveCodes(i),used=order.filter(k=>cs.some(c=>tkey(c)===k));
+ $('dlg').innerHTML=`<button class="x" aria-label="Close">${ic('x')}</button><span class="art">${pic(i)}</span><div class="in"><div class="row">${badge(i)}<span class="wh${w.soon?' soon':''}" style="margin:0">${esc(w.t||'Ended')}</span></div><h2 id="dt">${esc(i.name)}</h2><p class="big">${i.kind==='free'?'FREE':esc(i.price||'Cheap')}${i.was?`<s>${esc(i.was)}</s>`:''}</p>${i.note?`<p>${esc(i.note)}</p>`:''}${cs.length?`<ul class="codes">${cs.map(c=>`<li><div><em class="ty ${tkey(c)}">${TYPES[tkey(c)][0]}</em><b>${esc(c.code)}</b><span>${esc(c.gives)}${Date.parse(c.ends)?' · '+esc(when(c).t):''}</span></div><button class="copy" data-code="${esc(c.code)}">Copy</button>${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">Redeem</a>`:''}</li>`).join('')}</ul><div class="key">${used.map(k=>`<div><span class="ty ${k}">${TYPES[k][0]}</span>${TYPES[k][1]}</div>`).join('')}</div>`:''}<div class="row act">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${cs.length?'More info':'Get it'}</a>`:''}<button class="got" aria-pressed="${got}">${got?'Claimed ✓':'Mark claimed'}</button></div></div>`}
+$('cats').innerHTML=CATS.map(([k,n,g])=>`<button class="cat" data-cat="${k}" aria-pressed="${k==='all'}">${ic(g)}${n}</button>`).join('');
+const go=c=>{cat=c;game='';render()};
+$('cats').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.cat)};
+$('tools').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('hide' in b.dataset)hide=!hide;else game=game===b.dataset.g?'':b.dataset.g;render()};
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+const slide=(r,d)=>r.scrollBy({left:d*r.clientWidth*.8,behavior:calm.matches?'auto':'smooth'});
+$('list').onclick=e=>{const n=e.target.closest('.nav'),a=e.target.closest('.all'),t=e.target.closest('.tile');
+ if(n)slide(n.closest('.shelf').querySelector('.rail'),+n.dataset.d);
+ else if(a){go(a.dataset.cat);$('cats').scrollIntoView()}
+ else if(t){open=t.dataset.id;sheet();$('dlg').showModal();$('dlg').scrollTop=0}};
+$('list').onkeydown=e=>{const t=e.target.closest('.rail .tile');if(!t||!/^Arrow(Left|Right)$/.test(e.key))return;const n=e.key==='ArrowRight'?t.nextElementSibling:t.previousElementSibling;if(n){e.preventDefault();n.focus({preventScroll:true});n.scrollIntoView({block:'nearest',inline:'start',behavior:calm.matches?'auto':'smooth'})}};
+$('dlg').onclick=async e=>{if(e.target===$('dlg')||e.target.closest('.x')){$('dlg').close();return}
+ const c=e.target.closest('.copy');if(c){try{await navigator.clipboard.writeText(c.dataset.code);c.textContent='Copied ✓'}catch(x){c.textContent='Hold code to copy'}return}
+ const g=e.target.closest('.got');if(g){const on=!claimed.has(open);on?claimed.add(open):claimed.delete(open);save();g.setAttribute('aria-pressed',on);g.textContent=on?'Claimed ✓':'Mark claimed'}};
+$('dlg').onclose=()=>{render();[...document.querySelectorAll('.tile')].find(t=>t.dataset.id===open)?.focus({preventScroll:true})};
+fetch('deals.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{items=Array.isArray(d.items)?d.items:[];ready=true;const c=new Date(d.checked);$('chk').textContent=isNaN(c)?'':'Checked '+c.toLocaleString('en-GB',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});render()}).catch(()=>{$('chk').textContent='Couldn’t load deals.';$('list').innerHTML='<p class="empty">Couldn’t open the deals list. Try reloading.</p>'});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-loaded>6e5)location.reload()});
+const loaded=Date.now();
+setInterval(()=>{if(!$('dlg').open&&!document.activeElement?.closest?.('#list'))render()},60000);
+}
+</script>
+<script src="bell.js"></script>
+</body>
+</html>
