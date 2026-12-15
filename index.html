@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Free and dirt-cheap games and game money, refreshed daily.">
+<meta name="description" content="Free and dirt-cheap games for PC, console and mobile, plus game money, refreshed daily.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#ffb703">
 <meta name="apple-mobile-web-app-title" content="Loot Drop">
@@ -38,6 +38,7 @@ h1{font:400 clamp(30px,8vw,44px)/1.05 Bungee,Outfit,sans-serif}
 .cat svg{width:30px;height:30px}
 .cat[aria-pressed=true]{background:var(--gink);color:var(--gold)}
 .tools{padding:14px var(--gut) 0;display:flex;flex-wrap:wrap;gap:8px}
+.plats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.plats .chip{flex:none}.plats::-webkit-scrollbar{display:none}
 .chip{font-weight:600;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 :focus-visible{outline:3px solid var(--teal);outline-offset:2px}.top :focus-visible,.cats :focus-visible{outline-color:var(--gink)}
@@ -105,6 +106,7 @@ dialog .art{aspect-ratio:16/9;border-radius:0;box-shadow:none}
 <body>
 <header class="top"><div class="hero"><svg class="chest" viewBox="0 0 160 140" role="img" aria-label="Loot Drop logo: a treasure chest"><ellipse cx="80" cy="132" rx="62" ry="7" fill="#2a1d00" opacity=".25"/><rect x="18" y="66" width="124" height="62" rx="10" fill="#8a4b14"/><rect x="18" y="66" width="124" height="14" fill="#6b3a0f"/><rect x="30" y="66" width="12" height="62" fill="#2a1d00" opacity=".85"/><rect x="118" y="66" width="12" height="62" fill="#2a1d00" opacity=".85"/><path d="M14 66 Q80 24 146 66 Z" fill="#a85d1c"/><path d="M14 66 Q80 24 146 66" fill="none" stroke="#2a1d00" stroke-width="5" opacity=".85"/><rect x="66" y="74" width="28" height="30" rx="6" fill="#2a1d00"/><rect x="71" y="79" width="18" height="20" rx="4" fill="#ffb703"/><circle cx="80" cy="87" r="3.5" fill="#2a1d00"/><rect x="78.5" y="88" width="3" height="7" fill="#2a1d00"/></svg><div><h1>Loot Drop</h1><p class="sub">Free and dirt-cheap games and game money</p><p class="chk" id="chk">Loading today’s loot…</p></div><button class="bell" id="bell" aria-label="Notifications"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a2 2 0 0 0-2 2v.6A6.500 6.500 0 0 0 5.500 11v5L3 18.500V20h18v-1.500L18.500 16v-5A6.500 6.500 0 0 0 14 4.600V4a2 2 0 0 0-2-2zM9.500 21a2.500 2.500 0 0 0 5 0z"/></svg></button></div></header>
 <nav class="cats" aria-label="Categories"><div class="rail" id="cats"></div></nav>
+<div class="tools plats" id="plats" role="group" aria-label="I play on"></div>
 <div class="tools" id="tools"></div>
 <main id="list"><p class="empty">Opening the chest…</p></main>
 <footer><p><b>About:</b> Loot Drop is a personal project I made for my family, close friends and me. It isn’t built for everyone. Deals refresh daily, but the app itself only changes as and when I get to it.</p><p><b>Notifications:</b> tap the bell to get one message a day saying what’s new. Turn it off any time.</p><p>Ideas are welcome: leave one in <a href="https://github.com/janryusaryu/loot-drop/issues">Suggestions on GitHub</a>.</p><p><b>Stay safe:</b> “free V-Bucks” or “free Robux” generators are scams. Never give your password to get a deal.</p><p>Refreshed every day just after 5pm UK time. Pictures are Loot Drop’s own drawings, not official game art.</p></footer>
@@ -113,7 +115,7 @@ dialog .art{aspect-ratio:16/9;border-radius:0;box-shadow:none}
 <script>
 {
 const $=i=>document.getElementById(i);
-const COL={steam:'#1b2838',epic:'#2f2f2f',gog:'#7b2bd1',prime:'#0a6ea6',amazon:'#0a6ea6',humble:'#b32020',fanatical:'#a84600',fortnite:'#5b3fd6',roblox:'#b3261e',genshin:'#2c6e8f',honkai:'#4a3a9c',zenless:'#3d3d3d',wuthering:'#1f5f5b',silver:'#4d5663'};
+const COL={steam:'#1b2838',epic:'#2f2f2f',gog:'#7b2bd1',prime:'#0a6ea6',amazon:'#0a6ea6',humble:'#b32020',fanatical:'#a84600',fortnite:'#5b3fd6',roblox:'#b3261e',genshin:'#2c6e8f',honkai:'#4a3a9c',zenless:'#3d3d3d',wuthering:'#1f5f5b',silver:'#4d5663',playstation:'#0070d1',ps:'#0070d1',xbox:'#107c10',nintendo:'#e60012',switch:'#e60012',google:'#01875f',app:'#1d1d1f',mobile:'#1d1d1f'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>typeof u==='string'&&u.startsWith('https://')?u:'';
 const P=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`,C=(x,y,r,f,e='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${e}/>`,R=(x,y,w,h,f,r=0,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${e}/>`;
@@ -152,6 +154,11 @@ const pic=i=>{const [a,b,f]=ART[artKey(i)],ok=typeof i.img==='string'&&/^art\/[\
 const I={all:'M3 10L12 3l9 7v11h-6v-7H9v7H3z',free:'M3 9h18v4H3zM5 14h6v7H5zM13 14h6v7h-6zM12 8C5 8 6 2 9 3c2 0 3 5 3 5s1-5 3-5c3-1 4 5-3 5z',cheap:'M3 3h9l9 9-9 9-9-9zM8 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',money:'M12 2l9 7-9 13L3 9z',soon:'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5l4 3-1 2-5-4V7z',pop:'M12 2l3 7 7 .6-5.400 4.700L18.300 22 12 18l-6.300 4 1.700-7.700L2 9.600 9 9z',l:'M15 4l-8 8 8 8 2-2-6-6 6-6z',r:'M9 4l8 8-8 8-2-2 6-6-6-6z',x:'M5 3l7 7 7-7 2 2-7 7 7 7-2 2-7-7-7 7-2-2 7-7-7-7z'};
 const ic=n=>`<svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="${I[n]}"/></svg>`;
 const idOf=i=>String(i.id||i.name||''),money=i=>i.cat==='money',label=i=>String(i.game||i.store||'Store');
+const PLATS=[['','All'],['pc','PC'],['ps','PlayStation'],['xbox','Xbox'],['switch','Switch'],['mobile','Mobile']];
+let plat='';try{plat=localStorage.getItem('lootPlat')||''}catch(e){}
+if(!PLATS.some(p=>p[0]===plat))plat='';
+/* Game money suits every platform. Games without a platform are PC. */
+const onPlat=i=>!plat||money(i)&&!i.platform||(i.platform||'pc')===plat;
 let items=[],cat='all',game='',hide=false,claimed=new Set(),ready=false,open='';
 try{claimed=new Set(JSON.parse(localStorage.getItem('lootClaimed')||'[]'))}catch(e){}
 const save=()=>{try{localStorage.setItem('lootClaimed',JSON.stringify([...claimed]))}catch(e){}};
@@ -174,9 +181,10 @@ const byEnd=(a,b)=>Date.parse(a.ends)-Date.parse(b.ends),byFans=(a,b)=>b.fans-a.
 function pool(c,src){const l=src.filter(PICK[c]);return c==='pop'?l.sort(byFans):c==='soon'?l.sort(byEnd):l}
 function render(){if(!ready)return;
  const keep={};document.querySelectorAll('#list [data-rail]').forEach(r=>keep[r.dataset.rail]=r.scrollLeft);
- const live=items.filter(i=>!when(i).over),src=live.filter(i=>!(hide&&claimed.has(idOf(i))));
+ const live=items.filter(i=>!when(i).over&&onPlat(i)),src=live.filter(i=>!(hide&&claimed.has(idOf(i))));
  $('cats').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===cat));
  const names=cat==='money'?[...new Set(live.filter(money).map(label))]:[];
+ $('plats').innerHTML=PLATS.map(([k,n])=>`<button class="chip" data-p="${k}" aria-pressed="${k===plat}">${n}</button>`).join('');
  $('tools').innerHTML=names.map(n=>`<button class="chip" data-g="${esc(n)}" aria-pressed="${n===game}">${esc(n)}</button>`).join('')+`<button class="chip" data-hide aria-pressed="${hide}">Hide claimed</button>`;
  let h;
  if(cat==='all'){const top=src.filter(i=>i.top&&!when(i).later),t=top.length?top:src.slice(0,5);
@@ -189,6 +197,7 @@ function sheet(){const i=items.find(x=>idOf(x)===open);if(!i)return;const w=when
 $('cats').innerHTML=CATS.map(([k,n,g])=>`<button class="cat" data-cat="${k}" aria-pressed="${k==='all'}">${ic(g)}${n}</button>`).join('');
 const go=c=>{cat=c;game='';render()};
 $('cats').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.cat)};
+$('plats').onclick=e=>{const b=e.target.closest('button');if(!b)return;plat=b.dataset.p;try{localStorage.setItem('lootPlat',plat)}catch(x){}game='';render()};
 $('tools').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('hide' in b.dataset)hide=!hide;else game=game===b.dataset.g?'':b.dataset.g;render()};
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
 const slide=(r,d)=>r.scrollBy({left:d*r.clientWidth*.8,behavior:calm.matches?'auto':'smooth'});
