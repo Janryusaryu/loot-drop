@@ -14,15 +14,15 @@ Loot Drop is something I made for myself, my family and a few close friends. It 
 - The app itself only changes as and when I get to it. I won't be updating it all the time.
 - Found it and have an idea? Suggestions are welcome in [Issues](../../issues). I'll look when I can.
 
-## Notifications are family and friends only
+## Notifications
 
-Phone notifications only go to people I know personally. If you don't know me, please don't send me your notification code. Use the daily reminder in the app instead.
+Tap the bell in the app to get one message a day saying what's new. Pick free games, cheap games or game money. Turn it off any time.
 
 ## How it works
 
 - `index.html` is the app
 - `deals.json` is the list of deals. Changing it updates the app and sends notifications
-- `config.json` holds the public notification key
-- Phone codes and the private key live in **Settings > Secrets and variables > Actions**, never in files
+- `config.json` holds the OneSignal App ID (public)
+- The OneSignal API key lives in **Settings > Secrets and variables > Actions** as `ONESIGNAL_API_KEY`, never in files
 
 Pictures are Loot Drop's own drawings, not official game art.

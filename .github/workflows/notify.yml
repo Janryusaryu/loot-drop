@@ -17,7 +17,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm install --no-save --ignore-scripts web-push@3.6.7
       - name: Wait for the website to update
         if: github.event_name == 'push'
         run: sleep 90
@@ -25,15 +24,4 @@ jobs:
         env:
           TEST: ${{ github.event_name == 'workflow_dispatch' }}
           BEFORE: ${{ github.event.before }}
-          VAPID_SUBJECT: https://github.com/${{ github.repository }}
-          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
-          PUSH_1: ${{ secrets.PUSH_1 }}
-          PUSH_2: ${{ secrets.PUSH_2 }}
-          PUSH_3: ${{ secrets.PUSH_3 }}
-          PUSH_4: ${{ secrets.PUSH_4 }}
-          PUSH_5: ${{ secrets.PUSH_5 }}
-          PUSH_6: ${{ secrets.PUSH_6 }}
-          PUSH_7: ${{ secrets.PUSH_7 }}
-          PUSH_8: ${{ secrets.PUSH_8 }}
-          PUSH_9: ${{ secrets.PUSH_9 }}
-          PUSH_10: ${{ secrets.PUSH_10 }}
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
