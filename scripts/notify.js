@@ -7,9 +7,14 @@ let before=[];try{before=list(execFileSync('git',['show',`${process.env.BEFORE||
 // A deal is new if it wasn't live in yesterday's list when that list was made.
 const old=new Set(before.filter(i=>!(Date.parse(i.starts)>now-864e5)).map(i=>i.id));
 const fresh=list(fs.readFileSync('deals.json','utf8')).filter(i=>live(i)&&!old.has(i.id)).sort((a,b)=>(b.kind==='free')-(a.kind==='free')||!!b.top-!!a.top);
-if(!fresh.length&&!test){console.log('No new deals, so nothing sent.');process.exit(0)}
 const name=i=>(i.cat==='money'?`${i.game}: ${i.name}`:i.name)+(i.kind==='free'?' (free)':i.price?` (${i.price})`:'');
-const msg=test?{title:'Loot Drop',body:'Test worked! You will get new deals here.'}:{title:`${fresh.length} new deal${fresh.length>1?'s':''} in Loot Drop`,body:fresh.slice(0,3).map(name).join(', ')+(fresh.length>3?` + ${fresh.length-3} more`:'')};
+const few=(l,f=name)=>l.slice(0,3).map(f).join(', ')+(l.length>3?` + ${l.length-3} more`:'');
+const freeGame=i=>i.cat==='game'&&i.kind==='free';
+// Always says whether anything is new, so people know if it's worth opening.
+const still=list(fs.readFileSync('deals.json','utf8')).filter(i=>live(i)&&freeGame(i));
+const msg=test?{title:'Loot Drop',body:'Test worked! You will get new deals here.'}
+ :fresh.length?{title:`${fresh.length} new deal${fresh.length>1?'s':''} in Loot Drop`,body:(fresh.some(freeGame)?'':'No new free games, but: ')+few(fresh)}
+ :{title:'Nothing new in Loot Drop today',body:still.length?`No new free games, but ${still.length} still free to claim: `+few(still,i=>i.name):'No new free games today. Older deals are still in the app.'};
 const {VAPID_PUBLIC_KEY:pub,VAPID_PRIVATE_KEY:priv,VAPID_SUBJECT:subject}=process.env;
 const pubKey=pub||JSON.parse(fs.readFileSync('config.json','utf8')).vapidPublicKey;
 const codes=[];for(let n=1;n<=10;n++){const t=(process.env['PUSH_'+n]||'').trim();if(t)codes.push([n,t])}
