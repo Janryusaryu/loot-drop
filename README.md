@@ -2,7 +2,9 @@
 
 Free and dirt-cheap PC games and game money, refreshed every day.
 
-**App:** https://janryusaryu.github.io/loot-drop/
+## 👉 [Open Loot Drop](https://janryusaryu.github.io/loot-drop/) 👈
+
+**Tap the link above to open the app:** https://janryusaryu.github.io/loot-drop/
 
 ## A personal project
 
