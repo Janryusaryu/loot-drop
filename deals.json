@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T18:20:00Z",
+ "checked": "2026-12-15T21:45:00Z",
  "items": [
   {
    "id": "epic-mystery-1-2026-12",
@@ -21,7 +21,7 @@
    "name": "Jurassic World Evolution 2",
    "store": "Prime",
    "url": "https://luna.amazon.co.uk/claims/home",
-   "note": "Claim TONIGHT. Needs Amazon Prime. Code for Epic.",
+   "note": "Ends tomorrow night. Needs Amazon Prime. Code for Epic.",
    "ends": "2026-12-16T23:59:00Z",
    "art": "dino",
    "fans": 20488,
@@ -34,7 +34,7 @@
    "name": "Caravan SandWitch",
    "store": "Prime",
    "url": "https://luna.amazon.co.uk/claims/home",
-   "note": "Claim TONIGHT. Needs Amazon Prime.",
+   "note": "Ends tomorrow night. Needs Amazon Prime.",
    "ends": "2026-12-16T23:59:00Z",
    "art": "road",
    "fans": 1755
@@ -165,19 +165,52 @@
    "fans": 137175
   },
   {
-   "id": "silver-palace-codes-2026-12",
+   "id": "xbox-lego-incredibles-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "LEGO The Incredibles",
+   "store": "Xbox Store",
+   "url": "https://www.xbox.com/en-GB/games/store/lego-the-incredibles/BZP3R43F8DNH",
+   "note": "90% off. Fun for all ages.",
+   "price": "£4.99",
+   "was": "£49.99",
+   "ends": "2026-12-22T07:59:00Z",
+   "art": "blocks",
+   "top": true
+  },
+  {
+   "id": "xbox-tomb-raider-survivor-trilogy-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Tomb Raider: Definitive Survivor Trilogy",
+   "store": "Xbox Store",
+   "url": "https://www.xbox.com/en-GB/games/store/tomb-raider-definitive-survivor-trilogy/9PG7MTR0MVP9",
+   "note": "90% off. 3 games. Ends tomorrow.",
+   "price": "£4.49",
+   "was": "£44.99",
+   "art": "sword"
+  },
+  {
+   "id": "silver-palace-codes-2026-12-b",
    "cat": "money",
    "kind": "free",
    "game": "Silver Palace",
    "name": "1,600 Reactor Crystals",
    "url": "https://www.silverpalacebuild.com/codes",
-   "note": "In the game: Settings > Account > Redemption Code. Use the big one by 21 Dec.",
+   "note": "In the game: Settings > Account > Redemption Code. Use the big one by 21 Dec. New: SILVERPALACESPB.",
    "codes": [
     {
      "code": "SILVERPALACE1214",
      "gives": "1,600 Reactor Crystals + more",
      "type": "livestream",
      "ends": "2026-12-21T15:59:00Z"
+    },
+    {
+     "code": "SILVERPALACESPB",
+     "gives": "20,000 Ounces + 3 EXP books + 3 Gold Bookmarks",
+     "type": "new"
     },
     {
      "code": "SP1214",
@@ -196,12 +229,7 @@
     },
     {
      "code": "SILVERGIFT",
-     "gives": "2 purple character EXP, 2 purple Motive EXP, 20,000 Ounces. Some players say it fails",
-     "type": "new"
-    },
-    {
-     "code": "JPOOH",
-     "gives": "2 purple character EXP, 2 purple Motive EXP, 20,000 Ounces. Some players say it fails",
+     "gives": "20,000 Ounces + EXP books",
      "type": "new"
     }
    ],
