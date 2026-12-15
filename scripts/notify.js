@@ -15,6 +15,8 @@ const still=list(fs.readFileSync('deals.json','utf8')).filter(i=>live(i)&&freeGa
 const msg=test?{title:'Loot Drop',body:'Test worked! You will get new deals here.'}
  :fresh.length?{title:`${fresh.length} new deal${fresh.length>1?'s':''} in Loot Drop`,body:(fresh.some(freeGame)?'':'No new free games, but: ')+few(fresh)}
  :{title:'Nothing new in Loot Drop today',body:still.length?`No new free games, but ${still.length} still free to claim: `+few(still,i=>i.name):'No new free games today. Older deals are still in the app.'};
+// Phones with saved picks rewrite the message from these ids (see sw.js).
+if(!test)msg.fresh=fresh.map(i=>String(i.id)).slice(0,60);
 const {VAPID_PUBLIC_KEY:pub,VAPID_PRIVATE_KEY:priv,VAPID_SUBJECT:subject}=process.env;
 const pubKey=pub||JSON.parse(fs.readFileSync('config.json','utf8')).vapidPublicKey;
 const codes=[];for(let n=1;n<=10;n++){const t=(process.env['PUSH_'+n]||'').trim();if(t)codes.push([n,t])}
