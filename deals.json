@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T21:45:00Z",
+ "checked": "2026-12-16T17:20:00Z",
  "items": [
   {
    "id": "epic-mystery-1-2026-12",
@@ -8,10 +8,22 @@
    "name": "Skull and Bones Deluxe Edition",
    "store": "Epic",
    "url": "https://store.epicgames.com/en-US/free-games",
-   "note": "Epic mystery game #1. Big one.",
+   "note": "Epic mystery game #1. Ends 4pm tomorrow.",
    "ends": "2026-12-17T16:00:00Z",
    "art": "ship",
    "fans": 4987,
+   "top": true
+  },
+  {
+   "id": "epic-courier-of-the-dead-2026-12",
+   "cat": "game",
+   "kind": "free",
+   "name": "Courier of the Dead",
+   "store": "Epic",
+   "url": "https://store.epicgames.com/p/courier-of-the-dead-a4dcd9",
+   "note": "Spooky letter-delivery game. Rated Teen.",
+   "ends": "2027-01-03T23:00:00Z",
+   "art": "corridor",
    "top": true
   },
   {
@@ -21,11 +33,10 @@
    "name": "Jurassic World Evolution 2",
    "store": "Prime",
    "url": "https://luna.amazon.co.uk/claims/home",
-   "note": "Ends tomorrow night. Needs Amazon Prime. Code for Epic.",
+   "note": "Ends tonight. Needs Amazon Prime. Code for Epic.",
    "ends": "2026-12-16T23:59:00Z",
    "art": "dino",
-   "fans": 20488,
-   "top": true
+   "fans": 20488
   },
   {
    "id": "prime-caravan-sandwitch-2026-12",
@@ -34,7 +45,7 @@
    "name": "Caravan SandWitch",
    "store": "Prime",
    "url": "https://luna.amazon.co.uk/claims/home",
-   "note": "Ends tomorrow night. Needs Amazon Prime.",
+   "note": "Ends tonight. Needs Amazon Prime.",
    "ends": "2026-12-16T23:59:00Z",
    "art": "road",
    "fans": 1755
@@ -72,6 +83,39 @@
    "note": "Needs Amazon Prime. Code for Epic.",
    "ends": "2027-01-13T23:59:00Z",
    "art": "towers"
+  },
+  {
+   "id": "prime-clem-2026-12",
+   "cat": "game",
+   "kind": "free",
+   "name": "CLeM",
+   "store": "Prime",
+   "url": "https://luna.amazon.co.uk/claims/home",
+   "note": "Needs Amazon Prime. Code for Epic.",
+   "ends": "2026-12-23T23:59:00Z",
+   "art": "puzzle"
+  },
+  {
+   "id": "prime-werewolf-earthblood-2026-12",
+   "cat": "game",
+   "kind": "free",
+   "name": "Werewolf: The Apocalypse - Earthblood",
+   "store": "Prime",
+   "url": "https://luna.amazon.co.uk/claims/home",
+   "note": "Needs Amazon Prime. Code for Epic.",
+   "ends": "2026-12-23T23:59:00Z",
+   "art": "sword"
+  },
+  {
+   "id": "prime-warbreeds-2026-12",
+   "cat": "game",
+   "kind": "free",
+   "name": "WarBreeds",
+   "store": "Prime",
+   "url": "https://luna.amazon.co.uk/claims/home",
+   "note": "Needs Amazon Prime. Code for GOG.",
+   "ends": "2027-01-08T23:59:00Z",
+   "art": "farm"
   },
   {
    "id": "epic-bunnyhop-2026-12",
@@ -165,6 +209,70 @@
    "fans": 137175
   },
   {
+   "id": "switch-hogwarts-legacy-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Hogwarts Legacy",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/search/#q=hogwarts%20legacy",
+   "note": "90% off. Sale runs to about 31 Dec.",
+   "price": "£4.99",
+   "art": "castle",
+   "top": true
+  },
+  {
+   "id": "ps-pepper-grinder-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Pepper Grinder",
+   "store": "PlayStation Store",
+   "url": "https://store.playstation.com/en-gb/search/pepper%20grinder",
+   "note": "85% off. PS5. Fun drill platformer.",
+   "price": "£1.94",
+   "ends": "2026-12-21T23:59:00Z",
+   "art": "race"
+  },
+  {
+   "id": "ps-talos-principle-2-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "The Talos Principle II",
+   "store": "PlayStation Store",
+   "url": "https://store.playstation.com/en-gb/search/talos%20principle%20ii",
+   "note": "PS5 puzzle game.",
+   "price": "£4.99",
+   "ends": "2026-12-21T23:59:00Z",
+   "art": "temple"
+  },
+  {
+   "id": "ps-sherlock-awakened-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Sherlock Holmes The Awakened",
+   "store": "PlayStation Store",
+   "url": "https://store.playstation.com/en-gb/search/sherlock%20holmes%20the%20awakened",
+   "note": "90% off. PS5 mystery.",
+   "price": "£3.29",
+   "ends": "2026-12-21T23:59:00Z",
+   "art": "noir"
+  },
+  {
+   "id": "xbox-metro-redux-pair-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Metro 2033 Redux + Last Light Redux",
+   "store": "Xbox Store",
+   "url": "https://www.xbox.com/en-GB/search/results/games?q=metro%20redux",
+   "note": "90% off. £1.49 each.",
+   "price": "£2.98",
+   "art": "tunnel"
+  },
+  {
    "id": "xbox-lego-incredibles-2026-12",
    "cat": "game",
    "kind": "cheap",
@@ -176,30 +284,16 @@
    "price": "£4.99",
    "was": "£49.99",
    "ends": "2026-12-22T07:59:00Z",
-   "art": "blocks",
-   "top": true
+   "art": "blocks"
   },
   {
-   "id": "xbox-tomb-raider-survivor-trilogy-2026-12",
-   "cat": "game",
-   "kind": "cheap",
-   "platform": "xbox",
-   "name": "Tomb Raider: Definitive Survivor Trilogy",
-   "store": "Xbox Store",
-   "url": "https://www.xbox.com/en-GB/games/store/tomb-raider-definitive-survivor-trilogy/9PG7MTR0MVP9",
-   "note": "90% off. 3 games. Ends tomorrow.",
-   "price": "£4.49",
-   "was": "£44.99",
-   "art": "sword"
-  },
-  {
-   "id": "silver-palace-codes-2026-12-b",
+   "id": "silver-palace-codes-2026-12-c",
    "cat": "money",
    "kind": "free",
    "game": "Silver Palace",
    "name": "1,600 Reactor Crystals",
    "url": "https://www.silverpalacebuild.com/codes",
-   "note": "In the game: Settings > Account > Redemption Code. Use the big one by 21 Dec. New: SILVERPALACESPB.",
+   "note": "In the game: Settings > Account > Redemption Code. Use the big one by 21 Dec. New: JPOOH.",
    "codes": [
     {
      "code": "SILVERPALACE1214",
@@ -209,7 +303,7 @@
     },
     {
      "code": "SILVERPALACESPB",
-     "gives": "20,000 Ounces + 3 EXP books + 3 Gold Bookmarks",
+     "gives": "20,000 Ounces + 3 EXP books + 3 Gold Bookmarks. Mixed reports: may have ended",
      "type": "new"
     },
     {
@@ -230,6 +324,11 @@
     {
      "code": "SILVERGIFT",
      "gives": "20,000 Ounces + EXP books",
+     "type": "new"
+    },
+    {
+     "code": "JPOOH",
+     "gives": "20,000 Ounces + 2 EXP books + 2 Gold Bookmarks. Fewer sites list it",
      "type": "new"
     }
    ],
@@ -289,7 +388,7 @@
     },
     {
      "code": "POYMANSXF877",
-     "gives": "20 Primogems. May end today",
+     "gives": "20 Primogems",
      "url": "https://genshin.hoyoverse.com/en/gift?code=POYMANSXF877",
      "type": "older"
     }
