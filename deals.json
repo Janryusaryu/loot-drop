@@ -1,18 +1,29 @@
 {
- "checked": "2026-12-16T17:20:00Z",
+ "checked": "2026-12-17T17:05:00Z",
  "items": [
   {
-   "id": "epic-mystery-1-2026-12",
+   "id": "epic-my-time-at-sandrock-2026-12",
    "cat": "game",
    "kind": "free",
-   "name": "Skull and Bones Deluxe Edition",
+   "name": "My Time at Sandrock",
    "store": "Epic",
    "url": "https://store.epicgames.com/en-US/free-games",
-   "note": "Epic mystery game #1. Ends 4pm tomorrow.",
-   "ends": "2026-12-17T16:00:00Z",
-   "art": "ship",
-   "fans": 4987,
+   "note": "Epic mystery game #2. Cosy desert life sim. Ends 4pm tomorrow.",
+   "ends": "2026-12-18T16:00:00Z",
+   "art": "road",
    "top": true
+  },
+  {
+   "id": "epic-mystery-3-2026-12",
+   "cat": "game",
+   "kind": "free",
+   "name": "Epic Mystery Game #3",
+   "store": "Epic",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "note": "24 hours only.",
+   "starts": "2026-12-18T16:00:00Z",
+   "ends": "2026-12-19T16:00:00Z",
+   "art": "mystery"
   },
   {
    "id": "epic-courier-of-the-dead-2026-12",
@@ -25,30 +36,6 @@
    "ends": "2027-01-03T23:00:00Z",
    "art": "corridor",
    "top": true
-  },
-  {
-   "id": "prime-jurassic-world-evolution-2-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "Jurassic World Evolution 2",
-   "store": "Prime",
-   "url": "https://luna.amazon.co.uk/claims/home",
-   "note": "Ends tonight. Needs Amazon Prime. Code for Epic.",
-   "ends": "2026-12-16T23:59:00Z",
-   "art": "dino",
-   "fans": 20488
-  },
-  {
-   "id": "prime-caravan-sandwitch-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "Caravan SandWitch",
-   "store": "Prime",
-   "url": "https://luna.amazon.co.uk/claims/home",
-   "note": "Ends tonight. Needs Amazon Prime.",
-   "ends": "2026-12-16T23:59:00Z",
-   "art": "road",
-   "fans": 1755
   },
   {
    "id": "prime-space-marine-2026-12",
@@ -129,26 +116,13 @@
    "art": "bunny"
   },
   {
-   "id": "epic-mystery-2-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "Epic Mystery Game #2",
-   "store": "Epic",
-   "url": "https://store.epicgames.com/en-US/free-games",
-   "note": "24 hours only.",
-   "starts": "2026-12-17T16:00:00Z",
-   "ends": "2026-12-18T16:00:00Z",
-   "art": "mystery"
-  },
-  {
    "id": "prime-coma-2b-2026-12",
    "cat": "game",
    "kind": "free",
    "name": "The Coma 2B: Catacomb",
    "store": "Prime",
    "url": "https://luna.amazon.co.uk/claims/home",
-   "note": "Needs Amazon Prime. Code for Epic.",
-   "starts": "2026-12-17T17:00:00Z",
+   "note": "New today. Needs Amazon Prime. Code for Epic.",
    "art": "corridor"
   },
   {
@@ -186,13 +160,12 @@
    "name": "Spyro Reignited Trilogy",
    "store": "Steam",
    "url": "https://store.steampowered.com/app/996580/Spyro_Reignited_Trilogy/",
-   "note": "90% off. 3 games.",
+   "note": "90% off. 3 games. Ends 6pm today.",
    "price": "£3.49",
    "was": "£34.99",
    "ends": "2026-12-17T18:00:00Z",
    "art": "castle",
-   "fans": 22428,
-   "top": true
+   "fans": 22428
   },
   {
    "id": "gog-metro-exodus-2026-12",
@@ -293,18 +266,13 @@
    "game": "Silver Palace",
    "name": "1,600 Reactor Crystals",
    "url": "https://www.silverpalacebuild.com/codes",
-   "note": "In the game: Settings > Account > Redemption Code. Use the big one by 21 Dec. New: JPOOH.",
+   "note": "In the game: Settings > Account > Redemption Code. Use the big one by 21 Dec.",
    "codes": [
     {
      "code": "SILVERPALACE1214",
      "gives": "1,600 Reactor Crystals + more",
      "type": "livestream",
      "ends": "2026-12-21T15:59:00Z"
-    },
-    {
-     "code": "SILVERPALACESPB",
-     "gives": "20,000 Ounces + 3 EXP books + 3 Gold Bookmarks. Mixed reports: may have ended",
-     "type": "new"
     },
     {
      "code": "SP1214",
@@ -353,8 +321,7 @@
    "game": "Fortnite",
    "name": "Winterfest free presents",
    "url": "https://www.nintendo-insider.com/fortnite-winterfest-2026-start-date-free-presents/",
-   "note": "Free items, not V-Bucks. Start time not confirmed.",
-   "starts": "2026-12-17T14:00:00Z",
+   "note": "Free presents from today. Items, not V-Bucks.",
    "ends": "2027-01-08T00:00:00Z",
    "art": "gift"
   },
