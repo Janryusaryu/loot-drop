@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T05:43:10Z",
+ "checked": "2026-12-20T19:03:54Z",
  "items": [
   {
    "id": "gp-3900",
@@ -9,7 +9,8 @@
    "name": "Bebok Invasion",
    "store": "Xbox Store",
    "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
-   "note": "The beboks are invading and you're humanity's last hope."
+   "note": "The beboks are invading and you're humanity's last hope.",
+   "art": "monster"
   },
   {
    "id": "gp-3877",
@@ -19,7 +20,8 @@
    "store": "Epic",
    "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
    "note": "Claim PInlody Midnight Gold for free on Epic Games Store!",
-   "ends": "2027-01-09T23:59:00.000Z"
+   "ends": "2027-01-09T23:59:00.000Z",
+   "art": "neon"
   },
   {
    "id": "gp-3876",
@@ -29,42 +31,21 @@
    "store": "Epic",
    "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
    "note": "Download Wondering Heart for free via Epic Games Store!",
-   "ends": "2027-01-09T23:59:00.000Z"
+   "ends": "2027-01-09T23:59:00.000Z",
+   "art": "meadow"
   },
   {
-   "id": "epic-1000xresist-2026-12",
+   "id": "epic-graveyard-keeper-2026-12",
    "cat": "game",
    "kind": "free",
-   "name": "1000xRESIST",
+   "name": "Graveyard Keeper",
    "store": "Epic",
    "url": "https://store.epicgames.com/en-US/free-games",
-   "note": "Epic mystery game #4. Sci-fi story adventure. Ends 4pm today.",
-   "ends": "2026-12-20T16:00:00Z",
-   "art": "space",
-   "top": true
-  },
-  {
-   "id": "epic-mystery-5-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "Epic Mystery Game #5",
-   "store": "Epic",
-   "url": "https://store.epicgames.com/en-US/free-games",
-   "note": "Unlocks 4pm today. 24 hours only.",
-   "starts": "2026-12-20T16:00:00Z",
+   "note": "Epic mystery game #5. Dark, funny graveyard sim. Ends 4pm tomorrow.",
    "ends": "2026-12-21T16:00:00Z",
-   "art": "mystery"
-  },
-  {
-   "id": "steam-vampire-party-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "Vampire Party",
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/5711280/Vampire_Party/",
-   "note": "Surprise 3D co-op party game from the Vampire Survivors team. Grab today.",
-   "ends": "2026-12-20T18:00:00Z",
-   "art": "monster",
+   "art": "corridor",
+   "fans": 18034,
+   "cw": "Mature: gore and dark humour",
    "top": true
   },
   {
@@ -100,8 +81,7 @@
    "url": "https://store.epicgames.com/p/courier-of-the-dead-a4dcd9",
    "note": "Spooky letter-delivery game. Rated Teen.",
    "ends": "2027-01-03T23:00:00Z",
-   "art": "corridor",
-   "top": true
+   "art": "corridor"
   },
   {
    "id": "prime-space-marine-2026-12",
@@ -201,7 +181,8 @@
    "note": "90% off (about £3.12 in UK). Very Positive on Steam.",
    "price": "~£3.12",
    "was": "~£31.30",
-   "fans": 12066
+   "fans": 12066,
+   "art": "sword"
   },
   {
    "id": "cs-half-life-2026-12",
@@ -213,7 +194,8 @@
    "note": "80% off (about £1.56 in UK). Overwhelmingly Positive on Steam.",
    "price": "~£1.56",
    "was": "~£7.82",
-   "fans": 60100
+   "fans": 60100,
+   "art": "corridor"
   },
   {
    "id": "cs-against-the-storm-2026-12",
@@ -225,7 +207,8 @@
    "note": "90% off (about £2.34 in UK). Overwhelmingly Positive on Steam.",
    "price": "~£2.34",
    "was": "~£23.47",
-   "fans": 19557
+   "fans": 19557,
+   "art": "farm"
   },
   {
    "id": "cs-battlefield-1-2026-12",
@@ -237,7 +220,8 @@
    "note": "95% off (about £1.56 in UK). Very Positive on Steam.",
    "price": "~£1.56",
    "was": "~£31.30",
-   "fans": 48015
+   "fans": 48015,
+   "art": "road"
   },
   {
    "id": "cs-deus-ex-human-revolution-director-s-cut-2026-12",
@@ -249,7 +233,8 @@
    "note": "90% off (about £1.56 in UK). Very Positive on Steam.",
    "price": "~£1.56",
    "was": "~£15.65",
-   "fans": 13701
+   "fans": 13701,
+   "art": "neon"
   },
   {
    "id": "switch-little-friends-dogs-cats-2026-12",
@@ -261,7 +246,8 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Little-Friends-Dogs-Cats-1563007.html",
    "note": "95% off on UK eShop. Full Switch release.",
    "price": "£1.99",
-   "was": "£39.99"
+   "was": "£39.99",
+   "art": "bunny"
   },
   {
    "id": "switch-little-friends-puppy-island-2026-12",
@@ -273,7 +259,8 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Little-Friends-Puppy-Island-2390470.html",
    "note": "95% off on UK eShop. Full Switch release.",
    "price": "£1.49",
-   "was": "£29.99"
+   "was": "£29.99",
+   "art": "meadow"
   },
   {
    "id": "switch-lego-the-incredibles-2026-12",
@@ -285,7 +272,8 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/LEGO-The-Incredibles-1383087.html",
    "note": "94% off on UK eShop. Full Switch release.",
    "price": "£2.99",
-   "was": "£49.99"
+   "was": "£49.99",
+   "art": "blocks"
   },
   {
    "id": "switch-immortals-fenyx-rising-2026-12",
@@ -297,7 +285,8 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/IMMORTALS-FENYX-RISING-1864799.html",
    "note": "93% off on UK eShop. Full Switch release.",
    "price": "£3.49",
-   "was": "£49.99"
+   "was": "£49.99",
+   "art": "temple"
   },
   {
    "id": "steam-astroneer-2026-12",
@@ -311,8 +300,7 @@
    "was": "£23.99",
    "ends": "2027-01-04T18:00:00Z",
    "art": "space",
-   "fans": 110000,
-   "top": true
+   "fans": 110000
   },
   {
    "id": "steam-disco-elysium-2026-12",
@@ -327,8 +315,8 @@
    "ends": "2027-01-04T18:00:00Z",
    "art": "corridor",
    "fans": 96000,
-   "top": true,
-   "cw": "18+ / Mature — adult themes and strong language"
+   "cw": "18+ / Mature — adult themes and strong language",
+   "top": true
   },
   {
    "id": "steam-mass-effect-le-2026-12",
