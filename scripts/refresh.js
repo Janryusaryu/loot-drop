@@ -151,6 +151,82 @@ async function fetchCheapShark() {
   return out;
 }
 
+async function fetchSwitch() {
+  const url = 'https://searching.nintendo-europe.com/en/select?q=*&fq=type:GAME%20AND%20price_has_discount_b:true%20AND%20price_discounted_f:[0.5%20TO%205]%20AND%20price_discount_percentage_f:[75%20TO%2099]%20AND%20physical_version_b:true&sort=price_discount_percentage_f%20desc&rows=12&wt=json';
+  const res = await fetch(url, { headers: UA });
+  if (!res.ok) throw new Error('Nintendo UK API ' + res.status);
+  const docs = (await res.json())?.response?.docs || [];
+  const out = [];
+  for (const d of docs) {
+    const title = String(d.title || '').replace(/®|™/g, '').trim();
+    const price = Number(d.price_discounted_f);
+    const was = Number(d.price_regular_f);
+    const pct = Math.round(Number(d.price_discount_percentage_f || 0));
+    if (!title || !(price > 0) || price > 5 || was < 25) continue;
+    const path = String(d.url || '').startsWith('/') ? d.url : '/' + d.url;
+    const is18 = Number(d.age_rating_value) >= 18;
+    out.push({
+      id: `switch-${slug(title)}-${ym}`,
+      cat: 'game',
+      kind: 'cheap',
+      platform: 'switch',
+      name: title,
+      store: 'Nintendo eShop',
+      url: `https://www.nintendo.com${path}`,
+      note: `${pct}% off on UK eShop. Full Switch release.`,
+      price: `£${price.toFixed(2)}`,
+      was: `£${was.toFixed(2)}`,
+      ...(is18 ? { cw: '18+ / Mature' } : {})
+    });
+    if (out.length >= 4) break;
+  }
+  return out;
+}
+
+async function fetchHotUKDeals() {
+  const out = [];
+  const seen = new Set();
+  for (const feed of ['https://www.hotukdeals.com/rss/hot', 'https://www.hotukdeals.com/rss/new']) {
+    try {
+      const res = await fetch(feed, { headers: UA });
+      if (!res.ok) continue;
+      const xml = await res.text();
+      for (const m of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+        const block = m[1];
+        const cat = (block.match(/<category>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/category>/) || [])[1] || '';
+        const titleRaw = (block.match(/<title>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/title>/) || [])[1] || '';
+        const link = (block.match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '';
+        const priceStr = (block.match(/price="([^"]+)"/) || [])[1] || '';
+        const merch = (block.match(/pepper:merchant[^>]*name="([^"]+)"/) || [])[1] || '';
+        if (!/gaming/i.test(cat) && !/(ps4|ps5|playstation|xbox|nintendo|switch|eshop)/i.test(titleRaw)) continue;
+        if (/(controller|headset|console|subscription|gift card|top-?up|membership|mouse|keyboard|chair|monitor|desk|tea towel|cooker)/i.test(titleRaw)) continue;
+        const num = priceStr.toLowerCase() === 'free' ? 0 : parseFloat(priceStr.replace(/[^0-9.]/g, ''));
+        if (isNaN(num) || num > 5) continue;
+        let platform;
+        if (/(ps5|ps4|playstation)/i.test(titleRaw + ' ' + merch)) platform = 'ps';
+        else if (/xbox/i.test(titleRaw + ' ' + merch)) platform = 'xbox';
+        else if (/(switch|nintendo|eshop)/i.test(titleRaw + ' ' + merch)) platform = 'switch';
+        else continue;
+        const clean = titleRaw.replace(/^\d+°\s*-\s*/, '').replace(/\s*\([^)]*£[^)]*\)/g, '').trim();
+        if (!clean || seen.has(norm(clean)) || !/^https:\/\//.test(link)) continue;
+        seen.add(norm(clean));
+        out.push({
+          id: `hukd-${platform}-${slug(clean)}-${ym}`,
+          cat: 'game',
+          kind: num === 0 ? 'free' : 'cheap',
+          platform,
+          name: clean.slice(0, 80),
+          store: merch || (platform === 'ps' ? 'PlayStation Store' : platform === 'xbox' ? 'Xbox Store' : 'Nintendo eShop'),
+          url: link,
+          note: 'Spotted on HotUKDeals UK.',
+          ...(num > 0 ? { price: `£${num.toFixed(2)}` } : {})
+        });
+      }
+    } catch {}
+  }
+  return out.slice(0, 4);
+}
+
 const HOYO = [
   { api: 'genshin', id: 'genshin-codes-2026-12', game: 'Genshin Impact', unit: 'Primogems', redeem: c => `https://genshin.hoyoverse.com/en/gift?code=${c}`, starter: 'GENSHINGIFT' },
   { api: 'hkrpg', id: 'hsr-codes-2026-12', game: 'Honkai: Star Rail', unit: 'Stellar Jade', redeem: c => `https://hsr.hoyoverse.com/gift?code=${c}`, starter: 'STARRAILGIFT' },
@@ -288,7 +364,9 @@ Rules:
   for (const [label, fn, bucket] of [
     ['Epic', fetchEpic, addedFree],
     ['GamerPower', fetchGamerPower, addedFree],
-    ['CheapShark', fetchCheapShark, addedCheap]
+    ['CheapShark', fetchCheapShark, addedCheap],
+    ['Nintendo UK', fetchSwitch, addedCheap],
+    ['HotUKDeals', fetchHotUKDeals, addedCheap]
   ]) {
     try {
       const found = await fn();
