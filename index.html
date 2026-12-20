@@ -61,6 +61,10 @@ h1{font:400 clamp(30px,8vw,44px)/1.05 Bungee,Outfit,sans-serif}
 .wh{display:block;font-size:14px;font-weight:600;color:var(--soft);margin-top:2px}
 .soon{color:light-dark(#b93419,#ff8a70)!important}
 .done .art svg,.done .art img{opacity:.35}
+.cw .art svg,.cw .art img{filter:blur(14px);transform:scale(1.12)}
+.cwb{position:absolute;inset:0;background:rgba(20,14,4,.48);display:grid;place-items:center;padding:10px;text-align:center}
+.cwb b,.cwp{background:#b3261e;color:#fff;font-size:13px;font-weight:800;padding:5px 11px;border-radius:999px}
+.gate{padding:28px 20px max(24px,env(safe-area-inset-bottom,0px));display:grid;gap:12px;text-align:center;justify-items:center}
 .tick{position:absolute;right:8px;bottom:8px;background:#00695c;color:#fff;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;font-weight:800}
 .feat{width:min(86vw,560px);position:relative}
 .feat .art{aspect-ratio:16/10}
@@ -159,7 +163,8 @@ let plat='';try{plat=localStorage.getItem('lootPlat')||''}catch(e){}
 if(!PLATS.some(p=>p[0]===plat))plat='';
 /* Game money suits every platform. Games without a platform are PC. */
 const onPlat=i=>!plat||money(i)&&!i.platform||(i.platform||'pc')===plat;
-let items=[],cat='all',game='',hide=false,claimed=new Set(),ready=false,open='';
+let items=[],cat='all',game='',hide=false,claimed=new Set(),shown=new Set(),ready=false,open='';
+const cwText=i=>i.cw===true?'18+ / Mature':(typeof i.cw==='string'&&i.cw.trim()?i.cw.trim():'');
 try{claimed=new Set(JSON.parse(localStorage.getItem('lootClaimed')||'[]'))}catch(e){}
 const save=()=>{try{localStorage.setItem('lootClaimed',JSON.stringify([...claimed]))}catch(e){}};
 const span=ms=>{const m=Math.max(1,Math.round(ms/6e4));if(m<60)return m+'m';const h=Math.floor(m/60);return h<48?h+'h '+m%60+'m':Math.floor(h/24)+' days'};
@@ -172,8 +177,8 @@ const liveCodes=i=>(Array.isArray(i.codes)?i.codes:[]).filter(c=>!(Date.parse(c.
 const col=i=>COL[label(i).toLowerCase().split(/[ :]/)[0]]||'#555';
 const tag=i=>`<span class="tag ${i.kind==='free'?'free':'cheap'}">${i.kind==='free'?'FREE':esc(i.price||'Cheap')}</span>`;
 const badge=i=>`<span class="store" style="background:${col(i)}">${esc(label(i))}</span>`;
-function tile(i){const w=when(i),got=claimed.has(idOf(i));return `<button class="tile${got?' done':''}" data-id="${esc(idOf(i))}"><span class="art">${pic(i)}${badge(i)}${tag(i)}${got?'<span class="tick" aria-label="Claimed">✓</span>':''}</span><span class="nm">${esc(i.name)}</span><span class="wh${w.soon?' soon':''}">${esc(w.t)}</span></button>`}
-function feat(i){const w=when(i);return `<button class="tile feat" data-id="${esc(idOf(i))}"><span class="art">${pic(i)}${badge(i)}</span><span class="cap">${tag(i)}<b>${esc(i.name)}</b><i>${esc(w.t)}</i></span></button>`}
+function tile(i){const w=when(i),got=claimed.has(idOf(i)),m=!!(cwText(i)&&!shown.has(idOf(i)));return `<button class="tile${got?' done':''}${m?' cw':''}" data-id="${esc(idOf(i))}"><span class="art">${pic(i)}${m?'<span class="cwb"><b>Content warning</b></span>':''}${badge(i)}${tag(i)}${got?'<span class="tick" aria-label="Claimed">✓</span>':''}</span><span class="nm">${esc(i.name)}</span><span class="wh${w.soon?' soon':''}">${esc(w.t)}</span></button>`}
+function feat(i){const w=when(i),m=!!(cwText(i)&&!shown.has(idOf(i)));return `<button class="tile feat${m?' cw':''}" data-id="${esc(idOf(i))}"><span class="art">${pic(i)}${m?'<span class="cwb"><b>Content warning</b></span>':''}${badge(i)}</span><span class="cap">${tag(i)}<b>${esc(i.name)}</b><i>${esc(w.t)}</i></span></button>`}
 const shelf=(t,sub,list,to,f=tile)=>list.length?`<section class="shelf"><div class="hd"><h2>${t}${sub?`<small>${sub}</small>`:''}</h2>${to?`<button class="all" data-cat="${to}" aria-label="See all: ${t}">See all</button>`:''}<button class="nav" data-d="-1" aria-label="Scroll ${t} left">${ic('l')}</button><button class="nav" data-d="1" aria-label="Scroll ${t} right">${ic('r')}</button></div><div class="rail" data-rail="${t}">${list.map(f).join('')}</div></section>`:'';
 const CATS=[['all','Home','all'],['free','Free games','free'],['cheap','Cheap games','cheap'],['money','Game money','money'],['pop','Popular','pop'],['soon','Ending soon','soon']];
 const PICK={free:i=>!money(i)&&i.kind==='free',cheap:i=>!money(i)&&i.kind!=='free',money,pop:i=>!money(i)&&i.fans>0,soon:i=>!!when(i).soon};
@@ -192,7 +197,9 @@ function render(){if(!ready)return;
  else{const l=pool(cat,src).filter(i=>!game||label(i)===game);h=l.length?`<section class="shelf"><div class="hd"><h2>${CATS.find(c=>c[0]===cat)[1]}${cat==='pop'?'<small>Today’s deals with the most Steam reviews</small>':''}</h2></div><div class="grid">${l.map(tile).join('')}</div></section>`:''}
  $('list').innerHTML=h||'<p class="empty">Nothing here right now. Try another category.</p>';
  document.querySelectorAll('#list [data-rail]').forEach(r=>{if(keep[r.dataset.rail])r.scrollLeft=keep[r.dataset.rail]})}
-function sheet(){const i=items.find(x=>idOf(x)===open);if(!i)return;const w=when(i),got=claimed.has(open),url=safe(i.url),cs=liveCodes(i),used=order.filter(k=>cs.some(c=>tkey(c)===k));
+function sheet(){const i=items.find(x=>idOf(x)===open);if(!i)return;const cw=cwText(i);
+ if(cw&&!shown.has(open)){$('dlg').innerHTML=`<button class="x" aria-label="Close">${ic('x')}</button><div class="gate"><span class="cwp">Content warning</span><h2 id="dt">${esc(i.name)}</h2><p>${esc(cw)}</p><div class="row act" style="width:100%"><button class="btn reveal">Show deal</button><button class="got cancel">Cancel</button></div></div>`;return}
+ const w=when(i),got=claimed.has(open),url=safe(i.url),cs=liveCodes(i),used=order.filter(k=>cs.some(c=>tkey(c)===k));
  $('dlg').innerHTML=`<button class="x" aria-label="Close">${ic('x')}</button><span class="art">${pic(i)}</span><div class="in"><div class="row">${badge(i)}<span class="wh${w.soon?' soon':''}" style="margin:0">${esc(w.t||'Ended')}</span></div><h2 id="dt">${esc(i.name)}</h2><p class="big">${i.kind==='free'?'FREE':esc(i.price||'Cheap')}${i.was?`<s>${esc(i.was)}</s>`:''}</p>${i.note?`<p>${esc(i.note)}</p>`:''}${cs.length?`<ul class="codes">${cs.map(c=>`<li><div><em class="ty ${tkey(c)}">${TYPES[tkey(c)][0]}</em><b>${esc(c.code)}</b><span>${esc(c.gives)}${Date.parse(c.ends)?' · '+esc(when(c).t):''}</span></div><button class="copy" data-code="${esc(c.code)}">Copy</button>${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">Redeem</a>`:''}</li>`).join('')}</ul><div class="key">${used.map(k=>`<div><span class="ty ${k}">${TYPES[k][0]}</span>${TYPES[k][1]}</div>`).join('')}</div>`:''}<div class="row act">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${cs.length?'More info':'Get it'}</a>`:''}<button class="got" aria-pressed="${got}">${got?'Claimed ✓':'Mark claimed'}</button><button class="shr">Share</button></div></div>`}
 $('cats').innerHTML=CATS.map(([k,n,g])=>`<button class="cat" data-cat="${k}" aria-pressed="${k==='all'}">${ic(g)}${n}</button>`).join('');
 const go=c=>{cat=c;game='';render()};
@@ -206,7 +213,8 @@ $('list').onclick=e=>{const n=e.target.closest('.nav'),a=e.target.closest('.all'
  else if(a){go(a.dataset.cat);$('cats').scrollIntoView()}
  else if(t){open=t.dataset.id;sheet();$('dlg').showModal();$('dlg').scrollTop=0}};
 $('list').onkeydown=e=>{const t=e.target.closest('.rail .tile');if(!t||!/^Arrow(Left|Right)$/.test(e.key))return;const n=e.key==='ArrowRight'?t.nextElementSibling:t.previousElementSibling;if(n){e.preventDefault();n.focus({preventScroll:true});n.scrollIntoView({block:'nearest',inline:'start',behavior:calm.matches?'auto':'smooth'})}};
-$('dlg').onclick=async e=>{if(e.target===$('dlg')||e.target.closest('.x')){$('dlg').close();return}
+$('dlg').onclick=async e=>{if(e.target===$('dlg')||e.target.closest('.x,.cancel')){$('dlg').close();return}
+ if(e.target.closest('.reveal')){shown.add(open);sheet();return}
  const c=e.target.closest('.copy');if(c){try{await navigator.clipboard.writeText(c.dataset.code);c.textContent='Copied ✓'}catch(x){c.textContent='Hold code to copy'}return}
  const g=e.target.closest('.got');if(g){const on=!claimed.has(open);on?claimed.add(open):claimed.delete(open);save();g.setAttribute('aria-pressed',on);g.textContent=on?'Claimed ✓':'Mark claimed';return}
  const s=e.target.closest('.shr');if(s){const i=items.find(x=>idOf(x)===open);if(!i)return;const price=i.kind==='free'?'FREE':(i.price||'Cheap'),url=safe(i.url)||location.href,text=`${i.name} — ${price}${i.store?' on '+i.store:''}`;
