@@ -1,29 +1,65 @@
 {
- "checked": "2026-12-17T17:05:00Z",
+ "checked": "2026-12-20T05:18:00Z",
  "items": [
   {
-   "id": "epic-my-time-at-sandrock-2026-12",
+   "id": "epic-1000xresist-2026-12",
    "cat": "game",
    "kind": "free",
-   "name": "My Time at Sandrock",
+   "name": "1000xRESIST",
    "store": "Epic",
    "url": "https://store.epicgames.com/en-US/free-games",
-   "note": "Epic mystery game #2. Cosy desert life sim. Ends 4pm tomorrow.",
-   "ends": "2026-12-18T16:00:00Z",
-   "art": "road",
+   "note": "Epic mystery game #4. Sci-fi story adventure. Ends 4pm today.",
+   "ends": "2026-12-20T16:00:00Z",
+   "art": "space",
    "top": true
   },
   {
-   "id": "epic-mystery-3-2026-12",
+   "id": "epic-mystery-5-2026-12",
    "cat": "game",
    "kind": "free",
-   "name": "Epic Mystery Game #3",
+   "name": "Epic Mystery Game #5",
    "store": "Epic",
    "url": "https://store.epicgames.com/en-US/free-games",
-   "note": "24 hours only.",
-   "starts": "2026-12-18T16:00:00Z",
-   "ends": "2026-12-19T16:00:00Z",
+   "note": "Unlocks 4pm today. 24 hours only.",
+   "starts": "2026-12-20T16:00:00Z",
+   "ends": "2026-12-21T16:00:00Z",
    "art": "mystery"
+  },
+  {
+   "id": "steam-vampire-party-2026-12",
+   "cat": "game",
+   "kind": "free",
+   "name": "Vampire Party",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/5711280/Vampire_Party/",
+   "note": "Surprise 3D co-op party game from the Vampire Survivors team. Grab today.",
+   "ends": "2026-12-20T18:00:00Z",
+   "art": "monster",
+   "top": true
+  },
+  {
+   "id": "gog-circle-empires-2026-12",
+   "cat": "game",
+   "kind": "free",
+   "name": "Circle Empires",
+   "store": "GOG",
+   "url": "https://www.gog.com/en/game/circle_empires",
+   "note": "Fast real-time strategy game. DRM-free. Ends tomorrow afternoon.",
+   "ends": "2026-12-21T14:00:00Z",
+   "art": "castle",
+   "top": true
+  },
+  {
+   "id": "epic-mobile-dark-meadow-2026-12",
+   "cat": "game",
+   "kind": "free",
+   "platform": "mobile",
+   "name": "The Dark Meadow",
+   "store": "Epic Mobile",
+   "url": "https://store.epicgames.com/en-US/mobile",
+   "note": "Free on Android worldwide and iOS in the EU via the Epic mobile store.",
+   "ends": "2026-12-24T16:00:00Z",
+   "art": "corridor"
   },
   {
    "id": "epic-courier-of-the-dead-2026-12",
@@ -122,8 +158,66 @@
    "name": "The Coma 2B: Catacomb",
    "store": "Prime",
    "url": "https://luna.amazon.co.uk/claims/home",
-   "note": "New today. Needs Amazon Prime. Code for Epic.",
+   "note": "Needs Amazon Prime. Code for Epic.",
    "art": "corridor"
+  },
+  {
+   "id": "steam-astroneer-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Astroneer",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/361420/ASTRONEER/",
+   "note": "90% off. Space exploration and base building. Steam Winter Sale.",
+   "price": "£2.99",
+   "was": "£23.99",
+   "ends": "2027-01-04T18:00:00Z",
+   "art": "space",
+   "fans": 110000,
+   "top": true
+  },
+  {
+   "id": "steam-disco-elysium-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Disco Elysium - The Final Cut",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/",
+   "note": "90% off. Acclaimed detective RPG. Steam Winter Sale.",
+   "price": "£3.19",
+   "was": "£34.99",
+   "ends": "2027-01-04T18:00:00Z",
+   "art": "corridor",
+   "fans": 96000,
+   "top": true
+  },
+  {
+   "id": "steam-mass-effect-le-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Mass Effect Legendary Edition",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1328670/Mass_Effect_Legendary_Edition/",
+   "note": "3 full sci-fi RPGs remastered. Steam Winter Sale.",
+   "price": "£4.99",
+   "was": "£49.99",
+   "ends": "2027-01-04T18:00:00Z",
+   "art": "space",
+   "fans": 48000
+  },
+  {
+   "id": "steam-hogwarts-legacy-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Hogwarts Legacy",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/990080/Hogwarts_Legacy/",
+   "note": "90% off on PC. Steam Winter Sale.",
+   "price": "£4.99",
+   "was": "£49.99",
+   "ends": "2027-01-04T18:00:00Z",
+   "art": "castle",
+   "fans": 225000
   },
   {
    "id": "gog-tomb-raider-legend-trio-2026-12",
@@ -152,20 +246,6 @@
    "ends": "2027-01-03T07:59:00Z",
    "art": "temple",
    "fans": 3686
-  },
-  {
-   "id": "steam-spyro-reignited-2026-12",
-   "cat": "game",
-   "kind": "cheap",
-   "name": "Spyro Reignited Trilogy",
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/996580/Spyro_Reignited_Trilogy/",
-   "note": "90% off. 3 games. Ends 6pm today.",
-   "price": "£3.49",
-   "was": "£34.99",
-   "ends": "2026-12-17T18:00:00Z",
-   "art": "castle",
-   "fans": 22428
   },
   {
    "id": "gog-metro-exodus-2026-12",
@@ -321,7 +401,7 @@
    "game": "Fortnite",
    "name": "Winterfest free presents",
    "url": "https://www.nintendo-insider.com/fortnite-winterfest-2026-start-date-free-presents/",
-   "note": "Free presents from today. Items, not V-Bucks.",
+   "note": "Daily free presents live now. Items, not V-Bucks.",
    "ends": "2027-01-08T00:00:00Z",
    "art": "gift"
   },
@@ -330,10 +410,16 @@
    "cat": "money",
    "kind": "free",
    "game": "Genshin Impact",
-   "name": "200 Primogems",
+   "name": "240 Primogems",
    "url": "https://www.prydwen.gg/genshin-impact/codes",
-   "note": "4 codes. Needs Adventure Rank 10.",
+   "note": "5 codes. Needs Adventure Rank 10.",
    "codes": [
+    {
+     "code": "TsaritsasCallToArms",
+     "gives": "40 Primogems",
+     "url": "https://genshin.hoyoverse.com/en/gift?code=TsaritsasCallToArms",
+     "type": "new"
+    },
     {
      "code": "PJ2KEBRAYSRM",
      "gives": "60 Primogems",
@@ -367,10 +453,16 @@
    "cat": "money",
    "kind": "free",
    "game": "Honkai: Star Rail",
-   "name": "About 330 Stellar Jade",
+   "name": "About 380 Stellar Jade",
    "url": "https://www.icy-veins.com/honkai-star-rail/redemption-codes",
-   "note": "6 codes. Each works once per account.",
+   "note": "7 codes. Each works once per account.",
    "codes": [
+    {
+     "code": "DSLSPNBREASP",
+     "gives": "50 Stellar Jade",
+     "url": "https://hsr.hoyoverse.com/gift?code=DSLSPNBREASP",
+     "type": "new"
+    },
     {
      "code": "CREATIONNYMPH",
      "gives": "60 Stellar Jade",
