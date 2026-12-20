@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T19:24:17Z",
+ "checked": "2026-12-20T20:42:40Z",
  "freeWorth": {
   "count": 110,
   "gbp": 406
@@ -208,6 +208,47 @@
    "art": "corridor"
   },
   {
+   "id": "hukd-switch-lego-dc-super-villains-nintendo-switch-d-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "LEGO DC Super-Villains Nintendo Switch Digital Download",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/lego-dc-super-villains-nintendo-switch-digital-download-5070306?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lego-dc-super-villains-nintendo-switch-digital-download-5070306",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£4.49"
+  },
+  {
+   "id": "hukd-pc-megabonk-steam-deck-verified-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Megabonk (Steam Deck Verified) - PC/Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/megabonk-steam-deck-verified-pcsteam-5070302?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=megabonk-steam-deck-verified-pcsteam-5070302",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£4.67"
+  },
+  {
+   "id": "hukd-pc-dino-crisis-pc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Dino Crisis - PC",
+   "store": "ShopTo",
+   "url": "https://www.hotukdeals.com/deals/dino-crisis-pc-5070296?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=dino-crisis-pc-5070296",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£2.93"
+  },
+  {
+   "id": "hukd-pc-resident-evil-hd-remaster-pc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Resident Evil HD Remaster - PC",
+   "store": "ShopTo",
+   "url": "https://www.hotukdeals.com/deals/resident-evil-hd-remaster-pc-5070290?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=resident-evil-hd-remaster-pc-5070290",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£2.96"
+  },
+  {
    "id": "cs-lego-star-wars-the-skywalker-saga-galact-2026-12",
    "cat": "game",
    "kind": "cheap",
@@ -217,7 +258,8 @@
    "note": "92% off (about £4.52 in UK). Very Positive on Steam.",
    "price": "~£4.52",
    "was": "~£54.78",
-   "fans": 38780
+   "fans": 38780,
+   "low": true
   },
   {
    "id": "cs-bioshock-2026-12",
@@ -229,7 +271,8 @@
    "note": "83% off (about £2.62 in UK). Very Positive on Steam.",
    "price": "~£2.62",
    "was": "~£15.65",
-   "fans": 12842
+   "fans": 12842,
+   "low": true
   },
   {
    "id": "cs-half-life-2-2026-12",
@@ -289,7 +332,8 @@
    "note": "92% off (about £1.29 in UK). Very Positive on Steam.",
    "price": "~£1.29",
    "was": "~£15.65",
-   "fans": 5999
+   "fans": 5999,
+   "low": true
   },
   {
    "id": "cs-portal-2-2026-12",
@@ -325,7 +369,8 @@
    "note": "90% off (about £1.56 in UK). Overwhelmingly Positive on Steam.",
    "price": "~£1.56",
    "was": "~£15.65",
-   "fans": 20494
+   "fans": 20494,
+   "low": true
   },
   {
    "id": "cs-super-meat-boy-2026-12",
@@ -373,7 +418,8 @@
    "note": "92% off (about £2.62 in UK). Very Positive on Steam.",
    "price": "~£2.62",
    "was": "~£31.30",
-   "fans": 27712
+   "fans": 27712,
+   "low": true
   },
   {
    "id": "cs-sid-meiers-civilization-vi-2026-12",
@@ -397,7 +443,8 @@
    "note": "92% off (about £1.96 in UK). Very Positive on Steam.",
    "price": "~£1.96",
    "was": "~£23.47",
-   "fans": 34283
+   "fans": 34283,
+   "low": true
   },
   {
    "id": "cs-valfaris-2026-12",
@@ -688,7 +735,8 @@
    "price": "~£3.12",
    "was": "~£31.30",
    "fans": 12066,
-   "art": "sword"
+   "art": "sword",
+   "low": true
   },
   {
    "id": "cs-half-life-2026-12",
@@ -714,7 +762,8 @@
    "price": "~£2.34",
    "was": "~£23.47",
    "fans": 19557,
-   "art": "farm"
+   "art": "farm",
+   "low": true
   },
   {
    "id": "cs-battlefield-1-2026-12",
@@ -727,7 +776,8 @@
    "price": "~£1.56",
    "was": "~£31.30",
    "fans": 48015,
-   "art": "road"
+   "art": "road",
+   "low": true
   },
   {
    "id": "cs-deus-ex-human-revolution-director-s-cut-2026-12",

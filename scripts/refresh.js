@@ -237,14 +237,38 @@ async function fetchCheapShark() {
   if (!res.ok) throw new Error('CheapShark API ' + res.status);
   const list = await res.json();
   if (!Array.isArray(list)) return [];
-  const out = [];
+  const picked = [];
   for (const d of list) {
     const savings = Math.round(Number(d.savings || 0));
     const revs = Number(d.steamRatingCount || 0);
     if (savings < 75 || revs < 1500) continue;
+    if (!CS_STORES[String(d.storeID)]) continue;
+    picked.push(d);
+    if (picked.length >= 25) break;
+  }
+  const lowMap = new Map();
+  const ids = [...new Set(picked.map(d => d.gameID).filter(Boolean))];
+  if (ids.length) {
+    try {
+      const gRes = await fetch(`https://www.cheapshark.com/api/1.0/games?ids=${ids.join(',')}`, { headers: UA });
+      if (gRes.ok) {
+        const gJson = await gRes.json();
+        for (const [gid, info] of Object.entries(gJson || {})) {
+          const ever = Number(info?.cheapestPriceEver?.price);
+          if (ever > 0) lowMap.set(String(gid), ever);
+        }
+      }
+    } catch {}
+  }
+  const out = [];
+  for (const d of picked) {
+    const savings = Math.round(Number(d.savings || 0));
+    const revs = Number(d.steamRatingCount || 0);
     const store = CS_STORES[String(d.storeID)];
-    if (!store) continue;
-    const gbp = (Number(d.salePrice) * gbpRate).toFixed(2);
+    const saleUsd = Number(d.salePrice);
+    const everUsd = lowMap.get(String(d.gameID));
+    const isLow = everUsd > 0 && saleUsd <= everUsd + 0.01;
+    const gbp = (saleUsd * gbpRate).toFixed(2);
     const was = (Number(d.normalPrice) * gbpRate).toFixed(2);
     const dealUrl = d.storeID === '1' && d.steamAppID
       ? `https://store.steampowered.com/app/${d.steamAppID}/`
@@ -259,9 +283,9 @@ async function fetchCheapShark() {
       note: `${savings}% off (about £${gbp} in UK). ${d.steamRatingText || 'Well reviewed'} on Steam.`,
       price: `~£${gbp}`,
       was: `~£${was}`,
-      fans: revs
+      fans: revs,
+      ...(isLow ? { low: true } : {})
     });
-    if (out.length >= 25) break;
   }
   return out;
 }
@@ -490,7 +514,13 @@ Rules:
   function pushUnique(found, bucket) {
     for (const item of found) {
       const key = `${norm(item.name)}|${item.platform || 'pc'}`;
-      if (seenIds.has(item.id) || seenKeys.has(key)) continue;
+      if (seenIds.has(item.id) || seenKeys.has(key)) {
+        if (item.low) {
+          const match = existing.find(x => x.id === item.id || `${norm(x.name)}|${x.platform || 'pc'}` === key);
+          if (match) match.low = true;
+        }
+        continue;
+      }
       if (/mystery game/i.test(item.name) && existing.some(x => /mystery game/i.test(x.name))) continue;
       seenIds.add(item.id);
       seenKeys.add(key);
