@@ -20,8 +20,9 @@ const cleanTitle = t => String(t || '')
   .trim();
 
 const CS_STORES = {
-  '1': 'Steam', '3': 'Green Man Gaming', '7': 'GOG', '11': 'Humble',
-  '13': 'Ubisoft', '15': 'Fanatical', '25': 'Epic', '27': 'Gamesplanet'
+  '1': 'Steam', '2': 'GamersGate', '3': 'Green Man Gaming', '7': 'GOG', '11': 'Humble',
+  '13': 'Ubisoft', '15': 'Fanatical', '21': 'WinGameStore', '23': 'GameBillet',
+  '25': 'Epic', '27': 'Gamesplanet'
 };
 
 function detectPlatformAndStore(platformsStr = '') {
@@ -146,7 +147,7 @@ async function fetchCheapShark() {
       was: `~£${was}`,
       fans: revs
     });
-    if (out.length >= 6) break;
+    if (out.length >= 10) break;
   }
   return out;
 }
