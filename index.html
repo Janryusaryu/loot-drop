@@ -82,9 +82,9 @@ dialog .art{aspect-ratio:16/9;border-radius:0;box-shadow:none}
 .row{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
 .in h2{font-size:24px;line-height:1.15;font-weight:800}
 .big{font:400 24px/1.1 Bungee,sans-serif}.big s{font:600 16px Outfit,sans-serif;color:var(--soft);margin-left:6px}
-.btn,.got,.copy{font-weight:800;min-height:48px;padding:0 20px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
-.btn{background:var(--gold);color:var(--gink);border:0}.act>*{flex:1 1 140px}
-.got,.copy{background:transparent;border:2px solid var(--line)}.copy{min-height:44px;padding:0 12px;font-size:14px}
+.btn,.got,.shr,.copy{font-weight:800;min-height:48px;padding:0 20px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
+.btn{background:var(--gold);color:var(--gink);border:0}.act>*{flex:1 1 130px}
+.got,.shr,.copy{background:transparent;border:2px solid var(--line)}.copy{min-height:44px;padding:0 12px;font-size:14px}
 .got[aria-pressed=true]{border-color:var(--teal);color:var(--teal)}
 .codes{list-style:none;margin:0;padding:0}
 .codes li{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
@@ -193,7 +193,7 @@ function render(){if(!ready)return;
  $('list').innerHTML=h||'<p class="empty">Nothing here right now. Try another category.</p>';
  document.querySelectorAll('#list [data-rail]').forEach(r=>{if(keep[r.dataset.rail])r.scrollLeft=keep[r.dataset.rail]})}
 function sheet(){const i=items.find(x=>idOf(x)===open);if(!i)return;const w=when(i),got=claimed.has(open),url=safe(i.url),cs=liveCodes(i),used=order.filter(k=>cs.some(c=>tkey(c)===k));
- $('dlg').innerHTML=`<button class="x" aria-label="Close">${ic('x')}</button><span class="art">${pic(i)}</span><div class="in"><div class="row">${badge(i)}<span class="wh${w.soon?' soon':''}" style="margin:0">${esc(w.t||'Ended')}</span></div><h2 id="dt">${esc(i.name)}</h2><p class="big">${i.kind==='free'?'FREE':esc(i.price||'Cheap')}${i.was?`<s>${esc(i.was)}</s>`:''}</p>${i.note?`<p>${esc(i.note)}</p>`:''}${cs.length?`<ul class="codes">${cs.map(c=>`<li><div><em class="ty ${tkey(c)}">${TYPES[tkey(c)][0]}</em><b>${esc(c.code)}</b><span>${esc(c.gives)}${Date.parse(c.ends)?' · '+esc(when(c).t):''}</span></div><button class="copy" data-code="${esc(c.code)}">Copy</button>${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">Redeem</a>`:''}</li>`).join('')}</ul><div class="key">${used.map(k=>`<div><span class="ty ${k}">${TYPES[k][0]}</span>${TYPES[k][1]}</div>`).join('')}</div>`:''}<div class="row act">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${cs.length?'More info':'Get it'}</a>`:''}<button class="got" aria-pressed="${got}">${got?'Claimed ✓':'Mark claimed'}</button></div></div>`}
+ $('dlg').innerHTML=`<button class="x" aria-label="Close">${ic('x')}</button><span class="art">${pic(i)}</span><div class="in"><div class="row">${badge(i)}<span class="wh${w.soon?' soon':''}" style="margin:0">${esc(w.t||'Ended')}</span></div><h2 id="dt">${esc(i.name)}</h2><p class="big">${i.kind==='free'?'FREE':esc(i.price||'Cheap')}${i.was?`<s>${esc(i.was)}</s>`:''}</p>${i.note?`<p>${esc(i.note)}</p>`:''}${cs.length?`<ul class="codes">${cs.map(c=>`<li><div><em class="ty ${tkey(c)}">${TYPES[tkey(c)][0]}</em><b>${esc(c.code)}</b><span>${esc(c.gives)}${Date.parse(c.ends)?' · '+esc(when(c).t):''}</span></div><button class="copy" data-code="${esc(c.code)}">Copy</button>${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">Redeem</a>`:''}</li>`).join('')}</ul><div class="key">${used.map(k=>`<div><span class="ty ${k}">${TYPES[k][0]}</span>${TYPES[k][1]}</div>`).join('')}</div>`:''}<div class="row act">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${cs.length?'More info':'Get it'}</a>`:''}<button class="got" aria-pressed="${got}">${got?'Claimed ✓':'Mark claimed'}</button><button class="shr">Share</button></div></div>`}
 $('cats').innerHTML=CATS.map(([k,n,g])=>`<button class="cat" data-cat="${k}" aria-pressed="${k==='all'}">${ic(g)}${n}</button>`).join('');
 const go=c=>{cat=c;game='';render()};
 $('cats').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.cat)};
@@ -208,7 +208,10 @@ $('list').onclick=e=>{const n=e.target.closest('.nav'),a=e.target.closest('.all'
 $('list').onkeydown=e=>{const t=e.target.closest('.rail .tile');if(!t||!/^Arrow(Left|Right)$/.test(e.key))return;const n=e.key==='ArrowRight'?t.nextElementSibling:t.previousElementSibling;if(n){e.preventDefault();n.focus({preventScroll:true});n.scrollIntoView({block:'nearest',inline:'start',behavior:calm.matches?'auto':'smooth'})}};
 $('dlg').onclick=async e=>{if(e.target===$('dlg')||e.target.closest('.x')){$('dlg').close();return}
  const c=e.target.closest('.copy');if(c){try{await navigator.clipboard.writeText(c.dataset.code);c.textContent='Copied ✓'}catch(x){c.textContent='Hold code to copy'}return}
- const g=e.target.closest('.got');if(g){const on=!claimed.has(open);on?claimed.add(open):claimed.delete(open);save();g.setAttribute('aria-pressed',on);g.textContent=on?'Claimed ✓':'Mark claimed'}};
+ const g=e.target.closest('.got');if(g){const on=!claimed.has(open);on?claimed.add(open):claimed.delete(open);save();g.setAttribute('aria-pressed',on);g.textContent=on?'Claimed ✓':'Mark claimed';return}
+ const s=e.target.closest('.shr');if(s){const i=items.find(x=>idOf(x)===open);if(!i)return;const price=i.kind==='free'?'FREE':(i.price||'Cheap'),url=safe(i.url)||location.href,text=`${i.name} — ${price}${i.store?' on '+i.store:''}`;
+  if(navigator.share){try{await navigator.share({title:i.name,text,url});return}catch(x){if(x&&x.name==='AbortError')return}}
+  try{await navigator.clipboard.writeText(`${text}\n${url}`);s.textContent='Copied ✓';setTimeout(()=>{if(s.isConnected)s.textContent='Share'},2500)}catch(x){s.textContent='Couldn’t copy'}}};
 $('dlg').onclose=()=>{render();[...document.querySelectorAll('.tile')].find(t=>t.dataset.id===open)?.focus({preventScroll:true})};
 fetch('deals.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{items=Array.isArray(d.items)?d.items:[];ready=true;const c=new Date(d.checked);$('chk').textContent=isNaN(c)?'':'Checked '+c.toLocaleString('en-GB',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});render()}).catch(()=>{$('chk').textContent='Couldn’t load deals.';$('list').innerHTML='<p class="empty">Couldn’t open the deals list. Try reloading.</p>'});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-loaded>6e5)location.reload()});

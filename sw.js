@@ -1,4 +1,4 @@
-const CACHE='loot-v3',SHELL=['./','manifest.webmanifest','bell.js','icons/icon-192.png'];
+const CACHE='loot-v4',SHELL=['./','manifest.webmanifest','bell.js','icons/icon-192.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('loot-')&&n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 /* Newest first. The saved copy is only used when there is no signal. */
