@@ -1,6 +1,36 @@
 {
- "checked": "2026-12-20T05:18:00Z",
+ "checked": "2026-12-20T05:43:10Z",
  "items": [
+  {
+   "id": "gp-3900",
+   "cat": "game",
+   "kind": "free",
+   "platform": "xbox",
+   "name": "Bebok Invasion",
+   "store": "Xbox Store",
+   "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
+   "note": "The beboks are invading and you're humanity's last hope."
+  },
+  {
+   "id": "gp-3877",
+   "cat": "game",
+   "kind": "free",
+   "name": "PInlody Midnight Gold",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
+   "note": "Claim PInlody Midnight Gold for free on Epic Games Store!",
+   "ends": "2027-01-09T23:59:00.000Z"
+  },
+  {
+   "id": "gp-3876",
+   "cat": "game",
+   "kind": "free",
+   "name": "Wondering Heart",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
+   "note": "Download Wondering Heart for free via Epic Games Store!",
+   "ends": "2027-01-09T23:59:00.000Z"
+  },
   {
    "id": "epic-1000xresist-2026-12",
    "cat": "game",
@@ -160,6 +190,114 @@
    "url": "https://luna.amazon.co.uk/claims/home",
    "note": "Needs Amazon Prime. Code for Epic.",
    "art": "corridor"
+  },
+  {
+   "id": "cs-divinity-original-sin-enhanced-edition-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Divinity: Original Sin - Enhanced Edition",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/373420/",
+   "note": "90% off (about £3.12 in UK). Very Positive on Steam.",
+   "price": "~£3.12",
+   "was": "~£31.30",
+   "fans": 12066
+  },
+  {
+   "id": "cs-half-life-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Half-Life",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/70/",
+   "note": "80% off (about £1.56 in UK). Overwhelmingly Positive on Steam.",
+   "price": "~£1.56",
+   "was": "~£7.82",
+   "fans": 60100
+  },
+  {
+   "id": "cs-against-the-storm-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Against the Storm",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1336490/",
+   "note": "90% off (about £2.34 in UK). Overwhelmingly Positive on Steam.",
+   "price": "~£2.34",
+   "was": "~£23.47",
+   "fans": 19557
+  },
+  {
+   "id": "cs-battlefield-1-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Battlefield 1",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1238840/",
+   "note": "95% off (about £1.56 in UK). Very Positive on Steam.",
+   "price": "~£1.56",
+   "was": "~£31.30",
+   "fans": 48015
+  },
+  {
+   "id": "cs-deus-ex-human-revolution-director-s-cut-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Deus Ex: Human Revolution - Director's Cut",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/238010/",
+   "note": "90% off (about £1.56 in UK). Very Positive on Steam.",
+   "price": "~£1.56",
+   "was": "~£15.65",
+   "fans": 13701
+  },
+  {
+   "id": "switch-little-friends-dogs-cats-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Little Friends: Dogs & Cats",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Little-Friends-Dogs-Cats-1563007.html",
+   "note": "95% off on UK eShop. Full Switch release.",
+   "price": "£1.99",
+   "was": "£39.99"
+  },
+  {
+   "id": "switch-little-friends-puppy-island-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Little Friends: Puppy Island",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Little-Friends-Puppy-Island-2390470.html",
+   "note": "95% off on UK eShop. Full Switch release.",
+   "price": "£1.49",
+   "was": "£29.99"
+  },
+  {
+   "id": "switch-lego-the-incredibles-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "LEGO The Incredibles",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/LEGO-The-Incredibles-1383087.html",
+   "note": "94% off on UK eShop. Full Switch release.",
+   "price": "£2.99",
+   "was": "£49.99"
+  },
+  {
+   "id": "switch-immortals-fenyx-rising-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "IMMORTALS FENYX RISING",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/IMMORTALS-FENYX-RISING-1864799.html",
+   "note": "93% off on UK eShop. Full Switch release.",
+   "price": "£3.49",
+   "was": "£49.99"
   },
   {
    "id": "steam-astroneer-2026-12",
@@ -413,26 +551,25 @@
    "game": "Genshin Impact",
    "name": "240 Primogems",
    "url": "https://www.prydwen.gg/genshin-impact/codes",
-   "note": "5 codes. Needs Adventure Rank 10.",
+   "note": "8 active codes. Auto-checked daily.",
    "codes": [
     {
-     "code": "TsaritsasCallToArms",
-     "gives": "40 Primogems",
-     "url": "https://genshin.hoyoverse.com/en/gift?code=TsaritsasCallToArms",
+     "code": "AMONGSNEZHNAYA",
+     "gives": "Mora ×20000, Hero's Wit ×3",
+     "url": "https://genshin.hoyoverse.com/en/gift?code=AMONGSNEZHNAYA",
      "type": "new"
     },
     {
-     "code": "PJ2KEBRAYSRM",
-     "gives": "60 Primogems",
-     "url": "https://genshin.hoyoverse.com/en/gift?code=PJ2KEBRAYSRM",
-     "type": "older",
-     "ends": "2026-12-29T15:59:00Z"
+     "code": "TSARITSASCALLTOARMS",
+     "gives": "40 Primogems",
+     "url": "https://genshin.hoyoverse.com/en/gift?code=TSARITSASCALLTOARMS",
+     "type": "new"
     },
     {
-     "code": "QYJWFB784MFL",
-     "gives": "60 Primogems",
-     "url": "https://genshin.hoyoverse.com/en/gift?code=QYJWFB784MFL",
-     "type": "older"
+     "code": "ULBBS93Q1I7R",
+     "gives": "Mora ×10000, Adventurer's Experience ×10",
+     "url": "https://genshin.hoyoverse.com/en/gift?code=ULBBS93Q1I7R",
+     "type": "new"
     },
     {
      "code": "BDDXLL2RKD9S",
@@ -441,10 +578,28 @@
      "type": "new"
     },
     {
-     "code": "POYMANSXF877",
-     "gives": "20 Primogems",
-     "url": "https://genshin.hoyoverse.com/en/gift?code=POYMANSXF877",
+     "code": "PJ2KEBRAYSRM",
+     "gives": "60 Primogems",
+     "url": "https://genshin.hoyoverse.com/en/gift?code=PJ2KEBRAYSRM",
      "type": "older"
+    },
+    {
+     "code": "ANASTASYA",
+     "gives": "Mora ×20000, Hero's Wit ×2",
+     "url": "https://genshin.hoyoverse.com/en/gift?code=ANASTASYA",
+     "type": "new"
+    },
+    {
+     "code": "QYJWFB784MFL",
+     "gives": "60 Primogems",
+     "url": "https://genshin.hoyoverse.com/en/gift?code=QYJWFB784MFL",
+     "type": "older"
+    },
+    {
+     "code": "GS73XIABBB",
+     "gives": "Mora ×30000, Hero's Wit ×3",
+     "url": "https://genshin.hoyoverse.com/en/gift?code=GS73XIABBB",
+     "type": "new"
     }
    ],
    "art": "meadow"
@@ -456,12 +611,42 @@
    "game": "Honkai: Star Rail",
    "name": "About 380 Stellar Jade",
    "url": "https://www.icy-veins.com/honkai-star-rail/redemption-codes",
-   "note": "7 codes. Each works once per account.",
+   "note": "10 active codes. Auto-checked daily.",
    "codes": [
     {
-     "code": "DSLSPNBREASP",
+     "code": "5S6ZHRWTDNJB",
+     "gives": "60 stellar jade",
+     "url": "https://hsr.hoyoverse.com/gift?code=5S6ZHRWTDNJB",
+     "type": "new"
+    },
+    {
+     "code": "4TKSX77Y58QK",
+     "gives": "30 stellar jade, three traveler’s guides, five condensed aether, four lost gold fragments, and 20k credits",
+     "url": "https://hsr.hoyoverse.com/gift?code=4TKSX77Y58QK",
+     "type": "new"
+    },
+    {
+     "code": "STARRAILGIFT",
      "gives": "50 Stellar Jade",
-     "url": "https://hsr.hoyoverse.com/gift?code=DSLSPNBREASP",
+     "url": "https://hsr.hoyoverse.com/gift?code=STARRAILGIFT",
+     "type": "starter"
+    },
+    {
+     "code": "IFYOUAREREADINGTHIS",
+     "gives": "50-60 Stellar Jade",
+     "url": "https://hsr.hoyoverse.com/gift?code=IFYOUAREREADINGTHIS",
+     "type": "older"
+    },
+    {
+     "code": "FAREWELL",
+     "gives": "60 Stellar Jade",
+     "url": "https://hsr.hoyoverse.com/gift?code=FAREWELL",
+     "type": "older"
+    },
+    {
+     "code": "CTK5DRQVT48F",
+     "gives": "In-game rewards",
+     "url": "https://hsr.hoyoverse.com/gift?code=CTK5DRQVT48F",
      "type": "new"
     },
     {
@@ -477,28 +662,16 @@
      "type": "older"
     },
     {
-     "code": "FAREWELL",
-     "gives": "60 Stellar Jade",
-     "url": "https://hsr.hoyoverse.com/gift?code=FAREWELL",
-     "type": "older"
-    },
-    {
-     "code": "IFYOUAREREADINGTHIS",
-     "gives": "50-60 Stellar Jade",
-     "url": "https://hsr.hoyoverse.com/gift?code=IFYOUAREREADINGTHIS",
-     "type": "older"
+     "code": "AEONAHA",
+     "gives": "In-game rewards",
+     "url": "https://hsr.hoyoverse.com/gift?code=AEONAHA",
+     "type": "new"
     },
     {
      "code": "7B4VU9SSYEVT",
      "gives": "50 Stellar Jade",
      "url": "https://hsr.hoyoverse.com/gift?code=7B4VU9SSYEVT",
      "type": "new"
-    },
-    {
-     "code": "STARRAILGIFT",
-     "gives": "50 Stellar Jade",
-     "url": "https://hsr.hoyoverse.com/gift?code=STARRAILGIFT",
-     "type": "starter"
     }
    ],
    "art": "comet"
