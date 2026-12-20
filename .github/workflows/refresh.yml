@@ -21,6 +21,8 @@ jobs:
         run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Fetch freebies and prune expired deals
         run: node scripts/refresh.js
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - name: Commit and push if deals changed
         id: commit
         run: |
