@@ -1,7 +1,7 @@
-name: Daily deals refresh
+name: Deals refresh (every 4 hours)
 on:
   schedule:
-    - cron: '5 17 * * *'
+    - cron: '5 1,5,9,13,17,21 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,13 +16,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Remember commit before refresh
+      - name: Remember commit for daily digest comparison
         id: prev
-        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-      - name: Fetch freebies and prune expired deals
+        run: |
+          DAY_AGO=$(git rev-list -n 1 --before="23 hours ago" HEAD || true)
+          if [ -n "$DAY_AGO" ]; then
+            echo "sha=$DAY_AGO" >> "$GITHUB_OUTPUT"
+          else
+            echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Fetch deals, freebies and prune expired items
         run: node scripts/refresh.js
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ITAD_API_KEY: ${{ secrets.ITAD_API_KEY }}
       - name: Commit and push if deals changed
         id: commit
         run: |
@@ -32,15 +39,15 @@ jobs:
             git config user.name "Loot Drop Bot"
             git config user.email "actions@users.noreply.github.com"
             git add deals.json
-            git commit -m "Daily deals (auto)"
+            git commit -m "Deals refresh (auto)"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Wait for the website to update
-        if: steps.commit.outputs.changed == 'true'
+        if: steps.commit.outputs.changed == 'true' && (github.event_name == 'workflow_dispatch' || github.event.schedule == '5 17 * * *')
         run: sleep 90
-      - name: Send notifications
-        if: steps.commit.outputs.changed == 'true'
+      - name: Send daily 5pm UK digest notification
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '5 17 * * *'
         run: node scripts/notify.js
         env:
           BEFORE: ${{ steps.prev.outputs.sha }}

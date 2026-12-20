@@ -1,23 +1,38 @@
-// Full-autopilot daily refresh for Loot Drop (zero Claude quota needed).
-// 1. Epic Games Store official API (free games + upcoming mystery games)
-// 2. GamerPower API (major-store freebies across PC, console and mobile)
-// 3. CheapShark API + live USD->GBP FX (top 80%+ off PC deals under ~£5)
-// 4. hoyo-codes.seria.moe (active redeem codes for Genshin, HSR and ZZZ)
-// 5. Optional Gemini API (free tier with Google Search) for UK console sales + Silver Palace / WuWa codes
+// Full-autopilot multi-source refresh for Loot Drop (zero Claude quota needed, zero user tracking).
+// 1. Epic Games Store official API (UK free games + upcoming mystery games)
+// 2. GamerPower API (free games + free in-game loot across PC, console and mobile + live GBP worth)
+// 3. Steam Store UK (native GBP featured specials under £5 at 70%+ off)
+// 4. IsThereAnyDeal API v2 (optional free ITAD_API_KEY for native UK GBP PC deals + All Time Low flags)
+// 5. CheapShark API + live USD->GBP FX (top 75%+ off PC deals under ~£5)
+// 6. Nintendo UK eShop official search API (75%+ off Switch games under £5)
+// 7. HotUKDeals UK Gaming RSS (UK console, retail and PC bargains under £5 or free)
+// 8. hoyo-codes.seria.moe (active redeem codes for Genshin, HSR and ZZZ)
+// 9. Optional Gemini API (free tier with Google Search) for extra UK console sales + codes
 // Keeps hand-curated deals and existing ids intact so OneSignal never double-notifies.
 const fs = require('fs');
 
 const DEALS_PATH = 'deals.json';
-const UA = { 'User-Agent': 'LootDrop/1.0 (https://janryusaryu.github.io/loot-drop/)' };
+const UA = { 'User-Agent': 'LootDrop/1.1 (https://janryusaryu.github.io/loot-drop/)' };
 const now = Date.now();
 const ym = new Date(now).toISOString().slice(0, 7);
 const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const slug = s => norm(s).replace(/\s+/g, '-').slice(0, 40);
 const noOxford = s => String(s || '').replace(/,\s+and\b/g, ' and');
 const cleanTitle = t => String(t || '')
-  .replace(/\s*\([^)]*(giveaway|free|steam|epic|gog|xbox|ps4|ps5|playstation|switch|mobile|android|ios|itch\.io)[^)]*\)/gi, '')
+  .replace(/\s*\([^)]*(giveaway|free|steam|epic|gog|xbox|ps4|ps5|playstation|switch|mobile|android|ios|itch\.?io)[^)]*\)/gi, '')
   .replace(/\s*Giveaway$/i, '')
   .trim();
+
+let cachedGbpRate = null;
+async function getGbpRate() {
+  if (cachedGbpRate) return cachedGbpRate;
+  cachedGbpRate = 0.79;
+  try {
+    const fx = await fetch('https://open.er-api.com/v6/latest/USD').then(r => r.json());
+    if (fx?.rates?.GBP > 0.5 && fx?.rates?.GBP < 1.2) cachedGbpRate = fx.rates.GBP;
+  } catch {}
+  return cachedGbpRate;
+}
 
 const CS_STORES = {
   '1': 'Steam', '2': 'GamersGate', '3': 'Green Man Gaming', '7': 'GOG', '11': 'Humble',
@@ -76,12 +91,12 @@ async function fetchEpic() {
   return out;
 }
 
-async function fetchGamerPower() {
-  const res = await fetch('https://www.gamerpower.com/api/giveaways?type=game&sort-by=date');
-  if (!res.ok) throw new Error('GamerPower API ' + res.status);
+async function fetchGamerPower(type = 'game', limit = 40) {
+  const res = await fetch(`https://www.gamerpower.com/api/giveaways?type=${encodeURIComponent(type)}&sort-by=date`);
+  if (!res.ok) throw new Error(`GamerPower (${type}) API ` + res.status);
   const list = await res.json();
   if (!Array.isArray(list)) return [];
-  const MAJOR = /(steam|epic|gog|xbox|playstation|ps4|ps5|nintendo|switch|android|ios|ubisoft|ea |origin|battle\.net|prime|amazon|humble|fanatical)/i;
+  const MAJOR = /(steam|epic|gog|xbox|playstation|ps4|ps5|nintendo|switch|android|ios|ubisoft|ea |origin|battle\.net|prime|amazon|humble|fanatical|itch\.io)/i;
   const maxAgeMs = 14 * 864e5;
   const out = [];
   for (const g of list) {
@@ -95,30 +110,129 @@ async function fetchGamerPower() {
     const name = cleanTitle(g.title);
     if (!name) continue;
     const { platform, store } = detectPlatformAndStore(plats);
-    const note = (g.description || '').split(/(?<=[.!?])\s+/)[0]?.slice(0, 120) || 'Free game giveaway.';
+    const note = (g.description || '').split(/(?<=[.!?])\s+/)[0]?.slice(0, 120) || (type === 'loot' ? 'Free in-game loot or DLC.' : 'Free game giveaway.');
+    if (type === 'loot') {
+      out.push({
+        id: `gp-loot-${g.id}`,
+        cat: 'money',
+        kind: 'free',
+        ...(platform ? { platform } : {}),
+        game: store,
+        name,
+        url: g.open_giveaway_url || g.gamerpower_url,
+        note: noOxford(note),
+        ...(ends ? { ends } : {})
+      });
+    } else {
+      out.push({
+        id: `gp-${g.id}`,
+        cat: 'game',
+        kind: 'free',
+        ...(platform ? { platform } : {}),
+        name,
+        store,
+        url: g.open_giveaway_url || g.gamerpower_url,
+        note: noOxford(note),
+        ...(ends ? { ends } : {})
+      });
+    }
+    if (out.length >= limit) break;
+  }
+  return out;
+}
+
+async function fetchGamerPowerWorth() {
+  try {
+    const res = await fetch('https://www.gamerpower.com/api/worth');
+    if (!res.ok) return null;
+    const j = await res.json();
+    const count = Number(j?.active_giveaways_number || 0);
+    const usd = parseFloat(String(j?.worth_estimation_usd || '0').replace(/[^0-9.]/g, ''));
+    if (!(count > 0) || !(usd > 0)) return null;
+    const gbpRate = await getGbpRate();
+    return { count, gbp: Math.round(usd * gbpRate) };
+  } catch {
+    return null;
+  }
+}
+
+async function fetchSteamUK() {
+  const res = await fetch('https://store.steampowered.com/api/featuredcategories?cc=gb&l=english', { headers: UA });
+  if (!res.ok) throw new Error('Steam UK API ' + res.status);
+  const items = (await res.json())?.specials?.items || [];
+  const out = [];
+  for (const d of items) {
+    const pct = Number(d.discount_percent || 0);
+    const finalPence = Number(d.final_price || 0);
+    const origPence = Number(d.original_price || 0);
+    if (!d.id || !d.name || pct < 70 || finalPence <= 0 || finalPence > 500) continue;
+    const gbp = (finalPence / 100).toFixed(2);
+    const was = origPence > finalPence ? (origPence / 100).toFixed(2) : null;
+    const ends = d.discount_expiration ? new Date(Number(d.discount_expiration) * 1000).toISOString() : undefined;
     out.push({
-      id: `gp-${g.id}`,
+      id: `steam-${d.id}-${ym}`,
       cat: 'game',
-      kind: 'free',
-      ...(platform ? { platform } : {}),
-      name,
-      store,
-      url: g.open_giveaway_url || g.gamerpower_url,
-      note: noOxford(note),
+      kind: 'cheap',
+      name: d.name,
+      store: 'Steam',
+      url: `https://store.steampowered.com/app/${d.id}/`,
+      note: `${pct}% off on Steam UK.`,
+      price: `£${gbp}`,
+      ...(was ? { was: `£${was}` } : {}),
       ...(ends ? { ends } : {})
     });
+    if (out.length >= 12) break;
+  }
+  return out;
+}
+
+async function fetchITAD() {
+  const key = (process.env.ITAD_API_KEY || '').trim();
+  if (!key) {
+    console.log('ITAD_API_KEY not set — skipping IsThereAnyDeal UK check.');
+    return [];
+  }
+  const url = 'https://api.isthereanydeal.com/deals/v2?country=GB&limit=40&sort=-cut&mature=false';
+  const res = await fetch(url, { headers: { ...UA, 'ITAD-API-Key': key } });
+  if (!res.ok) throw new Error('IsThereAnyDeal API ' + res.status);
+  const list = (await res.json())?.list || [];
+  const out = [];
+  for (const entry of list) {
+    const deal = entry?.deal;
+    const title = entry?.title;
+    if (!title || !deal) continue;
+    const price = Number(deal.price?.amount);
+    const regular = Number(deal.regular?.amount);
+    const cut = Math.round(Number(deal.cut || 0));
+    if (!(price > 0) || price > 5 || cut < 75) continue;
+    const shopName = deal.shop?.name || 'PC Store';
+    const dealUrl = deal.url || '';
+    if (!/^https:\/\//.test(dealUrl)) continue;
+    const histAmt = Number(deal.historyLow?.amount ?? entry?.historyLow?.all?.amount ?? NaN);
+    const isLow = deal.flag === 'H' || (!isNaN(histAmt) && price <= histAmt);
+    const ends = parseDate(deal.expiry);
+    out.push({
+      id: `itad-${slug(title)}-${ym}`,
+      cat: 'game',
+      kind: 'cheap',
+      name: String(title).slice(0, 80),
+      store: shopName,
+      url: dealUrl,
+      note: noOxford(`${cut}% off in UK GBP${isLow ? '. Lowest price ever recorded.' : '.'}`),
+      price: `£${price.toFixed(2)}`,
+      ...(regular > price ? { was: `£${regular.toFixed(2)}` } : {}),
+      ...(ends ? { ends } : {}),
+      ...(isLow ? { low: true } : {})
+    });
+    if (out.length >= 25) break;
   }
   return out;
 }
 
 async function fetchCheapShark() {
-  let gbpRate = 0.79;
-  try {
-    const fx = await fetch('https://open.er-api.com/v6/latest/USD').then(r => r.json());
-    if (fx?.rates?.GBP > 0.5 && fx?.rates?.GBP < 1.2) gbpRate = fx.rates.GBP;
-  } catch {}
+  const gbpRate = await getGbpRate();
   const storeIDs = Object.keys(CS_STORES).join(',');
-  const url = `https://www.cheapshark.com/api/1.0/deals?storeID=${storeIDs}&onSale=1&lowerPrice=0.01&upperPrice=5.5&steamRating=85&sortBy=DealRating&pageSize=15`;
+  const url = `https://www.cheapshark.com/api/1.0/deals?storeID=${storeIDs}&onSale=1&lowerPrice=0.01&upperPrice=5.8&steamRating=80&sortBy=DealRating&pageSize=40`;
   const res = await fetch(url, { headers: UA });
   if (!res.ok) throw new Error('CheapShark API ' + res.status);
   const list = await res.json();
@@ -127,7 +241,7 @@ async function fetchCheapShark() {
   for (const d of list) {
     const savings = Math.round(Number(d.savings || 0));
     const revs = Number(d.steamRatingCount || 0);
-    if (savings < 75 || revs < 3000) continue;
+    if (savings < 75 || revs < 1500) continue;
     const store = CS_STORES[String(d.storeID)];
     if (!store) continue;
     const gbp = (Number(d.salePrice) * gbpRate).toFixed(2);
@@ -147,13 +261,13 @@ async function fetchCheapShark() {
       was: `~£${was}`,
       fans: revs
     });
-    if (out.length >= 10) break;
+    if (out.length >= 25) break;
   }
   return out;
 }
 
 async function fetchSwitch() {
-  const url = 'https://searching.nintendo-europe.com/en/select?q=*&fq=type:GAME%20AND%20price_has_discount_b:true%20AND%20price_discounted_f:[0.5%20TO%205]%20AND%20price_discount_percentage_f:[75%20TO%2099]%20AND%20physical_version_b:true&sort=price_discount_percentage_f%20desc&rows=12&wt=json';
+  const url = 'https://searching.nintendo-europe.com/en/select?q=*&fq=type:GAME%20AND%20price_has_discount_b:true%20AND%20price_discounted_f:[0.5%20TO%205]%20AND%20price_discount_percentage_f:[75%20TO%2099]&sort=price_discount_percentage_f%20desc&rows=30&wt=json';
   const res = await fetch(url, { headers: UA });
   if (!res.ok) throw new Error('Nintendo UK API ' + res.status);
   const docs = (await res.json())?.response?.docs || [];
@@ -163,7 +277,7 @@ async function fetchSwitch() {
     const price = Number(d.price_discounted_f);
     const was = Number(d.price_regular_f);
     const pct = Math.round(Number(d.price_discount_percentage_f || 0));
-    if (!title || !(price > 0) || price > 5 || was < 25) continue;
+    if (!title || !(price > 0) || price > 5 || was < 15) continue;
     const path = String(d.url || '').startsWith('/') ? d.url : '/' + d.url;
     const is18 = Number(d.age_rating_value) >= 18;
     out.push({
@@ -174,20 +288,26 @@ async function fetchSwitch() {
       name: title,
       store: 'Nintendo eShop',
       url: `https://www.nintendo.com${path}`,
-      note: `${pct}% off on UK eShop. Full Switch release.`,
+      note: `${pct}% off on UK eShop. Switch deal.`,
       price: `£${price.toFixed(2)}`,
       was: `£${was.toFixed(2)}`,
       ...(is18 ? { cw: '18+ / Mature' } : {})
     });
-    if (out.length >= 4) break;
+    if (out.length >= 12) break;
   }
   return out;
 }
 
 async function fetchHotUKDeals() {
-  const out = [];
+  const freeOut = [];
+  const cheapOut = [];
   const seen = new Set();
-  for (const feed of ['https://www.hotukdeals.com/rss/hot', 'https://www.hotukdeals.com/rss/new']) {
+  const feeds = [
+    'https://www.hotukdeals.com/rss/tag/gaming',
+    'https://www.hotukdeals.com/rss/hot',
+    'https://www.hotukdeals.com/rss/new'
+  ];
+  for (const feed of feeds) {
     try {
       const res = await fetch(feed, { headers: UA });
       if (!res.ok) continue;
@@ -199,33 +319,37 @@ async function fetchHotUKDeals() {
         const link = (block.match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '';
         const priceStr = (block.match(/price="([^"]+)"/) || [])[1] || '';
         const merch = (block.match(/pepper:merchant[^>]*name="([^"]+)"/) || [])[1] || '';
-        if (!/gaming/i.test(cat) && !/(ps4|ps5|playstation|xbox|nintendo|switch|eshop)/i.test(titleRaw)) continue;
-        if (/(controller|headset|console|subscription|gift card|top-?up|membership|mouse|keyboard|chair|monitor|desk|tea towel|cooker)/i.test(titleRaw)) continue;
+        if (!/gaming/i.test(cat) && !/(ps4|ps5|playstation|xbox|nintendo|switch|eshop|steam|epic games|gog)/i.test(titleRaw)) continue;
+        if (/(controller|headset|console|subscription|gift card|top-?up|membership|mouse|keyboard|chair|monitor|desk|tea towel|cooker|cable|charger|case|ssd|nvme|graphics card|gpu|laptop|vpn|iceland|turkey|argentina|brazil|egypt|nigeria|colombia|eneba|cdkeys|gamivo|kinguin|g2a|instant gaming)/i.test(titleRaw)) continue;
         const num = priceStr.toLowerCase() === 'free' ? 0 : parseFloat(priceStr.replace(/[^0-9.]/g, ''));
         if (isNaN(num) || num > 5) continue;
+        const hay = titleRaw + ' ' + merch;
         let platform;
-        if (/(ps5|ps4|playstation)/i.test(titleRaw + ' ' + merch)) platform = 'ps';
-        else if (/xbox/i.test(titleRaw + ' ' + merch)) platform = 'xbox';
-        else if (/(switch|nintendo|eshop)/i.test(titleRaw + ' ' + merch)) platform = 'switch';
+        if (/(ps5|ps4|playstation)/i.test(hay)) platform = 'ps';
+        else if (/xbox/i.test(hay)) platform = 'xbox';
+        else if (/(switch|nintendo|eshop)/i.test(hay)) platform = 'switch';
+        else if (/(steam|epic|gog|pc)/i.test(hay)) platform = undefined;
         else continue;
         const clean = titleRaw.replace(/^\d+°\s*-\s*/, '').replace(/\s*\([^)]*£[^)]*\)/g, '').trim();
         if (!clean || seen.has(norm(clean)) || !/^https:\/\//.test(link)) continue;
         seen.add(norm(clean));
-        out.push({
-          id: `hukd-${platform}-${slug(clean)}-${ym}`,
+        const item = {
+          id: `hukd-${platform || 'pc'}-${slug(clean)}-${ym}`,
           cat: 'game',
           kind: num === 0 ? 'free' : 'cheap',
-          platform,
+          ...(platform ? { platform } : {}),
           name: clean.slice(0, 80),
-          store: merch || (platform === 'ps' ? 'PlayStation Store' : platform === 'xbox' ? 'Xbox Store' : 'Nintendo eShop'),
+          store: merch || (platform === 'ps' ? 'PlayStation Store' : platform === 'xbox' ? 'Xbox Store' : platform === 'switch' ? 'Nintendo eShop' : 'UK Deal'),
           url: link,
           note: 'Spotted on HotUKDeals UK.',
           ...(num > 0 ? { price: `£${num.toFixed(2)}` } : {})
-        });
+        };
+        if (num === 0) freeOut.push(item);
+        else cheapOut.push(item);
       }
     } catch {}
   }
-  return out.slice(0, 4);
+  return { free: freeOut.slice(0, 6), cheap: cheapOut.slice(0, 12) };
 }
 
 const HOYO = [
@@ -361,54 +485,65 @@ Rules:
   const seenIds = new Set(existing.map(i => i.id));
   const addedFree = [];
   const addedCheap = [];
+  const addedMoney = [];
+
+  function pushUnique(found, bucket) {
+    for (const item of found) {
+      const key = `${norm(item.name)}|${item.platform || 'pc'}`;
+      if (seenIds.has(item.id) || seenKeys.has(key)) continue;
+      if (/mystery game/i.test(item.name) && existing.some(x => /mystery game/i.test(x.name))) continue;
+      seenIds.add(item.id);
+      seenKeys.add(key);
+      bucket.push(item);
+    }
+  }
 
   for (const [label, fn, bucket] of [
     ['Epic', fetchEpic, addedFree],
-    ['GamerPower', fetchGamerPower, addedFree],
+    ['GamerPower games', () => fetchGamerPower('game', 40), addedFree],
+    ['GamerPower loot', () => fetchGamerPower('loot', 10), addedMoney],
+    ['Steam UK', fetchSteamUK, addedCheap],
+    ['IsThereAnyDeal UK', fetchITAD, addedCheap],
     ['CheapShark', fetchCheapShark, addedCheap],
-    ['Nintendo UK', fetchSwitch, addedCheap],
-    ['HotUKDeals', fetchHotUKDeals, addedCheap]
+    ['Nintendo UK', fetchSwitch, addedCheap]
   ]) {
     try {
       const found = await fn();
-      for (const item of found) {
-        const key = `${norm(item.name)}|${item.platform || 'pc'}`;
-        if (seenIds.has(item.id) || seenKeys.has(key)) continue;
-        if (/mystery game/i.test(item.name) && existing.some(x => /mystery game/i.test(x.name))) continue;
-        seenIds.add(item.id);
-        seenKeys.add(key);
-        bucket.push(item);
-      }
+      pushUnique(found, bucket);
     } catch (e) {
       console.error(`${label} fetch failed:`, e.message);
     }
   }
 
+  try {
+    const hukd = await fetchHotUKDeals();
+    pushUnique(hukd.free, addedFree);
+    pushUnique(hukd.cheap, addedCheap);
+  } catch (e) {
+    console.error('HotUKDeals fetch failed:', e.message);
+  }
+
+  const freeWorth = (await fetchGamerPowerWorth()) || cur.freeWorth || undefined;
   const hoyoUpdated = await refreshHoyoCodes(existing);
   let geminiUpdated = 0;
   try {
     const g = await fetchGeminiExtras(existing);
     geminiUpdated = g.updated;
-    for (const item of g.added) {
-      const key = `${norm(item.name)}|${item.platform || 'pc'}`;
-      if (seenIds.has(item.id) || seenKeys.has(key)) continue;
-      seenIds.add(item.id);
-      seenKeys.add(key);
-      addedCheap.push(item);
-    }
+    pushUnique(g.added, addedCheap);
   } catch (e) {
     console.error('Gemini extras failed:', e.message);
   }
 
   const firstCheapIdx = existing.findIndex(i => i.cat === 'game' && i.kind === 'cheap');
   const nextItems = firstCheapIdx >= 0
-    ? [...addedFree, ...existing.slice(0, firstCheapIdx), ...addedCheap, ...existing.slice(firstCheapIdx)]
-    : [...addedFree, ...existing, ...addedCheap];
+    ? [...addedFree, ...existing.slice(0, firstCheapIdx), ...addedCheap, ...existing.slice(firstCheapIdx), ...addedMoney]
+    : [...addedFree, ...existing, ...addedCheap, ...addedMoney];
 
   const out = {
     checked: new Date(now).toISOString().replace(/\.\d{3}Z$/, 'Z'),
+    ...(freeWorth ? { freeWorth } : {}),
     items: nextItems
   };
   fs.writeFileSync(DEALS_PATH, JSON.stringify(out, null, 1) + '\n', 'utf8');
-  console.log(`Refresh complete: +${addedFree.length} free, +${addedCheap.length} cheap, ${hoyoUpdated + geminiUpdated} code lists updated, ${(cur.items || []).length - existing.length} expired, ${nextItems.length} total.`);
+  console.log(`Refresh complete: +${addedFree.length} free, +${addedCheap.length} cheap, +${addedMoney.length} loot, ${hoyoUpdated + geminiUpdated} code lists updated, ${(cur.items || []).length - existing.length} expired, ${nextItems.length} total.`);
 })();
