@@ -1,10 +1,31 @@
 {
- "checked": "2026-12-21T07:10:08Z",
+ "checked": "2026-12-21T18:51:55Z",
  "freeWorth": {
-  "count": 110,
-  "gbp": 406
+  "count": 111,
+  "gbp": 409
  },
  "items": [
+  {
+   "id": "epic-demonic-mahjong-2026-12",
+   "cat": "game",
+   "kind": "free",
+   "name": "Demonic Mahjong",
+   "store": "Epic",
+   "url": "https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d",
+   "note": "Free to keep on Epic Games Store.",
+   "ends": "2026-12-22T16:00:00.000Z",
+   "top": true
+  },
+  {
+   "id": "gp-3894",
+   "cat": "game",
+   "kind": "free",
+   "name": "Circle Empires",
+   "store": "GOG",
+   "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
+   "note": "Build an empire one circle at a time!",
+   "ends": "2026-12-21T23:59:00.000Z"
+  },
   {
    "id": "epic-mystery-game-6-holiday-sale-2026-2026-12",
    "cat": "game",
@@ -69,32 +90,6 @@
    "note": "Download Wondering Heart for free via Epic Games Store!",
    "ends": "2027-01-09T23:59:00.000Z",
    "art": "meadow"
-  },
-  {
-   "id": "epic-graveyard-keeper-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "Graveyard Keeper",
-   "store": "Epic",
-   "url": "https://store.epicgames.com/en-US/free-games",
-   "note": "Epic mystery game #5. Dark, funny graveyard sim. Ends 4pm tomorrow.",
-   "ends": "2026-12-21T16:00:00Z",
-   "art": "corridor",
-   "fans": 18034,
-   "cw": "Mature: gore and dark humour",
-   "top": true
-  },
-  {
-   "id": "gog-circle-empires-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "Circle Empires",
-   "store": "GOG",
-   "url": "https://www.gog.com/en/game/circle_empires",
-   "note": "Fast real-time strategy game. DRM-free. Ends tomorrow afternoon.",
-   "ends": "2026-12-21T14:00:00Z",
-   "art": "castle",
-   "top": true
   },
   {
    "id": "epic-mobile-dark-meadow-2026-12",
@@ -206,6 +201,126 @@
    "url": "https://luna.amazon.co.uk/claims/home",
    "note": "Needs Amazon Prime. Code for Epic.",
    "art": "corridor"
+  },
+  {
+   "id": "hukd-pc-control-ultimate-edition-pc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "CONTROL Ultimate Edition (PC)",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/control-ultimate-edition-pc-5071128?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=control-ultimate-edition-pc-5071128",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£3.29"
+  },
+  {
+   "id": "hukd-xbox-mortal-kombat-11-ultimate-xbox-one-xbox--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Mortal Kombat 11 Ultimate (Xbox One / Xbox Series X|S)",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/mortal-kombat-11-ultimate-xbox-one-xbox-series-xs-5071117?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=mortal-kombat-11-ultimate-xbox-one-xbox-series-xs-5071117",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£4.99"
+  },
+  {
+   "id": "hukd-ps-the-walking-dead-the-complete-first-seas-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "The Walking Dead: The Complete First Season PS4/PS5",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/the-walking-dead-the-complete-first-season-ps4ps5-5071114?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-walking-dead-the-complete-first-season-ps4ps5-5071114",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£2.59"
+  },
+  {
+   "id": "hukd-xbox-metro-saga-bundle-xbox-one-xbox-series-x-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Metro Saga Bundle (Xbox One / Xbox Series X|S)",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/metro-saga-bundle-xbox-one-xbox-series-xs-5071111?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=metro-saga-bundle-xbox-one-xbox-series-xs-5071111",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£4.99"
+  },
+  {
+   "id": "hukd-ps-lego-star-wars-the-skywalker-saga-ps4-ps-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "LEGO Star Wars: The Skywalker Saga (PS4/PS5)",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/lego-star-wars-the-skywalker-saga-ps4ps5-5071108?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lego-star-wars-the-skywalker-saga-ps4ps5-5071108",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£4.99"
+  },
+  {
+   "id": "hukd-xbox-flipping-death-xbox-one-xbox-series-x-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Flipping Death - XBOX One / XBOX Series X|S",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/flipping-death-xbox-one-xbox-series-xs-5071079?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=flipping-death-xbox-one-xbox-series-xs-5071079",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£0.79"
+  },
+  {
+   "id": "hukd-xbox-xbox-battlefield-4-battlefield-1-99p-bat-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "[Xbox] Battlefield 4 // Battlefield 1 - 99p // Battlefield V - £1.74",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/xbox-xsone-battlefield-4-b4-premium-ps174-battlefield-1-99p-b1-revolution-ps174-battlefield-v-definitive-edition-ps224-5071016?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=xbox-xsone-battlefield-4-b4-premium-ps174-battlefield-1-99p-b1-revolution-ps174-battlefield-v-definitive-edition-ps224-5071016",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£0.74"
+  },
+  {
+   "id": "hukd-switch-limbo-inside-2-09-nintendo-switch-game-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Limbo / Inside £2.09 - Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/limbo-ps104-inside-ps209-on-nintendo-switch-90-nintendo-eshop-5071002?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=limbo-ps104-inside-ps209-on-nintendo-switch-90-nintendo-eshop-5071002",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£1.04"
+  },
+  {
+   "id": "hukd-xbox-battlefield-2042-xbox-one-xbox-series-x--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Battlefield 2042 Xbox One / Xbox Series X|S",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/battlefield-2042-xbox-one-xbox-series-xs-5071001?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=battlefield-2042-xbox-one-xbox-series-xs-5071001",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£2.99"
+  },
+  {
+   "id": "hukd-xbox-thehunter-call-of-the-wild-xbox-game-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "theHunter: Call of the Wild - xBox Game",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/thehunter-call-of-the-wild-5070958?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=thehunter-call-of-the-wild-5070958",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£3.59"
+  },
+  {
+   "id": "hukd-xbox-white-shadows-xbox-series-x-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "White Shadows - XBOX Series X|S",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/white-shadows-xbox-series-xs-5070937?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=white-shadows-xbox-series-xs-5070937",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£1.69"
   },
   {
    "id": "cs-fell-seal-arbiter-s-mark-2026-12",
@@ -1605,6 +1720,16 @@
    "url": "https://www.gamerpower.com/open/dave-the-diver-godzilla-content-pack-steam-giveaway",
    "note": "Grab your free Godzilla DLC for DAVE THE DIVER on Steam!",
    "ends": "2026-12-31T23:59:00.000Z"
+  },
+  {
+   "id": "gp-loot-3903",
+   "cat": "money",
+   "kind": "free",
+   "game": "Steam",
+   "name": "Avatar Legends: Tagah Character Pack DLC",
+   "url": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
+   "note": "A new airbender just dropped into the roster.",
+   "ends": "2026-12-27T23:59:00.000Z"
   }
  ]
 }
