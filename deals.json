@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T20:42:40Z",
+ "checked": "2026-12-21T00:21:31Z",
  "freeWorth": {
   "count": 110,
   "gbp": 406
@@ -206,6 +206,128 @@
    "url": "https://luna.amazon.co.uk/claims/home",
    "note": "Needs Amazon Prime. Code for Epic.",
    "art": "corridor"
+  },
+  {
+   "id": "cs-the-forgotten-city-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "The Forgotten City",
+   "store": "Gamesplanet",
+   "url": "https://www.cheapshark.com/redirect?dealID=X6tPhZDMkcJBHaDq%252BCk9xn3FgojXfdFhTLGx%252FBj2Uvk%253D",
+   "note": "87% off (about £2.46 in UK). Overwhelmingly Positive on Steam.",
+   "price": "~£2.46",
+   "was": "~£19.55",
+   "fans": 7540
+  },
+  {
+   "id": "cs-afterimage-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Afterimage",
+   "store": "Gamesplanet",
+   "url": "https://www.cheapshark.com/redirect?dealID=tNXWFbgnv8uJrhAGDp7vWXLLpTFF875VBSN2qkg75e8%253D",
+   "note": "91% off (about £1.71 in UK). Very Positive on Steam.",
+   "price": "~£1.71",
+   "was": "~£19.55",
+   "fans": 1515
+  },
+  {
+   "id": "cs-trine-4-the-nightmare-prince-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Trine 4: The Nightmare Prince",
+   "store": "GamersGate",
+   "url": "https://www.cheapshark.com/redirect?dealID=OEMCNotK8B2Be8GWxAPNnrCcnLb1ZNJg6KlJegympQI%253D",
+   "note": "90% off (about £2.35 in UK). Very Positive on Steam.",
+   "price": "~£2.35",
+   "was": "~£23.46",
+   "fans": 2933
+  },
+  {
+   "id": "hukd-ps-ps4-ps5-tomb-raider-i-iii-remastered-peg-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "[PS4/PS5] Tomb Raider I-III Remastered - PEGI 12",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/ps4ps5-tomb-raider-i-iii-remastered-or-tomb-raider-iv-vi-remastered-ps499-pegi-12-5070399?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ps4ps5-tomb-raider-i-iii-remastered-or-tomb-raider-iv-vi-remastered-ps499-pegi-12-5070399",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£2.49"
+  },
+  {
+   "id": "hukd-pc-freedom-fighters-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Freedom Fighters - PC/Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/steam-freedom-fighters-pc-90-in-the-steam-winter-sale-5070322?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=steam-freedom-fighters-pc-90-in-the-steam-winter-sale-5070322",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£1.13"
+  },
+  {
+   "id": "hukd-switch-jurassic-world-evolution-complete-editio-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Jurassic World Evolution Complete Edition - Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/jurassic-world-evolution-complete-edition-nintendo-switch-game-5070320?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=jurassic-world-evolution-complete-edition-nintendo-switch-game-5070320",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£4.99"
+  },
+  {
+   "id": "hukd-switch-inscryption-nintendo-switch-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Inscryption (Nintendo Switch)",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/nintendo-eshop-inscryption-nintendo-switch-ps449-5070316?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=nintendo-eshop-inscryption-nintendo-switch-ps449-5070316",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£4.49"
+  },
+  {
+   "id": "hukd-switch-the-survivalists-nintendo-switch-game-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "The Survivalists Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/the-survivalists-nintendo-switch-game-5070313?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-survivalists-nintendo-switch-game-5070313",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£2.19"
+  },
+  {
+   "id": "hukd-switch-the-smurfs-mission-vileaf-nintendo-switc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "The Smurfs - Mission Vileaf Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/the-smurfs-mission-vileaf-nintendo-switch-game-5070309?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-smurfs-mission-vileaf-nintendo-switch-game-5070309",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£3.49"
+  },
+  {
+   "id": "hukd-switch-warhammer-40-000-mechanicus-nintendo-swi-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Warhammer 40,000: Mechanicus Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/warhammer-40000-mechanicus-nintendo-switch-game-5070307?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=warhammer-40000-mechanicus-nintendo-switch-game-5070307",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£3.49"
+  },
+  {
+   "id": "hukd-pc-steamworld-dig-1-2-bundle-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "SteamWorld dig 1 + 2 Bundle! PC/Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/steamworld-dig-1-2-bundle-5069537?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=steamworld-dig-1-2-bundle-5069537",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£1.80"
   },
   {
    "id": "hukd-switch-lego-dc-super-villains-nintendo-switch-d-2026-12",
