@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T00:21:31Z",
+ "checked": "2026-12-21T07:10:08Z",
  "freeWorth": {
   "count": 110,
   "gbp": 406
@@ -206,6 +206,116 @@
    "url": "https://luna.amazon.co.uk/claims/home",
    "note": "Needs Amazon Prime. Code for Epic.",
    "art": "corridor"
+  },
+  {
+   "id": "cs-fell-seal-arbiter-s-mark-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Fell Seal: Arbiter's Mark",
+   "store": "Gamesplanet",
+   "url": "https://www.cheapshark.com/redirect?dealID=7jUzn8%252F%252FZmyBp%252FmBiVNqshOwuD8sgElv0jD5rhZhCpU%253D",
+   "note": "91% off (about £2.11 in UK). Very Positive on Steam.",
+   "price": "~£2.11",
+   "was": "~£23.46",
+   "fans": 3456
+  },
+  {
+   "id": "switch-ritual-crown-of-horns-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Ritual: Crown of Horns",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Ritual-Crown-of-Horns-1673856.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£0.89",
+   "was": "£17.99"
+  },
+  {
+   "id": "switch-lacuna-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Lacuna",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Lacuna-2088390.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£0.89",
+   "was": "£17.99"
+  },
+  {
+   "id": "hukd-switch-flipping-death-switch-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Flipping Death (Switch)",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/flipping-death-switch-5070556?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=flipping-death-switch-5070556",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£0.89"
+  },
+  {
+   "id": "hukd-pc-steam-red-orchestra-2-heroes-of-stalingr-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "[Steam] Red Orchestra 2: Heroes of Stalingrad with Rising Storm (PC) -90% £1.49",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/steam-red-orchestra-2-heroes-of-stalingrad-with-rising-storm-pc-90-ps149-5070517?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=steam-red-orchestra-2-heroes-of-stalingrad-with-rising-storm-pc-90-ps149-5070517",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£1.49"
+  },
+  {
+   "id": "hukd-pc-steam-the-coma-2-vicious-sisters-pc-90-1-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "[Steam] The Coma 2: Vicious Sisters (PC) -90% £1.19",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/steam-the-coma-2-vicious-sisters-pc-90-ps119-5070515?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=steam-the-coma-2-vicious-sisters-pc-90-ps119-5070515",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£1.19"
+  },
+  {
+   "id": "hukd-ps-ps4-ps5-immortals-fenyx-rising-gold-edit-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "[PS4/PS5] Immortals Fenyx Rising Gold Edition - PEGI 12",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/ps4ps5-immortals-fenyx-rising-gold-edition-pegi-12-5070447?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ps4ps5-immortals-fenyx-rising-gold-edition-pegi-12-5070447",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£4.99"
+  },
+  {
+   "id": "hukd-ps-planet-of-lana-ps4-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Planet of Lana (PS4/PS5)",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/planet-of-lana-ps4ps5-5070445?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=planet-of-lana-ps4ps5-5070445",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£1.69"
+  },
+  {
+   "id": "hukd-ps-ps4-ni-no-kuni-ii-revenant-kingdom-the-p-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "[PS4] Ni no Kuni II: Revenant Kingdom - The Prince's Edition - PEGI 12",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/ps4-ni-no-kuni-ii-revenant-kingdom-the-princes-edition-pegi-12-5070429?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ps4-ni-no-kuni-ii-revenant-kingdom-the-princes-edition-pegi-12-5070429",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£4.89"
+  },
+  {
+   "id": "hukd-pc-shogun-total-war-collection-pc-drm-free-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "SHOGUN: Total War Collection (PC, DRM-free)",
+   "store": "GOG",
+   "url": "https://www.hotukdeals.com/deals/shogun-total-war-collection-pc-drm-free-ps139-at-gog-5069806?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=shogun-total-war-collection-pc-drm-free-ps139-at-gog-5069806",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£1.39"
   },
   {
    "id": "cs-the-forgotten-city-2026-12",
