@@ -316,8 +316,7 @@ async function fetchITAD() {
 
 async function fetchCheapShark() {
   const gbpRate = await getGbpRate();
-  const storeIDs = Object.keys(CS_STORES).join(',');
-  const url = `https://www.cheapshark.com/api/1.0/deals?storeID=${storeIDs}&onSale=1&lowerPrice=0.01&upperPrice=5.8&steamRating=80&sortBy=DealRating&pageSize=40`;
+  const url = 'https://www.cheapshark.com/api/1.0/deals?storeID=1&onSale=1&lowerPrice=0.01&upperPrice=5.8&steamRating=80&sortBy=DealRating&pageSize=40';
   const res = await fetch(url, { headers: UA });
   if (!res.ok) throw new Error('CheapShark API ' + res.status);
   const list = await res.json();
@@ -327,7 +326,7 @@ async function fetchCheapShark() {
     const savings = Math.round(Number(d.savings || 0));
     const revs = Number(d.steamRatingCount || 0);
     if (savings < 75 || revs < 1500) continue;
-    if (!CS_STORES[String(d.storeID)]) continue;
+    if (String(d.storeID) !== '1' || !d.steamAppID) continue;
     picked.push(d);
     if (picked.length >= 25) break;
   }
@@ -355,17 +354,13 @@ async function fetchCheapShark() {
     const saleUsd = Number(d.salePrice);
     const everUsd = lowMap.get(String(d.gameID));
     const isLow = everUsd > 0 && saleUsd <= everUsd + 0.01;
-    const ukSteam = String(d.storeID) === '1' && d.steamAppID ? steamUkMap.get(String(d.steamAppID)) : null;
-    const estGbp = saleUsd * Math.max(gbpRate, 0.85);
-    const price = ukSteam ? `£${ukSteam.price.toFixed(2)}` : underBracket(estGbp);
-    const was = ukSteam && ukSteam.was > ukSteam.price ? `£${ukSteam.was.toFixed(2)}` : undefined;
-    const verified = !!ukSteam;
-    const priceNote = ukSteam
-      ? 'Verified UK Steam price.'
-      : 'Estimated from USD. Check store for exact UK price.';
-    const dealUrl = d.storeID === '1' && d.steamAppID
-      ? `https://store.steampowered.com/app/${d.steamAppID}/`
-      : `https://www.cheapshark.com/redirect?dealID=${encodeURIComponent(d.dealID)}`;
+    const ukSteam = steamUkMap.get(String(d.steamAppID));
+    if (!ukSteam || ukSteam.price <= 0 || ukSteam.price > 5) continue;
+    const price = `£${ukSteam.price.toFixed(2)}`;
+    const was = ukSteam.was > ukSteam.price ? `£${ukSteam.was.toFixed(2)}` : undefined;
+    const verified = true;
+    const priceNote = 'Verified UK Steam price.';
+    const dealUrl = `https://store.steampowered.com/app/${d.steamAppID}/`;
     const art = d.steamAppID ? steamArt(d.steamAppID) : (httpsUrl(d.thumb) ? { img: httpsUrl(d.thumb), wideImg: httpsUrl(d.thumb) } : {});
     const rating = Number(d.steamRatingPercent) || 0;
     const pctShow = ukSteam?.pct || savings;
@@ -828,7 +823,7 @@ async function enrichCovers(items) {
 
 (async () => {
   const cur = JSON.parse(fs.readFileSync(DEALS_PATH, 'utf8'));
-  const existing = (Array.isArray(cur.items) ? cur.items : []).filter(i => !(Date.parse(i.ends) <= now));
+  const existing = (Array.isArray(cur.items) ? cur.items : []).filter(i => !(Date.parse(i.ends) <= now) && !String(i.url || '').includes('cheapshark.com/redirect'));
 
   const seenKeys = new Set(existing.map(i => `${norm(i.name)}|${i.platform || 'pc'}`));
   const seenIds = new Set(existing.map(i => i.id));
