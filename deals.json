@@ -1,34 +1,33 @@
 {
- "checked": "2026-12-22T11:24:02Z",
+ "checked": "2026-12-22T19:12:06Z",
  "freeWorth": {
-  "count": 112,
-  "gbp": 407
+  "count": 111,
+  "gbp": 402
  },
  "items": [
   {
-   "id": "epic-demonic-mahjong-2026-12",
+   "id": "epic-dungeon-clawler-2026-12",
    "cat": "game",
    "kind": "free",
-   "name": "Demonic Mahjong",
+   "name": "Dungeon Clawler",
    "store": "Epic",
-   "url": "https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d",
+   "url": "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f",
    "note": "Free to keep on Epic Games Store.",
-   "ends": "2026-12-22T16:00:00.000Z",
-   "top": true,
-   "img": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-j76ge.png",
-   "wideImg": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
-   "was": "~£13.29"
+   "ends": "2026-12-23T16:00:00.000Z",
+   "img": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-15ivd.png",
+   "wideImg": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
+   "top": true
   },
   {
-   "id": "epic-mystery-game-6-holiday-sale-2026-2026-12",
+   "id": "epic-mystery-game-8-holiday-sale-2026-2026-12",
    "cat": "game",
    "kind": "free",
-   "name": "Mystery Game 6 - Holiday Sale 2026",
+   "name": "Mystery Game 8 - Holiday Sale 2026",
    "store": "Epic",
    "url": "https://store.epicgames.com/en-US/free-games",
    "note": "24 hours only.",
-   "starts": "2026-12-21T16:00:00.000Z",
-   "ends": "2026-12-22T16:00:00.000Z",
+   "starts": "2026-12-23T16:00:00.000Z",
+   "ends": "2026-12-24T16:00:00.000Z",
    "art": "mystery"
   },
   {
@@ -232,6 +231,99 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-pc-warhammer-40-000-mechanicus-pc-steam-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Warhammer 40,000: Mechanicus (PC Steam key)",
+   "store": "Instant Gaming",
+   "url": "https://www.hotukdeals.com/deals/warhammer-40000-mechanicus-pc-steam-key-ps130-at-instant-gaming-ps249-on-steam-5071891?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=warhammer-40000-mechanicus-pc-steam-key-ps130-at-instant-gaming-ps249-on-steam-5071891",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.30 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673880/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673880/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-hidden-cats-in-christmas-xbox-one-xbox-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Hidden Cats in Christmas - XBOX One / XBOX Series X|S / PC / XBOX Cloud Gaming",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/hidden-cats-in-christmas-xbox-one-xbox-series-xs-pc-xbox-cloud-gaming-5071887?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=hidden-cats-in-christmas-xbox-one-xbox-series-xs-pc-xbox-cloud-gaming-5071887",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.46 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4124880/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4124880/header.jpg"
+  },
+  {
+   "id": "hukd-pc-f-e-a-r-1-2-3-dlc-steam-pc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "F.E.A.R 1, 2, 3 + DLC (Steam PC)",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/fear-1-2-3-dlc-steam-pc-5071788?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=fear-1-2-3-dlc-steam-pc-5071788",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £1.99 on HotUKDeals UK. Check store for live price."
+  },
+  {
+   "id": "hukd-pc-tomb-raider-anniversary-pc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Tomb Raider: Anniversary (PC)",
+   "store": "GOG",
+   "url": "https://www.hotukdeals.com/deals/tomb-raider-anniversary-pc-5071768?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=tomb-raider-anniversary-pc-5071768",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.79 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8000/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg"
+  },
+  {
+   "id": "hukd-pc-reverie-knights-tactics-pc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Reverie Knights Tactics (PC)",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/reverie-knights-tactics-pc-5071740?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=reverie-knights-tactics-pc-5071740",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.54 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1399690/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1399690/header.jpg"
+  },
+  {
+   "id": "hukd-pc-85-steam-deals-from-1-12-the-last-friend-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "85 Steam deals from £1.12 – The Last Friend, Splinter Cell: Pandora Tomorrow £2.",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/85-steam-deals-from-ps112-the-last-friend-splinter-cell-pandora-tomorrow-ps224-mass-effect-2-ps499-pizza-tower-ps749-more-5071709?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=85-steam-deals-from-ps112-the-last-friend-splinter-cell-pandora-tomorrow-ps224-mass-effect-2-ps499-pizza-tower-ps749-more-5071709",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.12 on HotUKDeals UK. Check store for live price."
+  },
+  {
+   "id": "hukd-pc-kids-swimming-goggles-anti-fog-swim-gogg-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Kids Swimming Goggles Anti-fog Swim Goggles Kids 6-14 - Sold by GREATAM LIMITED ",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/kids-swimming-goggles-anti-fog-swim-goggles-kids-6-14-5071895?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=all&amp;utm_content=kids-swimming-goggles-anti-fog-swim-goggles-kids-6-14-5071895",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.80 on HotUKDeals UK. Check store for live price."
   },
   {
    "id": "hukd-switch-owlboy-nintendo-switch-2026-12",
@@ -2005,7 +2097,7 @@
    "game": "Honkai: Star Rail",
    "name": "About 380 Stellar Jade",
    "url": "https://www.icy-veins.com/honkai-star-rail/redemption-codes",
-   "note": "10 active codes. Auto-checked daily.",
+   "note": "8 active codes. Auto-checked daily.",
    "codes": [
     {
      "code": "5S6ZHRWTDNJB",
@@ -2054,18 +2146,6 @@
      "gives": "60 Stellar Jade",
      "url": "https://hsr.hoyoverse.com/gift?code=OMEGA",
      "type": "older"
-    },
-    {
-     "code": "AEONAHA",
-     "gives": "In-game rewards",
-     "url": "https://hsr.hoyoverse.com/gift?code=AEONAHA",
-     "type": "new"
-    },
-    {
-     "code": "7B4VU9SSYEVT",
-     "gives": "50 Stellar Jade",
-     "url": "https://hsr.hoyoverse.com/gift?code=7B4VU9SSYEVT",
-     "type": "new"
     }
    ],
    "art": "comet"
