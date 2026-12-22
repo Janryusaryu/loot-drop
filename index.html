@@ -3,8 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Free and dirt-cheap games for PC, console and mobile, plus game money, refreshed daily.">
-<meta name="robots" content="noindex">
+<meta name="description" content="Free and dirt-cheap games for PC, console and mobile, plus game money, refreshed every hour.">
+<meta property="og:title" content="Loot Drop — Free and dirt-cheap games">
+<meta property="og:description" content="Free games, historic lows and active game codes for PC, PlayStation, Xbox, Switch and mobile, refreshed every hour.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://janryusaryu.github.io/loot-drop/">
+<meta property="og:image" content="https://janryusaryu.github.io/loot-drop/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#ffb703">
 <meta name="apple-mobile-web-app-title" content="Loot Drop">
 <link rel="manifest" href="manifest.webmanifest">
@@ -22,39 +27,47 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Outfit,system-
 button{font:inherit;color:inherit}
 h1,h2,h3,p{margin:0}
 [hidden]{display:none!important}
-.top{background:var(--gold);color:var(--gink);padding:calc(18px + env(safe-area-inset-top,0px)) var(--gut) 20px}
-.bell{margin-left:auto;flex:none;width:48px;height:48px;border:0;border-radius:50%;background:var(--gink);color:var(--gold);display:grid;place-items:center;cursor:pointer}.bell svg{width:24px;height:24px}
+.top{background:var(--gold);color:var(--gink);padding:calc(14px + env(safe-area-inset-top,0px)) var(--gut) 14px}
+.hact{margin-left:auto;display:flex;gap:8px;align-items:center;flex:none}
+.bell,.tbtn{flex:none;width:44px;height:44px;border:0;border-radius:50%;display:grid;place-items:center;cursor:pointer}.bell{background:var(--gink);color:var(--gold)}.tbtn{background:rgba(42,29,0,.14);color:var(--gink)}.bell svg,.tbtn svg{width:22px;height:22px}
 .box{width:100%;height:96px;font:14px ui-monospace,monospace;border:2px solid var(--line);border-radius:12px;padding:10px;background:var(--bg);color:var(--ink);resize:none}
 .in ol{margin:0;padding-left:22px}.in .act .btn{border:0}
-.hero{display:flex;gap:16px;align-items:center}
-.chest{width:84px;height:auto;flex:none}
-h1{font:400 clamp(30px,8vw,44px)/1.05 Bungee,Outfit,sans-serif}
-.sub{font-weight:600;line-height:1.3;margin-top:2px}.chk{font-size:14px;margin-top:4px}.worth{display:inline-block;margin-top:7px;padding:3px 10px;border-radius:999px;background:var(--gink);color:var(--gold);font-size:13px;font-weight:800}.worth[hidden]{display:none}
-.cats{background:var(--gold);color:var(--gink);padding-bottom:16px}
-.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);padding:4px var(--gut) 10px;scrollbar-width:none}
+.hero{display:flex;gap:14px;align-items:center}
+.chest{width:70px;height:auto;flex:none}
+h1{font:400 clamp(26px,7vw,38px)/1.05 Bungee,Outfit,sans-serif}
+.sub{font-weight:600;line-height:1.3;margin-top:2px;font-size:15px}.chk{font-size:13px;margin-top:3px;opacity:.85}.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.worth,.saved{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:800}.worth{background:var(--gink);color:var(--gold)}.saved{background:rgba(42,29,0,.15);color:var(--gink);border:1.5px solid rgba(42,29,0,.32)}.worth[hidden],.saved[hidden]{display:none}
+.cats{background:var(--bg);color:var(--ink);padding:12px 0 4px;border-bottom:1px solid var(--line)}
+.rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);padding:4px var(--gut) 10px;scrollbar-width:none}
 .rail::-webkit-scrollbar{display:none}
 .rail>*{flex:none;scroll-snap-align:start}
-.cat{display:grid;justify-items:center;align-content:center;gap:4px;width:92px;height:84px;border:0;border-radius:16px;background:rgba(42,29,0,.1);font-weight:800;font-size:14px;line-height:1.1;cursor:pointer}
-.cat svg{width:30px;height:30px}
-.cat[aria-pressed=true]{background:var(--gink);color:var(--gold)}
+.cat{display:grid;justify-items:center;align-content:center;gap:4px;width:90px;height:74px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font-weight:800;font-size:13px;line-height:1.1;cursor:pointer}
+.cat svg{width:26px;height:26px}
+.cat[aria-pressed=true]{background:var(--gold);color:var(--gink);border-color:var(--gold)}
 .tools{padding:14px var(--gut) 0;display:flex;flex-wrap:wrap;gap:8px}
 .plats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.plats .chip{flex:none}.plats::-webkit-scrollbar{display:none}
 .chip{font-weight:600;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-:focus-visible{outline:3px solid var(--teal);outline-offset:2px}.top :focus-visible,.cats :focus-visible{outline-color:var(--gink)}
-.shelf{padding-top:22px}
+.srch{position:relative;flex:1 1 220px;max-width:340px;display:flex;align-items:center}
+.srch input{width:100%;min-height:44px;padding:0 38px 0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Outfit,system-ui,sans-serif}
+.srch input::placeholder{color:var(--soft);font-weight:400}
+.srch .clr{position:absolute;right:6px;width:32px;height:32px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-weight:800;cursor:pointer;display:grid;place-items:center}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}.top :focus-visible{outline-color:var(--gink)}
+.shelf{padding-top:20px}
 .hd{display:flex;align-items:center;gap:8px;padding:0 var(--gut) 8px}
-.hd h2{font:400 clamp(20px,5.5vw,26px)/1.1 Bungee,Outfit,sans-serif;flex:1}
+.hd h2{font:800 clamp(21px,5vw,26px)/1.15 Outfit,system-ui,sans-serif;letter-spacing:-.02em;flex:1}
 .hd small{display:block;font:600 14px/1.3 Outfit,sans-serif;color:var(--soft);margin-top:3px}
 .all{border:0;background:none;font-weight:800;min-height:44px;padding:0 4px;color:var(--teal);cursor:pointer;white-space:nowrap}
 .nav{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--card);cursor:pointer;display:none;place-items:center}
 .nav svg{width:18px;height:18px}
 @media(hover:hover) and (min-width:640px){.nav{display:grid}}
 .tile{position:relative;width:clamp(148px,41vw,188px);padding:0;border:0;background:none;text-align:start;cursor:pointer;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start}
-.art{position:relative;display:block;aspect-ratio:3/4;border-radius:16px;overflow:hidden;box-shadow:0 3px 0 var(--line)}
+.art{position:relative;display:block;aspect-ratio:3/4;border-radius:16px;overflow:hidden;box-shadow:0 3px 0 var(--line);background:var(--card)}
 .art svg,.art img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}
-.tag{position:absolute;left:8px;bottom:8px;border-radius:9px;padding:5px 10px;font:400 17px/1.1 Bungee,sans-serif;background:var(--gold);color:var(--gink);max-width:calc(100% - 16px)}
-.tag.cheap{background:#00796b;color:#fff}.low{display:inline-block;font-size:11px;line-height:1.3;font-weight:800;padding:2px 8px;border-radius:999px;background:#2a1d00;color:#ffb703;white-space:nowrap}.art .low{position:absolute;right:8px;top:8px}
+.art::before{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(20,14,4,.62));z-index:1;pointer-events:none}
+.art>*:not(svg):not(img){z-index:2}
+.tag{position:absolute;left:8px;bottom:8px;border-radius:9px;padding:5px 10px;font:400 17px/1.1 Bungee,sans-serif;background:var(--gold);color:var(--gink);max-width:calc(100% - 16px);box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.tag.cheap{background:#f7efe0;color:#1d1a16}.low{display:inline-block;font-size:11px;line-height:1.3;font-weight:800;padding:2px 8px;border-radius:999px;background:rgba(21,18,14,.86);color:#ffb703;border:1px solid rgba(255,183,3,.45);white-space:nowrap}.art .low{position:absolute;right:8px;top:8px}
+.rate{display:inline-block;font-size:12px;line-height:1.3;font-weight:800;padding:3px 8px;border-radius:999px;background:rgba(20,14,4,.82);color:#ffb703;white-space:nowrap}.art .rate{position:absolute;right:8px;bottom:8px}.done .art .rate{bottom:46px}
 .store{display:inline-block;font-size:13px;line-height:1.4;font-weight:800;padding:2px 9px;border-radius:999px;color:#fff;white-space:nowrap}
 .art .store{position:absolute;left:8px;top:8px;max-width:calc(100% - 16px);overflow:hidden;text-overflow:ellipsis}
 .nm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:800;line-height:1.2;margin-top:10px}
@@ -62,10 +75,10 @@ h1{font:400 clamp(30px,8vw,44px)/1.05 Bungee,Outfit,sans-serif}
 .soon{color:light-dark(#b93419,#ff8a70)!important}
 .done .art svg,.done .art img{opacity:.35}
 .cw .art svg,.cw .art img{filter:blur(14px);transform:scale(1.12)}
-.cwb{position:absolute;inset:0;background:rgba(20,14,4,.48);display:grid;place-items:center;padding:10px;text-align:center}
-.cwb b,.cwp{background:#b3261e;color:#fff;font-size:13px;font-weight:800;padding:5px 11px;border-radius:999px}
+.cwb{position:absolute;inset:0;background:rgba(15,12,8,.56);display:grid;place-items:center;padding:10px;text-align:center}
+.cwb b,.cwp{background:rgba(21,18,14,.9);color:#f7efe0;border:1.5px solid rgba(255,183,3,.7);font-size:12px;letter-spacing:.02em;font-weight:800;padding:6px 12px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.4)}
 .gate{padding:28px 20px max(24px,env(safe-area-inset-bottom,0px));display:grid;gap:12px;text-align:center;justify-items:center}
-.tick{position:absolute;right:8px;bottom:8px;background:#00695c;color:#fff;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;font-weight:800}
+.tick{position:absolute;right:8px;bottom:8px;background:var(--gold);color:var(--gink);border-radius:50%;width:32px;height:32px;display:grid;place-items:center;font-weight:800;box-shadow:0 2px 8px rgba(0,0,0,.4)}
 .feat{width:min(86vw,560px);position:relative}
 .feat .art{aspect-ratio:16/10}
 .feat .art::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(20,14,4,.88))}
@@ -73,7 +86,9 @@ h1{font:400 clamp(30px,8vw,44px)/1.05 Bungee,Outfit,sans-serif}
 .feat .cap b{font-size:clamp(20px,5.6vw,28px);line-height:1.1;font-weight:800}
 .feat .cap .tag{position:static}.feat .cap i{font-style:normal;font-weight:600;font-size:15px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:20px 14px;padding:4px var(--gut) 0}
+.grid.bnds{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 .grid .tile{width:100%}
+.tile.bnd{width:clamp(228px,64vw,286px)}.tile.bnd .art{aspect-ratio:16/9}
 .empty{text-align:center;color:var(--soft);padding:48px 16px}
 main{padding-bottom:28px;min-height:50vh}
 footer{color:var(--soft);font-size:14px;padding:18px var(--gut) 32px;border-top:2px solid var(--line)}footer p+p{margin-top:6px}footer a{color:inherit;font-weight:600}
@@ -89,7 +104,7 @@ dialog .art{aspect-ratio:16/9;border-radius:0;box-shadow:none}
 .btn,.got,.shr,.copy{font-weight:800;min-height:48px;padding:0 20px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
 .btn{background:var(--gold);color:var(--gink);border:0}.act>*{flex:1 1 130px}
 .got,.shr,.copy{background:transparent;border:2px solid var(--line)}.copy{min-height:44px;padding:0 12px;font-size:14px}
-.got[aria-pressed=true]{border-color:var(--teal);color:var(--teal)}
+.got[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
 .codes{list-style:none;margin:0;padding:0}
 .codes li{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
 .codes li>div{flex:1 1 150px}
@@ -109,17 +124,23 @@ dialog .art{aspect-ratio:16/9;border-radius:0;box-shadow:none}
 </style>
 </head>
 <body>
-<header class="top"><div class="hero"><svg class="chest" viewBox="0 0 160 140" role="img" aria-label="Loot Drop logo: a treasure chest"><ellipse cx="80" cy="132" rx="62" ry="7" fill="#2a1d00" opacity=".25"/><rect x="18" y="66" width="124" height="62" rx="10" fill="#8a4b14"/><rect x="18" y="66" width="124" height="14" fill="#6b3a0f"/><rect x="30" y="66" width="12" height="62" fill="#2a1d00" opacity=".85"/><rect x="118" y="66" width="12" height="62" fill="#2a1d00" opacity=".85"/><path d="M14 66 Q80 24 146 66 Z" fill="#a85d1c"/><path d="M14 66 Q80 24 146 66" fill="none" stroke="#2a1d00" stroke-width="5" opacity=".85"/><rect x="66" y="74" width="28" height="30" rx="6" fill="#2a1d00"/><rect x="71" y="79" width="18" height="20" rx="4" fill="#ffb703"/><circle cx="80" cy="87" r="3.5" fill="#2a1d00"/><rect x="78.5" y="88" width="3" height="7" fill="#2a1d00"/></svg><div><h1>Loot Drop</h1><p class="sub">Free and dirt-cheap games and game money</p><p class="chk" id="chk">Loading today’s loot…</p><p class="worth" id="worth" hidden></p></div><button class="bell" id="bell" aria-label="Notifications"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a2 2 0 0 0-2 2v.6A6.500 6.500 0 0 0 5.500 11v5L3 18.500V20h18v-1.500L18.500 16v-5A6.500 6.500 0 0 0 14 4.600V4a2 2 0 0 0-2-2zM9.500 21a2.500 2.500 0 0 0 5 0z"/></svg></button></div></header>
+<header class="top"><div class="hero"><svg class="chest" viewBox="0 0 160 140" role="img" aria-label="Loot Drop logo: a treasure chest"><ellipse cx="80" cy="132" rx="62" ry="7" fill="#2a1d00" opacity=".25"/><rect x="18" y="66" width="124" height="62" rx="10" fill="#8a4b14"/><rect x="18" y="66" width="124" height="14" fill="#6b3a0f"/><rect x="30" y="66" width="12" height="62" fill="#2a1d00" opacity=".85"/><rect x="118" y="66" width="12" height="62" fill="#2a1d00" opacity=".85"/><path d="M14 66 Q80 24 146 66 Z" fill="#a85d1c"/><path d="M14 66 Q80 24 146 66" fill="none" stroke="#2a1d00" stroke-width="5" opacity=".85"/><rect x="66" y="74" width="28" height="30" rx="6" fill="#2a1d00"/><rect x="71" y="79" width="18" height="20" rx="4" fill="#ffb703"/><circle cx="80" cy="87" r="3.5" fill="#2a1d00"/><rect x="78.5" y="88" width="3" height="7" fill="#2a1d00"/></svg><div><h1>Loot Drop</h1><p class="sub">Free and dirt-cheap games and game money</p><p class="chk" id="chk">Loading today’s loot…</p><div class="pills"><p class="worth" id="worth" hidden></p><p class="saved" id="saved" hidden></p></div></div><div class="hact"><button class="tbtn" id="theme" aria-label="Switch theme"></button><button class="bell" id="bell" aria-label="Notifications"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a2 2 0 0 0-2 2v.6A6.500 6.500 0 0 0 5.500 11v5L3 18.500V20h18v-1.500L18.500 16v-5A6.500 6.500 0 0 0 14 4.600V4a2 2 0 0 0-2-2zM9.500 21a2.500 2.500 0 0 0 5 0z"/></svg></button></div></div></header>
 <nav class="cats" aria-label="Categories"><div class="rail" id="cats"></div></nav>
 <div class="tools plats" id="plats" role="group" aria-label="I play on"></div>
 <div class="tools" id="tools"></div>
 <main id="list"><p class="empty">Opening the chest…</p></main>
-<footer><p><b>About:</b> Loot Drop is a personal project I made for my family, close friends and me. It is free, private and has zero tracking. Deals refresh every 4 hours, but the app itself only changes as and when I get to it.</p><p><b>Notifications:</b> tap the bell to get one message a day at 5pm UK time saying what’s new. Turn it off any time.</p><p>Ideas are welcome: leave one in <a href="https://github.com/janryusaryu/loot-drop/issues">Suggestions on GitHub</a>.</p><p><b>Stay safe:</b> “free V-Bucks” or “free Robux” generators are scams. Never give your password to get a deal.</p><p>Freebies include public listings from <a href="https://www.gamerpower.com/" target="_blank" rel="noopener">GamerPower</a>. Pictures are Loot Drop’s own drawings, not official game art.</p></footer>
+<footer><p><b>About:</b> Loot Drop tracks free games, historic lows and active game codes across PC, console and mobile. It is free, private and has zero tracking. Deals refresh every hour.</p><p><b>Notifications:</b> tap the bell to get one message a day at 5pm UK time saying what’s new. Turn it off any time.</p><p>Ideas are welcome: leave one in <a href="https://github.com/janryusaryu/loot-drop/issues">Suggestions on GitHub</a>.</p><p><b>Stay safe:</b> “free V-Bucks” or “free Robux” generators are scams. Never give your password to get a deal.</p><p>Freebies include public listings from <a href="https://www.gamerpower.com/" target="_blank" rel="noopener">GamerPower</a>. Game names, logos and cover art belong to their respective owners and official stores, with Loot Drop’s own drawings as fallback.</p></footer>
 <dialog id="dlg" aria-labelledby="dt"></dialog>
 <dialog id="bd" aria-labelledby="bt"></dialog>
 <script>
 {
 const $=i=>document.getElementById(i);
+const SUN='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4.5a1 1 0 0 1 1-1h0a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0zm0 14a1 1 0 0 1 1-1h0a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0zM4.5 11a1 1 0 1 0 0 2h1a1 1 0 1 0 0-2zm14 0a1 1 0 1 0 0 2h1a1 1 0 1 0 0-2zM6.34 6.34a1 1 0 0 1 1.42 0l.7.7a1 1 0 1 1-1.41 1.42l-.71-.71a1 1 0 0 1 0-1.41zm9.9 9.9a1 1 0 0 1 1.42 0l.7.7a1 1 0 1 1-1.41 1.42l-.71-.71a1 1 0 0 1 0-1.41zm1.42-9.9a1 1 0 0 1 0 1.41l-.71.71a1 1 0 0 1-1.41-1.42l.7-.7a1 1 0 0 1 1.42 0zm-9.9 9.9a1 1 0 0 1 0 1.41l-.71.71a1 1 0 0 1-1.41-1.42l.7-.7a1 1 0 0 1 1.42 0zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg>';
+const MOON='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+let theme='dark';try{const s=localStorage.getItem('lootTheme');if(s==='light'||s==='dark')theme=s}catch(e){}
+const applyTheme=t=>{theme=t;document.documentElement.dataset.theme=t;const b=$('theme');if(b){b.innerHTML=t==='dark'?SUN:MOON;b.setAttribute('aria-label',t==='dark'?'Switch to light mode':'Switch to dark mode')}};
+applyTheme(theme);
+$('theme').onclick=()=>{const n=theme==='dark'?'light':'dark';try{localStorage.setItem('lootTheme',n)}catch(e){}applyTheme(n)};
 const COL={steam:'#1b2838',epic:'#2f2f2f',gog:'#7b2bd1',prime:'#0a6ea6',amazon:'#0a6ea6',humble:'#b32020',fanatical:'#a84600',fortnite:'#5b3fd6',roblox:'#b3261e',genshin:'#2c6e8f',honkai:'#4a3a9c',zenless:'#3d3d3d',wuthering:'#1f5f5b',silver:'#4d5663',playstation:'#0070d1',ps:'#0070d1',xbox:'#107c10',nintendo:'#e60012',switch:'#e60012',google:'#01875f',app:'#1d1d1f',mobile:'#1d1d1f'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>typeof u==='string'&&u.startsWith('https://')?u:'';
@@ -154,9 +175,10 @@ farm:['#8fd0ee','#fff3c8',()=>C(60,134,28,'#ffd54a')+P('M0 260Q150 226 300 260V4
 sport:['#57b5e6','#d6f2f5',()=>R(0,150,300,60,'#51606e')+[...Array(20)].map((_,k)=>C(12+k*15,168+k%3*12,5,['#ffd54a','#f7efe0','#d6452a'][k%3])).join('')+P('M0 206H300V400H0Z','#4d9a45')+P('M0 250H300V300H0Z','#5aab50')+C(150,262,46,'#fbfbf7')+P('M150 240L170 254L162 278H138L130 254Z','#26221c')+P('M150 216V240M196 252L170 254M178 298L162 278M122 298L138 278M104 252L130 254','none','stroke="#26221c" stroke-width="5"')]};
 const GUESS=[[/silver palace|detective|noir/i,'noir'],[/winterfest|present|gift/i,'gift'],[/v-bucks|fortnite/i,'coins'],[/roblox|robux|minecraft|lego/i,'blocks'],[/genshin/i,'meadow'],[/star rail/i,'comet'],[/zenless/i,'neon'],[/wuthering/i,'waves'],[/mystery/i,'mystery'],[/tomb|ruin|temple/i,'temple'],[/space|star|galax|alien|40,000/i,'space'],[/dead|blood|horror|evil|doom/i,'monster'],[/race|racing|car|drift|rally|forza/i,'race'],[/farm|valley|harvest/i,'farm'],[/football|fc |nba|golf|sport/i,'sport'],[/metro|train|war/i,'tunnel'],[/dino|jurassic|ark/i,'dino'],[/ship|pirate|sea/i,'ship'],[/puzzle|block/i,'puzzle'],[/castle|kingdom/i,'castle']];
 const artKey=i=>Object.hasOwn(ART,i.art)?i.art:(GUESS.find(([r])=>r.test((i.game||'')+' '+i.name))||[0,'sword'])[1];
-/* A published picture can replace a drawing: "img":"art/name.jpg" */
-const pic=i=>{const [a,b,f]=ART[artKey(i)],ok=typeof i.img==='string'&&/^art\/[\w.-]+$/.test(i.img);return `<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="background:linear-gradient(${a},${b} 62%)">${f()}</svg>`+(ok?`<img src="${esc(i.img)}" alt="" loading="lazy" onerror="this.remove()">`:'')};
-const I={all:'M3 10L12 3l9 7v11h-6v-7H9v7H3z',free:'M3 9h18v4H3zM5 14h6v7H5zM13 14h6v7h-6zM12 8C5 8 6 2 9 3c2 0 3 5 3 5s1-5 3-5c3-1 4 5-3 5z',cheap:'M3 3h9l9 9-9 9-9-9zM8 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',money:'M12 2l9 7-9 13L3 9z',soon:'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5l4 3-1 2-5-4V7z',pop:'M12 2l3 7 7 .6-5.400 4.700L18.300 22 12 18l-6.300 4 1.700-7.700L2 9.600 9 9z',l:'M15 4l-8 8 8 8 2-2-6-6 6-6z',r:'M9 4l8 8-8 8-2-2 6-6-6-6z',x:'M5 3l7 7 7-7 2 2-7 7 7 7-2 2-7-7-7 7-2-2 7-7-7-7z'};
+/* Official store covers with automatic fallback to wide art then Loot Drop's own SVG drawing */
+const imgUrl=u=>typeof u==='string'&&(/^art\/[\w.-]+$/.test(u)||/^https:\/\//.test(u))?u:'';
+const pic=(i,wide)=>{const [a,b,f]=ART[artKey(i)],p=imgUrl(wide?(i.wideImg||i.img):(i.img||i.wideImg)),fb=imgUrl(wide?i.img:i.wideImg),alt=fb&&fb!==p?` data-fb="${esc(fb)}"`:'';return `<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="background:linear-gradient(${a},${b} 62%)">${f()}</svg>`+(p?`<img src="${esc(p)}"${alt} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="if(this.dataset.fb){this.src=this.dataset.fb;delete this.dataset.fb}else{this.remove()}">`:'')};
+const I={all:'M3 10L12 3l9 7v11h-6v-7H9v7H3z',free:'M3 9h18v4H3zM5 14h6v7H5zM13 14h6v7h-6zM12 8C5 8 6 2 9 3c2 0 3 5 3 5s1-5 3-5c3-1 4 5-3 5z',cheap:'M3 3h9l9 9-9 9-9-9zM8 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',bundle:'M12 2L2 7l10 5 10-5-10-5zM2 12l10 5 10-5-2.2-1.1L12 14.8 4.2 10.9 2 12zm0 5l10 5 10-5-2.2-1.1L12 19.8 4.2 15.9 2 17z',money:'M12 2l9 7-9 13L3 9z',soon:'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5l4 3-1 2-5-4V7z',pop:'M12 2l3 7 7 .6-5.400 4.700L18.300 22 12 18l-6.300 4 1.700-7.700L2 9.600 9 9z',l:'M15 4l-8 8 8 8 2-2-6-6 6-6z',r:'M9 4l8 8-8 8-2-2 6-6-6-6z',x:'M5 3l7 7 7-7 2 2-7 7 7 7-2 2-7-7-7 7-2-2 7-7-7-7z'};
 const ic=n=>`<svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="${I[n]}"/></svg>`;
 const idOf=i=>String(i.id||i.name||''),money=i=>i.cat==='money',label=i=>String(i.game||i.store||'Store');
 const PLATS=[['','All'],['pc','PC'],['ps','PlayStation'],['xbox','Xbox'],['switch','Switch'],['mobile','Mobile']];
@@ -164,10 +186,12 @@ let plat='';try{plat=localStorage.getItem('lootPlat')||''}catch(e){}
 if(!PLATS.some(p=>p[0]===plat))plat='';
 /* Game money suits every platform. Games without a platform are PC. */
 const onPlat=i=>!plat||money(i)&&!i.platform||(i.platform||'pc')===plat;
-let items=[],cat='all',game='',hide=false,claimed=new Set(),shown=new Set(),ready=false,open='';
+let items=[],cat='all',game='',q='',hide=false,claimed=new Set(),shown=new Set(),ready=false,open='';
 const cwText=i=>i.cw===true?'18+ / Mature':(typeof i.cw==='string'&&i.cw.trim()?i.cw.trim():'');
 try{claimed=new Set(JSON.parse(localStorage.getItem('lootClaimed')||'[]'))}catch(e){}
 const save=()=>{try{localStorage.setItem('lootClaimed',JSON.stringify([...claimed]))}catch(e){}};
+const moneyNum=s=>{const m=String(s||'').match(/(\d+(?:\.\d+)?)/);return m?parseFloat(m[1]):0};
+function updateSaved(){const el=$('saved');if(!el)return;let n=0,tot=0;for(const i of items){if(!claimed.has(idOf(i)))continue;n++;const w=moneyNum(i.was),p=i.kind==='free'?0:moneyNum(i.price);if(w>p)tot+=w-p}if(n>0){el.textContent=`You claimed ${n}${tot>=1?' · £'+Math.round(tot).toLocaleString('en-GB')+' saved':''}`;el.hidden=false}else{el.hidden=true}}
 const span=ms=>{const m=Math.max(1,Math.round(ms/6e4));if(m<60)return m+'m';const h=Math.floor(m/60);return h<48?h+'h '+m%60+'m':Math.floor(h/24)+' days'};
 function when(i){const n=Date.now(),s=Date.parse(i.starts),e=Date.parse(i.ends);
  if(e<=n)return{over:true};if(s>n)return{t:'Starts in '+span(s-n),later:true};
@@ -177,36 +201,44 @@ const tkey=c=>Object.hasOwn(TYPES,c.type)?c.type:'older',order=Object.keys(TYPES
 const liveCodes=i=>(Array.isArray(i.codes)?i.codes:[]).filter(c=>!(Date.parse(c.ends)<=Date.now())).sort((a,b)=>order.indexOf(tkey(a))-order.indexOf(tkey(b)));
 const col=i=>COL[label(i).toLowerCase().split(/[ :]/)[0]]||'#555';
 const tag=i=>`<span class="tag ${i.kind==='free'?'free':'cheap'}">${i.kind==='free'?'FREE':esc(i.price||'Cheap')}</span>`;
-const badge=i=>`<span class="store" style="background:${col(i)}">${esc(label(i))}</span>`;const lowb=i=>i.low?'<span class="low">All time low</span>':'';
-function tile(i){const w=when(i),got=claimed.has(idOf(i)),m=!!(cwText(i)&&!shown.has(idOf(i)));return `<button class="tile${got?' done':''}${m?' cw':''}" data-id="${esc(idOf(i))}"><span class="art">${pic(i)}${m?'<span class="cwb"><b>Content warning</b></span>':''}${badge(i)}${lowb(i)}${tag(i)}${got?'<span class="tick" aria-label="Claimed">✓</span>':''}</span><span class="nm">${esc(i.name)}</span><span class="wh${w.soon?' soon':''}">${esc(w.t)}</span></button>`}
-function feat(i){const w=when(i),m=!!(cwText(i)&&!shown.has(idOf(i)));return `<button class="tile feat${m?' cw':''}" data-id="${esc(idOf(i))}"><span class="art">${pic(i)}${m?'<span class="cwb"><b>Content warning</b></span>':''}${badge(i)}</span><span class="cap">${tag(i)}<b>${esc(i.name)}</b><i>${esc(w.t)}</i></span></button>`}
+const badge=i=>`<span class="store" style="background:${col(i)}">${esc(label(i))}</span>`;const lowb=i=>i.low?'<span class="low">All time low</span>':(i.games>1?`<span class="low">${i.games} games</span>`:'');const rateb=i=>i.rating>=70?`<span class="rate" aria-label="${i.rating}% positive on Steam">★ ${i.rating}%</span>`:'';
+function tile(i){const w=when(i),got=claimed.has(idOf(i)),m=!!(cwText(i)&&!shown.has(idOf(i))),b=i.cat==='bundle';return `<button class="tile${b?' bnd':''}${got?' done':''}${m?' cw':''}" data-id="${esc(idOf(i))}"><span class="art">${pic(i,b)}${m?'<span class="cwb"><b>Content warning</b></span>':''}${badge(i)}${lowb(i)}${tag(i)}${rateb(i)}${got?'<span class="tick" aria-label="Claimed">✓</span>':''}</span><span class="nm">${esc(i.name)}</span><span class="wh${w.soon?' soon':''}">${esc(w.t)}</span></button>`}
+function feat(i){const w=when(i),m=!!(cwText(i)&&!shown.has(idOf(i)));return `<button class="tile feat${m?' cw':''}" data-id="${esc(idOf(i))}"><span class="art">${pic(i,true)}${m?'<span class="cwb"><b>Content warning</b></span>':''}${badge(i)}${lowb(i)}</span><span class="cap">${tag(i)}<b>${esc(i.name)}</b><i>${esc(w.t)}</i></span></button>`}
 const shelf=(t,sub,list,to,f=tile)=>list.length?`<section class="shelf"><div class="hd"><h2>${t}${sub?`<small>${sub}</small>`:''}</h2>${to?`<button class="all" data-cat="${to}" aria-label="See all: ${t}">See all</button>`:''}<button class="nav" data-d="-1" aria-label="Scroll ${t} left">${ic('l')}</button><button class="nav" data-d="1" aria-label="Scroll ${t} right">${ic('r')}</button></div><div class="rail" data-rail="${t}">${list.map(f).join('')}</div></section>`:'';
-const CATS=[['all','Home','all'],['free','Free games','free'],['cheap','Cheap games','cheap'],['money','Game money','money'],['pop','Popular','pop'],['soon','Ending soon','soon']];
-const PICK={free:i=>!money(i)&&i.kind==='free',cheap:i=>!money(i)&&i.kind!=='free',money,pop:i=>!money(i)&&i.fans>0,soon:i=>!!when(i).soon};
+const CATS=[['all','Home','all'],['free','Free games','free'],['cheap','Cheap games','cheap'],['bundle','Key bundles','bundle'],['money','Game money','money'],['pop','Popular','pop'],['soon','Ending soon','soon']];
+const PICK={free:i=>i.cat==='game'&&i.kind==='free',cheap:i=>i.cat==='game'&&i.kind!=='free',bundle:i=>i.cat==='bundle',money,pop:i=>i.cat==='game'&&i.fans>0,soon:i=>!!when(i).soon};
 const byEnd=(a,b)=>Date.parse(a.ends)-Date.parse(b.ends),byFans=(a,b)=>b.fans-a.fans;
 function pool(c,src){const l=src.filter(PICK[c]);return c==='pop'?l.sort(byFans):c==='soon'?l.sort(byEnd):l}
 function render(){if(!ready)return;
+ updateSaved();
  const keep={};document.querySelectorAll('#list [data-rail]').forEach(r=>keep[r.dataset.rail]=r.scrollLeft);
  const live=items.filter(i=>!when(i).over&&onPlat(i)),src=live.filter(i=>!(hide&&claimed.has(idOf(i))));
+ const ql=q.trim().toLowerCase(),hits=ql?src.filter(i=>`${i.name||''} ${i.store||''} ${i.game||''} ${i.note||''}`.toLowerCase().includes(ql)):src;
  $('cats').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===cat));
  const names=cat==='money'?[...new Set(live.filter(money).map(label))]:[];
  $('plats').innerHTML=PLATS.map(([k,n])=>`<button class="chip" data-p="${k}" aria-pressed="${k===plat}">${n}</button>`).join('');
- $('tools').innerHTML=names.map(n=>`<button class="chip" data-g="${esc(n)}" aria-pressed="${n===game}">${esc(n)}</button>`).join('')+`<button class="chip" data-hide aria-pressed="${hide}">Hide claimed</button>`;
+ const toolsEl=$('tools'),hasInp=toolsEl.querySelector('#q');
+ if(!hasInp){toolsEl.innerHTML=`<div class="srch"><input id="q" type="search" placeholder="Search games or stores…" aria-label="Search games or stores" value="${esc(q)}"><button class="clr" id="qclr" aria-label="Clear search" hidden>×</button></div><span id="tchips" style="display:contents"></span>`;
+  $('q').oninput=e=>{q=e.target.value;$('qclr').hidden=!q;render()};
+  $('qclr').onclick=()=>{q='';$('q').value='';$('qclr').hidden=true;$('q').focus();render()}}
+ else{$('qclr').hidden=!q}
+ $('tchips').innerHTML=names.map(n=>`<button class="chip" data-g="${esc(n)}" aria-pressed="${n===game}">${esc(n)}</button>`).join('')+`<button class="chip" data-hide aria-pressed="${hide}">Hide claimed</button>`;
  let h;
- if(cat==='all'){const top=src.filter(i=>i.top&&!when(i).later),t=top.length?top:src.slice(0,5);
-  h=shelf('Today’s top loot','',t,'',feat)+shelf('Ending soon','Grab these first',pool('soon',src),'soon')+shelf('Free games','Claim once, keep forever',pool('free',src),'free')+shelf('Game money','Codes and bonuses',pool('money',src),'money')+shelf('Cheap games','Big names, tiny prices',pool('cheap',src),'cheap')+shelf('Popular games','Today’s deals with the most Steam reviews',pool('pop',src),'pop')}
- else{const l=pool(cat,src).filter(i=>!game||label(i)===game);h=l.length?`<section class="shelf"><div class="hd"><h2>${CATS.find(c=>c[0]===cat)[1]}${cat==='pop'?'<small>Today’s deals with the most Steam reviews</small>':''}</h2></div><div class="grid">${l.map(tile).join('')}</div></section>`:''}
- $('list').innerHTML=h||'<p class="empty">Nothing here right now. Try another category.</p>';
+ if(ql){h=hits.length?`<section class="shelf"><div class="hd"><h2>Search results<small>${hits.length} ${hits.length===1?'deal':'deals'} matching “${esc(q.trim())}”</small></h2></div><div class="grid">${hits.map(tile).join('')}</div></section>`:''}
+ else if(cat==='all'){const top=src.filter(i=>i.top&&!when(i).later),t=top.length?top:src.slice(0,5);
+  h=shelf('Today’s top loot','',t,'',feat)+shelf('Ending soon','Grab these first',pool('soon',src),'soon')+shelf('Free games','Claim once, keep forever',pool('free',src),'free')+shelf('Key bundles','Official Steam keys to keep forever',pool('bundle',src),'bundle')+shelf('Cheap games','Big names, tiny prices',pool('cheap',src),'cheap')+shelf('Game money','Codes and bonuses',pool('money',src),'money')+shelf('Popular games','Today’s deals with the most Steam reviews',pool('pop',src),'pop')}
+ else{const l=pool(cat,src).filter(i=>!game||label(i)===game);h=l.length?`<section class="shelf"><div class="hd"><h2>${CATS.find(c=>c[0]===cat)[1]}${cat==='pop'?'<small>Today’s deals with the most Steam reviews</small>':cat==='bundle'?'<small>Official Steam keys to keep forever</small>':''}</h2></div><div class="grid${cat==='bundle'?' bnds':''}">${l.map(tile).join('')}</div></section>`:''}
+ $('list').innerHTML=h||'<p class="empty">Nothing here right now. Try another search or category.</p>';
  document.querySelectorAll('#list [data-rail]').forEach(r=>{if(keep[r.dataset.rail])r.scrollLeft=keep[r.dataset.rail]})}
 function sheet(){const i=items.find(x=>idOf(x)===open);if(!i)return;const cw=cwText(i);
  if(cw&&!shown.has(open)){$('dlg').innerHTML=`<button class="x" aria-label="Close">${ic('x')}</button><div class="gate"><span class="cwp">Content warning</span><h2 id="dt">${esc(i.name)}</h2><p>${esc(cw)}</p><div class="row act" style="width:100%"><button class="btn reveal">Show deal</button><button class="got cancel">Cancel</button></div></div>`;return}
  const w=when(i),got=claimed.has(open),url=safe(i.url),cs=liveCodes(i),used=order.filter(k=>cs.some(c=>tkey(c)===k));
- $('dlg').innerHTML=`<button class="x" aria-label="Close">${ic('x')}</button><span class="art">${pic(i)}</span><div class="in"><div class="row">${badge(i)}${lowb(i)}<span class="wh${w.soon?' soon':''}" style="margin:0">${esc(w.t||'Ended')}</span></div><h2 id="dt">${esc(i.name)}</h2><p class="big">${i.kind==='free'?'FREE':esc(i.price||'Cheap')}${i.was?`<s>${esc(i.was)}</s>`:''}</p>${i.note?`<p>${esc(i.note)}</p>`:''}${cs.length?`<ul class="codes">${cs.map(c=>`<li><div><em class="ty ${tkey(c)}">${TYPES[tkey(c)][0]}</em><b>${esc(c.code)}</b><span>${esc(c.gives)}${Date.parse(c.ends)?' · '+esc(when(c).t):''}</span></div><button class="copy" data-code="${esc(c.code)}">Copy</button>${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">Redeem</a>`:''}</li>`).join('')}</ul><div class="key">${used.map(k=>`<div><span class="ty ${k}">${TYPES[k][0]}</span>${TYPES[k][1]}</div>`).join('')}</div>`:''}<div class="row act">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${cs.length?'More info':'Get it'}</a>`:''}<button class="got" aria-pressed="${got}">${got?'Claimed ✓':'Mark claimed'}</button><button class="shr">Share</button></div></div>`}
+ $('dlg').innerHTML=`<button class="x" aria-label="Close">${ic('x')}</button><span class="art">${pic(i,true)}</span><div class="in"><div class="row">${badge(i)}${lowb(i)}${rateb(i)}<span class="wh${w.soon?' soon':''}" style="margin:0">${esc(w.t||'Ended')}</span></div><h2 id="dt">${esc(i.name)}</h2><p class="big">${i.kind==='free'?'FREE':esc(i.price||'Cheap')}${i.was?`<s>${esc(i.was)}</s>`:''}</p>${i.note?`<p>${esc(i.note)}</p>`:''}${cs.length?`<ul class="codes">${cs.map(c=>`<li><div><em class="ty ${tkey(c)}">${TYPES[tkey(c)][0]}</em><b>${esc(c.code)}</b><span>${esc(c.gives)}${Date.parse(c.ends)?' · '+esc(when(c).t):''}</span></div><button class="copy" data-code="${esc(c.code)}">Copy</button>${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">Redeem</a>`:''}</li>`).join('')}</ul><div class="key">${used.map(k=>`<div><span class="ty ${k}">${TYPES[k][0]}</span>${TYPES[k][1]}</div>`).join('')}</div>`:''}<div class="row act">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${cs.length?'More info':'Get it'}</a>`:''}<button class="got" aria-pressed="${got}">${got?'Claimed ✓':'Mark claimed'}</button><button class="shr">Share</button></div></div>`}
 $('cats').innerHTML=CATS.map(([k,n,g])=>`<button class="cat" data-cat="${k}" aria-pressed="${k==='all'}">${ic(g)}${n}</button>`).join('');
-const go=c=>{cat=c;game='';render()};
+const go=c=>{cat=c;game='';q='';if($('q'))$('q').value='';render()};
 $('cats').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.cat)};
 $('plats').onclick=e=>{const b=e.target.closest('button');if(!b)return;plat=b.dataset.p;try{localStorage.setItem('lootPlat',plat)}catch(x){}window.lootPlat?.(plat);game='';render()};
-$('tools').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('hide' in b.dataset)hide=!hide;else game=game===b.dataset.g?'':b.dataset.g;render()};
+$('tools').onclick=e=>{const b=e.target.closest('button.chip');if(!b)return;if('hide' in b.dataset)hide=!hide;else game=game===b.dataset.g?'':b.dataset.g;render()};
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
 const slide=(r,d)=>r.scrollBy({left:d*r.clientWidth*.8,behavior:calm.matches?'auto':'smooth'});
 $('list').onclick=e=>{const n=e.target.closest('.nav'),a=e.target.closest('.all'),t=e.target.closest('.tile');
@@ -217,8 +249,8 @@ $('list').onkeydown=e=>{const t=e.target.closest('.rail .tile');if(!t||!/^Arrow(
 $('dlg').onclick=async e=>{if(e.target===$('dlg')||e.target.closest('.x,.cancel')){$('dlg').close();return}
  if(e.target.closest('.reveal')){shown.add(open);sheet();return}
  const c=e.target.closest('.copy');if(c){try{await navigator.clipboard.writeText(c.dataset.code);c.textContent='Copied ✓'}catch(x){c.textContent='Hold code to copy'}return}
- const g=e.target.closest('.got');if(g){const on=!claimed.has(open);on?claimed.add(open):claimed.delete(open);save();g.setAttribute('aria-pressed',on);g.textContent=on?'Claimed ✓':'Mark claimed';return}
- const s=e.target.closest('.shr');if(s){const i=items.find(x=>idOf(x)===open);if(!i)return;const price=i.kind==='free'?'FREE':(i.price||'Cheap'),url=safe(i.url)||location.href,text=`${i.name} — ${price}${i.store?' on '+i.store:''}`;
+ const g=e.target.closest('.got');if(g){const on=!claimed.has(open);on?claimed.add(open):claimed.delete(open);save();updateSaved();g.setAttribute('aria-pressed',on);g.textContent=on?'Claimed ✓':'Mark claimed';return}
+ const s=e.target.closest('.shr');if(s){const i=items.find(x=>idOf(x)===open);if(!i)return;const price=i.kind==='free'?'FREE':(i.price||'Cheap'),url=safe(i.url)||location.href,text=`${i.name} (${price}${i.store?' on '+i.store:''}) via Loot Drop`;
   if(navigator.share){try{await navigator.share({title:i.name,text,url});return}catch(x){if(x&&x.name==='AbortError')return}}
   try{await navigator.clipboard.writeText(`${text}\n${url}`);s.textContent='Copied ✓';setTimeout(()=>{if(s.isConnected)s.textContent='Share'},2500)}catch(x){s.textContent='Couldn’t copy'}}};
 $('dlg').onclose=()=>{render();[...document.querySelectorAll('.tile')].find(t=>t.dataset.id===open)?.focus({preventScroll:true})};

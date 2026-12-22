@@ -62,6 +62,32 @@ function parseDate(s) {
   return isNaN(ms) ? undefined : new Date(ms).toISOString();
 }
 
+function httpsUrl(u) {
+  if (typeof u !== 'string') return '';
+  const s = u.trim();
+  if (s.startsWith('https://')) return s;
+  if (s.startsWith('//')) return 'https:' + s;
+  return '';
+}
+
+function pickEpicArt(keyImages = []) {
+  if (!Array.isArray(keyImages)) return {};
+  const byType = t => httpsUrl(keyImages.find(k => k?.type === t && httpsUrl(k?.url))?.url);
+  const img = byType('OfferImageTall') || byType('DieselStoreFrontTall') || byType('VaultClosed') || byType('Thumbnail') || byType('OfferImageWide');
+  const wideImg = byType('OfferImageWide') || byType('DieselStoreFrontWide') || byType('FeaturedMedia') || byType('Thumbnail');
+  return { ...(img ? { img } : {}), ...(wideImg ? { wideImg } : {}) };
+}
+
+function steamArt(appId) {
+  if (!appId) return {};
+  const id = String(appId).replace(/\D/g, '');
+  if (!id) return {};
+  return {
+    img: `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}/library_600x900.jpg`,
+    wideImg: `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg`
+  };
+}
+
 async function fetchEpic() {
   const res = await fetch('https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-GB&country=GB&allowCountries=GB');
   if (!res.ok) throw new Error('Epic API ' + res.status);
@@ -75,6 +101,9 @@ async function fetchEpic() {
     const isMystery = /mystery game/i.test(e.title || '');
     const pageSlug = e.catalogNs?.mappings?.[0]?.pageSlug || e.productSlug;
     const url = pageSlug && !isMystery ? `https://store.epicgames.com/en-US/p/${pageSlug}` : 'https://store.epicgames.com/en-US/free-games';
+    const art = isMystery ? { art: 'mystery' } : { ...pickEpicArt(e.keyImages), top: true };
+    const origPence = Number(e.price?.totalPrice?.originalPrice || 0);
+    const was = origPence > 0 ? `£${(origPence / 100).toFixed(2)}` : undefined;
     out.push({
       id: `epic-${slug(e.title)}-${ym}`,
       cat: 'game',
@@ -83,9 +112,10 @@ async function fetchEpic() {
       store: 'Epic',
       url,
       note: isMystery ? '24 hours only.' : 'Free to keep on Epic Games Store.',
+      ...(was && !isMystery ? { was } : {}),
       ...(next && !live ? { starts: offer.startDate } : {}),
       ...(offer.endDate ? { ends: offer.endDate } : {}),
-      ...(isMystery ? { art: 'mystery' } : { top: true })
+      ...art
     });
   }
   return out;
@@ -96,6 +126,7 @@ async function fetchGamerPower(type = 'game', limit = 40) {
   if (!res.ok) throw new Error(`GamerPower (${type}) API ` + res.status);
   const list = await res.json();
   if (!Array.isArray(list)) return [];
+  const gbpRate = await getGbpRate();
   const MAJOR = /(steam|epic|gog|xbox|playstation|ps4|ps5|nintendo|switch|android|ios|ubisoft|ea |origin|battle\.net|prime|amazon|humble|fanatical|itch\.io)/i;
   const maxAgeMs = 14 * 864e5;
   const out = [];
@@ -111,6 +142,9 @@ async function fetchGamerPower(type = 'game', limit = 40) {
     if (!name) continue;
     const { platform, store } = detectPlatformAndStore(plats);
     const note = (g.description || '').split(/(?<=[.!?])\s+/)[0]?.slice(0, 120) || (type === 'loot' ? 'Free in-game loot or DLC.' : 'Free game giveaway.');
+    const gpImg = httpsUrl(g.image || g.thumbnail);
+    const worthUsd = parseFloat(String(g.worth || '').replace(/[^0-9.]/g, ''));
+    const was = worthUsd > 0 ? `~£${(worthUsd * gbpRate).toFixed(2)}` : undefined;
     if (type === 'loot') {
       out.push({
         id: `gp-loot-${g.id}`,
@@ -121,6 +155,8 @@ async function fetchGamerPower(type = 'game', limit = 40) {
         name,
         url: g.open_giveaway_url || g.gamerpower_url,
         note: noOxford(note),
+        ...(was ? { was } : {}),
+        ...(gpImg ? { img: gpImg, wideImg: gpImg } : {}),
         ...(ends ? { ends } : {})
       });
     } else {
@@ -133,6 +169,8 @@ async function fetchGamerPower(type = 'game', limit = 40) {
         store,
         url: g.open_giveaway_url || g.gamerpower_url,
         note: noOxford(note),
+        ...(was ? { was } : {}),
+        ...(gpImg ? { img: gpImg, wideImg: gpImg } : {}),
         ...(ends ? { ends } : {})
       });
     }
@@ -169,6 +207,8 @@ async function fetchSteamUK() {
     const gbp = (finalPence / 100).toFixed(2);
     const was = origPence > finalPence ? (origPence / 100).toFixed(2) : null;
     const ends = d.discount_expiration ? new Date(Number(d.discount_expiration) * 1000).toISOString() : undefined;
+    const art = steamArt(d.id);
+    const wideImg = httpsUrl(d.large_capsule_image || d.header_image) || art.wideImg;
     out.push({
       id: `steam-${d.id}-${ym}`,
       cat: 'game',
@@ -179,6 +219,8 @@ async function fetchSteamUK() {
       note: `${pct}% off on Steam UK.`,
       price: `£${gbp}`,
       ...(was ? { was: `£${was}` } : {}),
+      ...(art.img ? { img: art.img } : {}),
+      ...(wideImg ? { wideImg } : {}),
       ...(ends ? { ends } : {})
     });
     if (out.length >= 12) break;
@@ -211,6 +253,8 @@ async function fetchITAD() {
     const histAmt = Number(deal.historyLow?.amount ?? entry?.historyLow?.all?.amount ?? NaN);
     const isLow = deal.flag === 'H' || (!isNaN(histAmt) && price <= histAmt);
     const ends = parseDate(deal.expiry);
+    const itadImg = httpsUrl(entry?.assets?.boxart || entry?.assets?.banner600 || entry?.assets?.banner400);
+    const itadWide = httpsUrl(entry?.assets?.banner600 || entry?.assets?.banner400 || entry?.assets?.boxart);
     out.push({
       id: `itad-${slug(title)}-${ym}`,
       cat: 'game',
@@ -221,6 +265,8 @@ async function fetchITAD() {
       note: noOxford(`${cut}% off in UK GBP${isLow ? '. Lowest price ever recorded.' : '.'}`),
       price: `£${price.toFixed(2)}`,
       ...(regular > price ? { was: `£${regular.toFixed(2)}` } : {}),
+      ...(itadImg ? { img: itadImg } : {}),
+      ...(itadWide ? { wideImg: itadWide } : {}),
       ...(ends ? { ends } : {}),
       ...(isLow ? { low: true } : {})
     });
@@ -273,6 +319,8 @@ async function fetchCheapShark() {
     const dealUrl = d.storeID === '1' && d.steamAppID
       ? `https://store.steampowered.com/app/${d.steamAppID}/`
       : `https://www.cheapshark.com/redirect?dealID=${encodeURIComponent(d.dealID)}`;
+    const art = d.steamAppID ? steamArt(d.steamAppID) : (httpsUrl(d.thumb) ? { img: httpsUrl(d.thumb), wideImg: httpsUrl(d.thumb) } : {});
+    const rating = Number(d.steamRatingPercent) || 0;
     out.push({
       id: `cs-${slug(d.title)}-${ym}`,
       cat: 'game',
@@ -284,6 +332,8 @@ async function fetchCheapShark() {
       price: `~£${gbp}`,
       was: `~£${was}`,
       fans: revs,
+      ...(rating > 0 ? { rating } : {}),
+      ...art,
       ...(isLow ? { low: true } : {})
     });
   }
@@ -304,6 +354,8 @@ async function fetchSwitch() {
     if (!title || !(price > 0) || price > 5 || was < 15) continue;
     const path = String(d.url || '').startsWith('/') ? d.url : '/' + d.url;
     const is18 = Number(d.age_rating_value) >= 18;
+    const swImg = httpsUrl(d.image_url_sq_s || d.image_url || d.image_url_h2x1_s);
+    const swWide = httpsUrl(d.image_url_h2x1_s || d.image_url || d.image_url_sq_s);
     out.push({
       id: `switch-${slug(title)}-${ym}`,
       cat: 'game',
@@ -315,6 +367,8 @@ async function fetchSwitch() {
       note: `${pct}% off on UK eShop. Switch deal.`,
       price: `£${price.toFixed(2)}`,
       was: `£${was.toFixed(2)}`,
+      ...(swImg ? { img: swImg } : {}),
+      ...(swWide ? { wideImg: swWide } : {}),
       ...(is18 ? { cw: '18+ / Mature' } : {})
     });
     if (out.length >= 12) break;
@@ -374,6 +428,51 @@ async function fetchHotUKDeals() {
     } catch {}
   }
   return { free: freeOut.slice(0, 6), cheap: cheapOut.slice(0, 12) };
+}
+
+async function fetchFanaticalBundles() {
+  const res = await fetch('https://www.fanatical.com/api/algolia/bundles', { headers: UA });
+  if (!res.ok) throw new Error('Fanatical Bundles API ' + res.status);
+  const list = await res.json();
+  if (!Array.isArray(list)) return [];
+  const NON_GAME = /\b(book|ebook|comic|software|music|audio|soundtrack|elearning|course|unity|unreal|asset|rpg pdf|tabletop|font)\b/i;
+  const maxValidTs = Math.floor(now / 1000) + 180 * 86400; // ignore year-3000 evergreen sentinels
+  const picked = list
+    .filter(b => b.type === 'bundle' && Array.isArray(b.drm) && b.drm.includes('steam') && b.price?.GBP > 0 && b.price.GBP <= 10 && !NON_GAME.test(b.name || ''))
+    .sort((a, b) => Number(!!a.mystery) - Number(!!b.mystery) || Number(a.price.GBP) - Number(b.price.GBP));
+  const out = [];
+  for (const b of picked) {
+    const gbp = Number(b.price.GBP);
+    const full = Number(b.fullPrice?.GBP || 0);
+    const isByo = /build-your-own/i.test(b.slug || '') || /build your own/i.test(b.name || '');
+    const url = isByo ? `https://www.fanatical.com/en/pick-and-mix/${b.slug}` : `https://www.fanatical.com/en/bundle/${b.slug}`;
+    const img = b.cover ? `https://cdn.fanatical.com/production/product/400x225/${b.cover}` : '';
+    const ends = b.available_valid_until && b.available_valid_until > Math.floor(now / 1000) && b.available_valid_until < maxValidTs
+      ? new Date(b.available_valid_until * 1000).toISOString()
+      : undefined;
+    const games = Number(b.game_total || 0);
+    const note = b.mystery
+      ? 'Official mystery Steam keys to keep forever on Fanatical.'
+      : (isByo && games > 1
+        ? `Pick from ${games} official Steam keys to keep forever on Fanatical.`
+        : `${games > 1 ? games + ' official' : 'Official'} Steam keys to keep forever on Fanatical.`);
+    out.push({
+      id: `fan-bundle-${slug(b.slug || b.name)}-${ym}`,
+      cat: 'bundle',
+      kind: 'cheap',
+      name: String(b.name || '').replace(/\s+/g, ' ').trim().slice(0, 80),
+      store: 'Fanatical',
+      url,
+      note,
+      price: `${isByo ? 'From ' : ''}£${gbp.toFixed(2)}`,
+      ...(full > gbp + 0.5 ? { was: `£${full.toFixed(2)}` } : {}),
+      ...(games > 1 ? { games } : {}),
+      ...(img ? { img, wideImg: img } : {}),
+      ...(ends ? { ends } : {})
+    });
+    if (out.length >= 16) break;
+  }
+  return out;
 }
 
 const HOYO = [
@@ -501,6 +600,157 @@ Rules:
   return { added, updated };
 }
 
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const cleanSearchTitle = s => String(s || '')
+  .replace(/\[[^\]]*\]/g, ' ')
+  .replace(/\([^)]*\)/g, ' ')
+  .replace(/\/\/.*$/, ' ')
+  .replace(/\bpegi\s*\d+\b/gi, ' ')
+  .replace(/£\s*\d+(?:\.\d+)?/g, ' ')
+  .replace(/-?\d+%/g, ' ')
+  .replace(/\s*[-–—]\s*(pc\/steam|steam deck verified|windows\s*\/\s*macos|xbox\s*&\s*pc|nintendo switch.*|xbox.*|ps4.*|ps5.*)$/i, ' ')
+  .replace(/\b(master crafted|definitive edition|goty|game of the year|complete edition|deluxe edition|gold edition|standard edition|ultimate edition|prince'?s edition|hd remaster|remastered|remaster|special edition|director'?s cut|the complete first season|digital download|steam deck verified|windows|macos|xbox series x\|?s|xbox one|xbox game|nintendo switch game|nintendo switch|ps4\/ps5|pc\/steam|steam|ps5|ps4|xbox|switch|pc)\b/gi, ' ')
+  .replace(/\s*[-–—|:/!]+\s*$/g, '')
+  .replace(/\s+/g, ' ')
+  .trim();
+
+async function searchSteamOnce(q) {
+  if (q.length < 2) return null;
+  const target = norm(q);
+  try {
+    const res = await fetch(`https://store.steampowered.com/api/storesearch/?term=${encodeURIComponent(q)}&l=english&cc=gb`, { headers: UA });
+    if (!res.ok) return null;
+    const list = (await res.json())?.items || [];
+    if (!list.length) return null;
+    const tWords = new Set(target.split(' ').filter(w => w.length > 1));
+    for (const c of list.slice(0, 6)) {
+      const cn = norm(cleanSearchTitle(c.name || ''));
+      if (!cn) continue;
+      if (cn === target || cn.startsWith(target + ' ') || target.startsWith(cn + ' ')) {
+        return steamArt(c.id);
+      }
+      const cWords = new Set(cn.split(' ').filter(w => w.length > 1));
+      if (tWords.size >= 2 && cWords.size >= 2) {
+        let overlap = 0;
+        for (const w of tWords) if (cWords.has(w)) overlap++;
+        if (overlap / Math.max(tWords.size, cWords.size) >= 0.65) {
+          return steamArt(c.id);
+        }
+      }
+    }
+  } catch {}
+  return null;
+}
+
+async function lookupSwitchCover(title) {
+  const q = cleanSearchTitle(title);
+  if (q.length < 2) return null;
+  try {
+    const url = `https://searching.nintendo-europe.com/en/select?q=${encodeURIComponent(q)}&fq=type:GAME&rows=5&wt=json`;
+    const res = await fetch(url, { headers: UA });
+    if (!res.ok) return null;
+    const docs = (await res.json())?.response?.docs || [];
+    const target = norm(q);
+    for (const d of docs) {
+      const dn = norm(String(d.title || '').replace(/®|™/g, ''));
+      if (dn === target || dn.includes(target) || target.includes(dn)) {
+        const img = httpsUrl(d.image_url_sq_s || d.image_url || d.image_url_h2x1_s);
+        const wideImg = httpsUrl(d.image_url_h2x1_s || d.image_url || d.image_url_sq_s);
+        if (img) return { img, ...(wideImg ? { wideImg } : {}) };
+      }
+    }
+  } catch {}
+  return null;
+}
+
+async function lookupCheapSharkCover(title) {
+  const q = cleanSearchTitle(title);
+  if (q.length < 2) return null;
+  try {
+    const res = await fetch(`https://www.cheapshark.com/api/1.0/games?title=${encodeURIComponent(q)}&limit=5`, { headers: UA });
+    if (!res.ok) return null;
+    const list = await res.json();
+    if (!Array.isArray(list)) return null;
+    const target = norm(q);
+    for (const g of list) {
+      const gn = norm(cleanSearchTitle(g.external || ''));
+      if (gn === target || gn.startsWith(target + ' ') || target.startsWith(gn + ' ')) {
+        if (g.steamAppID) return steamArt(g.steamAppID);
+        const img = httpsUrl(g.thumb);
+        if (img) return { img, wideImg: img };
+      }
+    }
+  } catch {}
+  return null;
+}
+
+async function lookupCover(item, cache) {
+  const q = cleanSearchTitle(item.name);
+  if (!q) return null;
+  const key = norm(q);
+  if (cache.has(key)) return cache.get(key);
+
+  let art = await searchSteamOnce(q);
+  // Bundle / multi-game fallback (e.g. "Limbo / Inside", "Tomb Raider: Legend + Anniversary", "Metro Saga Bundle")
+  if (!art && /[+/]|bundle|saga/i.test(q)) {
+    const sub = q.split(/[+/]/)[0].replace(/\b(bundle|saga|collection|trilogy|pack)\b/gi, '').trim();
+    if (sub.length >= 3 && norm(sub) !== key) {
+      art = await searchSteamOnce(sub);
+    }
+  }
+  if (!art && item.platform === 'switch') {
+    art = await lookupSwitchCover(q);
+  }
+  if (!art) {
+    art = await lookupCheapSharkCover(q);
+  }
+  cache.set(key, art || null);
+  return art || null;
+}
+
+async function enrichCovers(items) {
+  const cache = new Map();
+  // Seed cache with any covers we already have so multi-store duplicates match instantly
+  for (const item of items) {
+    if (item.img && item.cat === 'game') {
+      const k = norm(cleanSearchTitle(item.name));
+      if (k && !cache.has(k)) cache.set(k, { img: item.img, ...(item.wideImg ? { wideImg: item.wideImg } : {}) });
+    }
+  }
+  let enriched = 0;
+  let lookups = 0;
+  for (const item of items) {
+    if (item.img) continue;
+    if (item.cat === 'money' || /mystery game/i.test(item.name || '')) continue;
+    const steamMatch = String(item.url || '').match(/store\.steampowered\.com\/app\/(\d+)/i);
+    if (steamMatch) {
+      Object.assign(item, steamArt(steamMatch[1]));
+      enriched++;
+      continue;
+    }
+    const k = norm(cleanSearchTitle(item.name));
+    if (cache.has(k)) {
+      const hit = cache.get(k);
+      if (hit?.img) {
+        item.img = hit.img;
+        if (hit.wideImg && !item.wideImg) item.wideImg = hit.wideImg;
+        enriched++;
+      }
+      continue;
+    }
+    if (lookups >= 100) continue;
+    lookups++;
+    const art = await lookupCover(item, cache);
+    if (art?.img) {
+      item.img = art.img;
+      if (art.wideImg && !item.wideImg) item.wideImg = art.wideImg;
+      enriched++;
+    }
+    await sleep(90);
+  }
+  return enriched;
+}
+
 (async () => {
   const cur = JSON.parse(fs.readFileSync(DEALS_PATH, 'utf8'));
   const existing = (Array.isArray(cur.items) ? cur.items : []).filter(i => !(Date.parse(i.ends) <= now));
@@ -509,15 +759,20 @@ Rules:
   const seenIds = new Set(existing.map(i => i.id));
   const addedFree = [];
   const addedCheap = [];
+  const addedBundles = [];
   const addedMoney = [];
 
   function pushUnique(found, bucket) {
     for (const item of found) {
       const key = `${norm(item.name)}|${item.platform || 'pc'}`;
       if (seenIds.has(item.id) || seenKeys.has(key)) {
-        if (item.low) {
-          const match = existing.find(x => x.id === item.id || `${norm(x.name)}|${x.platform || 'pc'}` === key);
-          if (match) match.low = true;
+        const match = existing.find(x => x.id === item.id || `${norm(x.name)}|${x.platform || 'pc'}` === key);
+        if (match) {
+          if (item.low) match.low = true;
+          if (item.img && !match.img) match.img = item.img;
+          if (item.wideImg && !match.wideImg) match.wideImg = item.wideImg;
+          if (item.rating && !match.rating) match.rating = item.rating;
+          if (item.was && !match.was) match.was = item.was;
         }
         continue;
       }
@@ -535,7 +790,8 @@ Rules:
     ['Steam UK', fetchSteamUK, addedCheap],
     ['IsThereAnyDeal UK', fetchITAD, addedCheap],
     ['CheapShark', fetchCheapShark, addedCheap],
-    ['Nintendo UK', fetchSwitch, addedCheap]
+    ['Nintendo UK', fetchSwitch, addedCheap],
+    ['Fanatical bundles', fetchFanaticalBundles, addedBundles]
   ]) {
     try {
       const found = await fn();
@@ -566,8 +822,10 @@ Rules:
 
   const firstCheapIdx = existing.findIndex(i => i.cat === 'game' && i.kind === 'cheap');
   const nextItems = firstCheapIdx >= 0
-    ? [...addedFree, ...existing.slice(0, firstCheapIdx), ...addedCheap, ...existing.slice(firstCheapIdx), ...addedMoney]
-    : [...addedFree, ...existing, ...addedCheap, ...addedMoney];
+    ? [...addedFree, ...existing.slice(0, firstCheapIdx), ...addedCheap, ...existing.slice(firstCheapIdx), ...addedBundles, ...addedMoney]
+    : [...addedFree, ...existing, ...addedCheap, ...addedBundles, ...addedMoney];
+
+  const coversAdded = await enrichCovers(nextItems);
 
   const out = {
     checked: new Date(now).toISOString().replace(/\.\d{3}Z$/, 'Z'),
@@ -575,5 +833,6 @@ Rules:
     items: nextItems
   };
   fs.writeFileSync(DEALS_PATH, JSON.stringify(out, null, 1) + '\n', 'utf8');
-  console.log(`Refresh complete: +${addedFree.length} free, +${addedCheap.length} cheap, +${addedMoney.length} loot, ${hoyoUpdated + geminiUpdated} code lists updated, ${(cur.items || []).length - existing.length} expired, ${nextItems.length} total.`);
+  const withImg = nextItems.filter(i => i.img).length;
+  console.log(`Refresh complete: +${addedFree.length} free, +${addedCheap.length} cheap, +${addedBundles.length} bundles, +${addedMoney.length} loot, ${hoyoUpdated + geminiUpdated} code lists updated, +${coversAdded} covers (${withImg}/${nextItems.length} have art), ${(cur.items || []).length - existing.length} expired, ${nextItems.length} total.`);
 })();

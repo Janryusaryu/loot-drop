@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T02:39:11Z",
+ "checked": "2026-12-22T03:20:50Z",
  "freeWorth": {
   "count": 110,
   "gbp": 402
@@ -14,7 +14,10 @@
    "url": "https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d",
    "note": "Free to keep on Epic Games Store.",
    "ends": "2026-12-22T16:00:00.000Z",
-   "top": true
+   "top": true,
+   "img": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-j76ge.png",
+   "wideImg": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
+   "was": "~£13.29"
   },
   {
    "id": "epic-mystery-game-6-holiday-sale-2026-2026-12",
@@ -36,7 +39,10 @@
    "store": "itch.io",
    "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
    "note": "Download Will Glow the Wisp for free on itch.io!",
-   "ends": "2027-01-05T23:59:59.000Z"
+   "ends": "2027-01-05T23:59:59.000Z",
+   "img": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
+   "was": "~£2.34"
   },
   {
    "id": "gp-3861",
@@ -46,7 +52,10 @@
    "store": "itch.io",
    "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
    "note": "Score Rulebound for free via itch.io!",
-   "ends": "2026-12-31T23:59:00.000Z"
+   "ends": "2026-12-31T23:59:00.000Z",
+   "img": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+   "was": "~£5.47"
   },
   {
    "id": "gp-3900",
@@ -57,7 +66,10 @@
    "store": "Xbox Store",
    "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
    "note": "The beboks are invading and you're humanity's last hope.",
-   "art": "monster"
+   "art": "monster",
+   "img": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
+   "was": "~£3.51"
   },
   {
    "id": "gp-3877",
@@ -68,7 +80,10 @@
    "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
    "note": "Claim PInlody Midnight Gold for free on Epic Games Store!",
    "ends": "2027-01-09T23:59:00.000Z",
-   "art": "neon"
+   "art": "neon",
+   "img": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
+   "was": "~£3.90"
   },
   {
    "id": "gp-3876",
@@ -79,7 +94,10 @@
    "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
    "note": "Download Wondering Heart for free via Epic Games Store!",
    "ends": "2027-01-09T23:59:00.000Z",
-   "art": "meadow"
+   "art": "meadow",
+   "img": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
+   "was": "~£3.90"
   },
   {
    "id": "epic-mobile-dark-meadow-2026-12",
@@ -91,7 +109,10 @@
    "url": "https://store.epicgames.com/en-US/mobile",
    "note": "Free on Android worldwide and iOS in the EU via the Epic mobile store.",
    "ends": "2026-12-24T16:00:00Z",
-   "art": "corridor"
+   "art": "corridor",
+   "img": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
+   "was": "~£4.69"
   },
   {
    "id": "epic-courier-of-the-dead-2026-12",
@@ -102,7 +123,10 @@
    "url": "https://store.epicgames.com/p/courier-of-the-dead-a4dcd9",
    "note": "Spooky letter-delivery game. Rated Teen.",
    "ends": "2027-01-03T23:00:00Z",
-   "art": "corridor"
+   "art": "corridor",
+   "img": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
+   "was": "~£5.47"
   },
   {
    "id": "prime-space-marine-2026-12",
@@ -113,7 +137,9 @@
    "url": "https://luna.amazon.co.uk/claims/home",
    "note": "Needs Amazon Prime. Code for Epic.",
    "ends": "2027-01-06T23:59:00Z",
-   "art": "space"
+   "art": "space",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg"
   },
   {
    "id": "prime-bloodshed-2026-12",
@@ -125,7 +151,9 @@
    "note": "Needs Amazon Prime. Code for Epic.",
    "ends": "2027-01-06T23:59:00Z",
    "art": "monster",
-   "fans": 1959
+   "fans": 1959,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2747550/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2747550/header.jpg"
   },
   {
    "id": "prime-abriss-2026-12",
@@ -136,7 +164,9 @@
    "url": "https://luna.amazon.co.uk/claims/home",
    "note": "Needs Amazon Prime. Code for Epic.",
    "ends": "2027-01-13T23:59:00Z",
-   "art": "towers"
+   "art": "towers",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671480/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671480/header.jpg"
   },
   {
    "id": "prime-clem-2026-12",
@@ -147,7 +177,9 @@
    "url": "https://luna.amazon.co.uk/claims/home",
    "note": "Needs Amazon Prime. Code for Epic.",
    "ends": "2026-12-23T23:59:00Z",
-   "art": "puzzle"
+   "art": "puzzle",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1861440/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1861440/header.jpg"
   },
   {
    "id": "prime-werewolf-earthblood-2026-12",
@@ -158,7 +190,9 @@
    "url": "https://luna.amazon.co.uk/claims/home",
    "note": "Needs Amazon Prime. Code for Epic.",
    "ends": "2026-12-23T23:59:00Z",
-   "art": "sword"
+   "art": "sword",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/679110/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/679110/header.jpg"
   },
   {
    "id": "prime-warbreeds-2026-12",
@@ -169,7 +203,9 @@
    "url": "https://luna.amazon.co.uk/claims/home",
    "note": "Needs Amazon Prime. Code for GOG.",
    "ends": "2027-01-08T23:59:00Z",
-   "art": "farm"
+   "art": "farm",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2464660/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2464660/header.jpg"
   },
   {
    "id": "epic-bunnyhop-2026-12",
@@ -180,7 +216,10 @@
    "url": "https://gg.deals/freebie/another-surprise-freebie-from-epic-is-here-and-its-hopping-with-bunnies",
    "note": "Small bunny platformer.",
    "ends": "2026-12-31T23:59:00Z",
-   "art": "bunny"
+   "art": "bunny",
+   "img": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
+   "was": "~£3.90"
   },
   {
    "id": "prime-coma-2b-2026-12",
@@ -190,7 +229,51 @@
    "store": "Prime",
    "url": "https://luna.amazon.co.uk/claims/home",
    "note": "Needs Amazon Prime. Code for Epic.",
-   "art": "corridor"
+   "art": "corridor",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "switch-little-genius-spot-the-difference-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Little Genius: Spot the Difference",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Little-Genius-Spot-the-Difference-3249657.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£0.89",
+   "was": "£17.99",
+   "img": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wl6a1uxvsd7wgtedcra9",
+   "wideImg": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wl6a1uxvsd7wgtedcra9"
+  },
+  {
+   "id": "switch-the-wardrobe-even-better-edition-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "The Wardrobe: Even Better Edition",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/The-Wardrobe-Even-Better-Edition-1672261.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£0.89",
+   "was": "£17.99",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_TheWardrobeEvenBetterEdition_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_TheWardrobeEvenBetterEdition_image500w.jpg"
+  },
+  {
+   "id": "switch-112-operator-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "112 Operator",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/112-Operator-2013885.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£0.89",
+   "was": "£17.99",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_112Operator_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_112Operator_image500w.jpg"
   },
   {
    "id": "hukd-ps-roguebook-deluxe-edition-ps4-ps5-2026-12",
@@ -201,7 +284,9 @@
    "store": "Playstation Store",
    "url": "https://www.hotukdeals.com/deals/roguebook-deluxe-edition-ps4ps5-game-3-add-ons-5071319?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=roguebook-deluxe-edition-ps4ps5-game-3-add-ons-5071319",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£1.99"
+   "price": "£1.99",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1076200/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1076200/header.jpg"
   },
   {
    "id": "hukd-xbox-roguebook-pc-steam-xbox-series-x-s-2026-12",
@@ -212,7 +297,9 @@
    "store": "Steam",
    "url": "https://www.hotukdeals.com/deals/roguebook-pc-steam-xbox-series-xs-roguelike-deckbuilder-co-designed-by-richard-garfield-5071315?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=roguebook-pc-steam-xbox-series-xs-roguelike-deckbuilder-co-designed-by-richard-garfield-5071315",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£1.39"
+   "price": "£1.39",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1076200/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1076200/header.jpg"
   },
   {
    "id": "hukd-switch-lego-bricktales-nintendo-switch-game-2026-12",
@@ -223,7 +310,9 @@
    "store": "Nintendo eShop",
    "url": "https://www.hotukdeals.com/deals/lego-bricktales-nintendo-switch-5071261?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lego-bricktales-nintendo-switch-5071261",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£2.49"
+   "price": "£2.49",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1898290/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1898290/header.jpg"
   },
   {
    "id": "hukd-pc-control-ultimate-edition-pc-2026-12",
@@ -233,7 +322,9 @@
    "store": "Steam",
    "url": "https://www.hotukdeals.com/deals/control-ultimate-edition-pc-5071128?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=control-ultimate-edition-pc-5071128",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£3.29"
+   "price": "£3.29",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669870/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669870/header.jpg"
   },
   {
    "id": "hukd-xbox-mortal-kombat-11-ultimate-xbox-one-xbox--2026-12",
@@ -244,7 +335,9 @@
    "store": "Xbox",
    "url": "https://www.hotukdeals.com/deals/mortal-kombat-11-ultimate-xbox-one-xbox-series-xs-5071117?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=mortal-kombat-11-ultimate-xbox-one-xbox-series-xs-5071117",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£4.99"
+   "price": "£4.99",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518699/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518699/header.jpg"
   },
   {
    "id": "hukd-ps-the-walking-dead-the-complete-first-seas-2026-12",
@@ -255,7 +348,9 @@
    "store": "Playstation Store",
    "url": "https://www.hotukdeals.com/deals/the-walking-dead-the-complete-first-season-ps4ps5-5071114?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-walking-dead-the-complete-first-season-ps4ps5-5071114",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£2.59"
+   "price": "£2.59",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/207610/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/207610/header.jpg"
   },
   {
    "id": "hukd-xbox-metro-saga-bundle-xbox-one-xbox-series-x-2026-12",
@@ -266,7 +361,9 @@
    "store": "Xbox",
    "url": "https://www.hotukdeals.com/deals/metro-saga-bundle-xbox-one-xbox-series-xs-5071111?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=metro-saga-bundle-xbox-one-xbox-series-xs-5071111",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£4.99"
+   "price": "£4.99",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2590240/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2590240/header.jpg"
   },
   {
    "id": "hukd-ps-lego-star-wars-the-skywalker-saga-ps4-ps-2026-12",
@@ -277,7 +374,9 @@
    "store": "Playstation Store",
    "url": "https://www.hotukdeals.com/deals/lego-star-wars-the-skywalker-saga-ps4ps5-5071108?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lego-star-wars-the-skywalker-saga-ps4ps5-5071108",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£4.99"
+   "price": "£4.99",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/920210/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg"
   },
   {
    "id": "hukd-xbox-flipping-death-xbox-one-xbox-series-x-s-2026-12",
@@ -288,7 +387,9 @@
    "store": "Xbox",
    "url": "https://www.hotukdeals.com/deals/flipping-death-xbox-one-xbox-series-xs-5071079?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=flipping-death-xbox-one-xbox-series-xs-5071079",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£0.79"
+   "price": "£0.79",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/626660/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/626660/header.jpg"
   },
   {
    "id": "hukd-xbox-xbox-battlefield-4-battlefield-1-99p-bat-2026-12",
@@ -299,7 +400,9 @@
    "store": "Xbox",
    "url": "https://www.hotukdeals.com/deals/xbox-xsone-battlefield-4-b4-premium-ps174-battlefield-1-99p-b1-revolution-ps174-battlefield-v-definitive-edition-ps224-5071016?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=xbox-xsone-battlefield-4-b4-premium-ps174-battlefield-1-99p-b1-revolution-ps174-battlefield-v-definitive-edition-ps224-5071016",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£0.74"
+   "price": "£0.74",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238860/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238860/header.jpg"
   },
   {
    "id": "hukd-switch-limbo-inside-2-09-nintendo-switch-game-2026-12",
@@ -310,7 +413,9 @@
    "store": "Nintendo eShop",
    "url": "https://www.hotukdeals.com/deals/limbo-ps104-inside-ps209-on-nintendo-switch-90-nintendo-eshop-5071002?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=limbo-ps104-inside-ps209-on-nintendo-switch-90-nintendo-eshop-5071002",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£1.04"
+   "price": "£1.04",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/header.jpg"
   },
   {
    "id": "hukd-xbox-battlefield-2042-xbox-one-xbox-series-x--2026-12",
@@ -321,7 +426,9 @@
    "store": "Xbox",
    "url": "https://www.hotukdeals.com/deals/battlefield-2042-xbox-one-xbox-series-xs-5071001?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=battlefield-2042-xbox-one-xbox-series-xs-5071001",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£2.99"
+   "price": "£2.99",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517290/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517290/header.jpg"
   },
   {
    "id": "hukd-xbox-thehunter-call-of-the-wild-xbox-game-2026-12",
@@ -332,7 +439,9 @@
    "store": "Xbox",
    "url": "https://www.hotukdeals.com/deals/thehunter-call-of-the-wild-5070958?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=thehunter-call-of-the-wild-5070958",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£3.59"
+   "price": "£3.59",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518790/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518790/header.jpg"
   },
   {
    "id": "hukd-xbox-white-shadows-xbox-series-x-s-2026-12",
@@ -343,7 +452,9 @@
    "store": "Xbox",
    "url": "https://www.hotukdeals.com/deals/white-shadows-xbox-series-xs-5070937?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=white-shadows-xbox-series-xs-5070937",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£1.69"
+   "price": "£1.69",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158890/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158890/header.jpg"
   },
   {
    "id": "cs-fell-seal-arbiter-s-mark-2026-12",
@@ -355,7 +466,10 @@
    "note": "91% off (about £2.11 in UK). Very Positive on Steam.",
    "price": "~£2.11",
    "was": "~£23.46",
-   "fans": 3456
+   "fans": 3456,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/699170/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/699170/header.jpg",
+   "rating": 88
   },
   {
    "id": "switch-ritual-crown-of-horns-2026-12",
@@ -367,7 +481,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Ritual-Crown-of-Horns-1673856.html",
    "note": "95% off on UK eShop. Switch deal.",
    "price": "£0.89",
-   "was": "£17.99"
+   "was": "£17.99",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_RitualCrownOfHorns_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_RitualCrownOfHorns_image500w.jpg"
   },
   {
    "id": "switch-lacuna-2026-12",
@@ -379,7 +495,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Lacuna-2088390.html",
    "note": "95% off on UK eShop. Switch deal.",
    "price": "£0.89",
-   "was": "£17.99"
+   "was": "£17.99",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_Lacuna_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_Lacuna_image500w.jpg"
   },
   {
    "id": "hukd-switch-flipping-death-switch-2026-12",
@@ -390,7 +508,9 @@
    "store": "Nintendo eShop",
    "url": "https://www.hotukdeals.com/deals/flipping-death-switch-5070556?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=flipping-death-switch-5070556",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£0.89"
+   "price": "£0.89",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/626660/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/626660/header.jpg"
   },
   {
    "id": "hukd-pc-steam-red-orchestra-2-heroes-of-stalingr-2026-12",
@@ -400,7 +520,9 @@
    "store": "Steam",
    "url": "https://www.hotukdeals.com/deals/steam-red-orchestra-2-heroes-of-stalingrad-with-rising-storm-pc-90-ps149-5070517?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=steam-red-orchestra-2-heroes-of-stalingrad-with-rising-storm-pc-90-ps149-5070517",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£1.49"
+   "price": "£1.49",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/35450/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/35450/header.jpg"
   },
   {
    "id": "hukd-pc-steam-the-coma-2-vicious-sisters-pc-90-1-2026-12",
@@ -410,7 +532,9 @@
    "store": "Steam",
    "url": "https://www.hotukdeals.com/deals/steam-the-coma-2-vicious-sisters-pc-90-ps119-5070515?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=steam-the-coma-2-vicious-sisters-pc-90-ps119-5070515",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£1.19"
+   "price": "£1.19",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1045720/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1045720/header.jpg"
   },
   {
    "id": "hukd-ps-ps4-ps5-immortals-fenyx-rising-gold-edit-2026-12",
@@ -421,7 +545,9 @@
    "store": "Playstation Store",
    "url": "https://www.hotukdeals.com/deals/ps4ps5-immortals-fenyx-rising-gold-edition-pegi-12-5070447?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ps4ps5-immortals-fenyx-rising-gold-edition-pegi-12-5070447",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£4.99"
+   "price": "£4.99",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2221920/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2221920/header.jpg"
   },
   {
    "id": "hukd-ps-planet-of-lana-ps4-ps5-2026-12",
@@ -432,7 +558,9 @@
    "store": "Playstation Store",
    "url": "https://www.hotukdeals.com/deals/planet-of-lana-ps4ps5-5070445?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=planet-of-lana-ps4ps5-5070445",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£1.69"
+   "price": "£1.69",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1608230/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1608230/header.jpg"
   },
   {
    "id": "hukd-ps-ps4-ni-no-kuni-ii-revenant-kingdom-the-p-2026-12",
@@ -443,7 +571,9 @@
    "store": "Playstation Store",
    "url": "https://www.hotukdeals.com/deals/ps4-ni-no-kuni-ii-revenant-kingdom-the-princes-edition-pegi-12-5070429?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ps4-ni-no-kuni-ii-revenant-kingdom-the-princes-edition-pegi-12-5070429",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£4.89"
+   "price": "£4.89",
+   "img": "https://sttc.gamersgate.com/images/product/ni-no-kunitm-ii-revenant-kingdom-the-princes-edition/cover-180-b6d878.jpg",
+   "wideImg": "https://sttc.gamersgate.com/images/product/ni-no-kunitm-ii-revenant-kingdom-the-princes-edition/cover-180-b6d878.jpg"
   },
   {
    "id": "hukd-pc-shogun-total-war-collection-pc-drm-free-2026-12",
@@ -453,7 +583,9 @@
    "store": "GOG",
    "url": "https://www.hotukdeals.com/deals/shogun-total-war-collection-pc-drm-free-ps139-at-gog-5069806?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=shogun-total-war-collection-pc-drm-free-ps139-at-gog-5069806",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£1.39"
+   "price": "£1.39",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345240/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345240/header.jpg"
   },
   {
    "id": "cs-the-forgotten-city-2026-12",
@@ -465,7 +597,10 @@
    "note": "87% off (about £2.46 in UK). Overwhelmingly Positive on Steam.",
    "price": "~£2.46",
    "was": "~£19.55",
-   "fans": 7540
+   "fans": 7540,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/874260/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/874260/header.jpg",
+   "rating": 95
   },
   {
    "id": "cs-afterimage-2026-12",
@@ -477,7 +612,9 @@
    "note": "91% off (about £1.71 in UK). Very Positive on Steam.",
    "price": "~£1.71",
    "was": "~£19.55",
-   "fans": 1515
+   "fans": 1515,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2389750/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2389750/header.jpg"
   },
   {
    "id": "cs-trine-4-the-nightmare-prince-2026-12",
@@ -489,7 +626,10 @@
    "note": "90% off (about £2.35 in UK). Very Positive on Steam.",
    "price": "~£2.35",
    "was": "~£23.46",
-   "fans": 2933
+   "fans": 2933,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/690640/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/690640/header.jpg",
+   "rating": 93
   },
   {
    "id": "hukd-ps-ps4-ps5-tomb-raider-i-iii-remastered-peg-2026-12",
@@ -500,7 +640,9 @@
    "store": "Playstation Store",
    "url": "https://www.hotukdeals.com/deals/ps4ps5-tomb-raider-i-iii-remastered-or-tomb-raider-iv-vi-remastered-ps499-pegi-12-5070399?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ps4ps5-tomb-raider-i-iii-remastered-or-tomb-raider-iv-vi-remastered-ps499-pegi-12-5070399",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£2.49"
+   "price": "£2.49",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/header.jpg"
   },
   {
    "id": "hukd-pc-freedom-fighters-pc-steam-2026-12",
@@ -510,7 +652,9 @@
    "store": "Steam",
    "url": "https://www.hotukdeals.com/deals/steam-freedom-fighters-pc-90-in-the-steam-winter-sale-5070322?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=steam-freedom-fighters-pc-90-in-the-steam-winter-sale-5070322",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£1.13"
+   "price": "£1.13",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1347780/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1347780/header.jpg"
   },
   {
    "id": "hukd-switch-jurassic-world-evolution-complete-editio-2026-12",
@@ -521,7 +665,9 @@
    "store": "Nintendo eShop",
    "url": "https://www.hotukdeals.com/deals/jurassic-world-evolution-complete-edition-nintendo-switch-game-5070320?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=jurassic-world-evolution-complete-edition-nintendo-switch-game-5070320",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£4.99"
+   "price": "£4.99",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2958130/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2958130/header.jpg"
   },
   {
    "id": "hukd-switch-inscryption-nintendo-switch-2026-12",
@@ -532,7 +678,9 @@
    "store": "Nintendo eShop",
    "url": "https://www.hotukdeals.com/deals/nintendo-eshop-inscryption-nintendo-switch-ps449-5070316?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=nintendo-eshop-inscryption-nintendo-switch-ps449-5070316",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£4.49"
+   "price": "£4.49",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg"
   },
   {
    "id": "hukd-switch-the-survivalists-nintendo-switch-game-2026-12",
@@ -543,7 +691,9 @@
    "store": "Nintendo eShop",
    "url": "https://www.hotukdeals.com/deals/the-survivalists-nintendo-switch-game-5070313?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-survivalists-nintendo-switch-game-5070313",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£2.19"
+   "price": "£2.19",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/897450/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/897450/header.jpg"
   },
   {
    "id": "hukd-switch-the-smurfs-mission-vileaf-nintendo-switc-2026-12",
@@ -554,7 +704,9 @@
    "store": "Nintendo eShop",
    "url": "https://www.hotukdeals.com/deals/the-smurfs-mission-vileaf-nintendo-switch-game-5070309?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-smurfs-mission-vileaf-nintendo-switch-game-5070309",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£3.49"
+   "price": "£3.49",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/SQ_NSwitch_TheSmurfsMissionVileaf_EN_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_TheSmurfsMissionVileaf_EN_image500w.jpg"
   },
   {
    "id": "hukd-switch-warhammer-40-000-mechanicus-nintendo-swi-2026-12",
@@ -565,7 +717,9 @@
    "store": "Nintendo eShop",
    "url": "https://www.hotukdeals.com/deals/warhammer-40000-mechanicus-nintendo-switch-game-5070307?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=warhammer-40000-mechanicus-nintendo-switch-game-5070307",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£3.49"
+   "price": "£3.49",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673880/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673880/header.jpg"
   },
   {
    "id": "hukd-pc-steamworld-dig-1-2-bundle-pc-steam-2026-12",
@@ -586,7 +740,9 @@
    "store": "Nintendo eShop",
    "url": "https://www.hotukdeals.com/deals/lego-dc-super-villains-nintendo-switch-digital-download-5070306?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lego-dc-super-villains-nintendo-switch-digital-download-5070306",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£4.49"
+   "price": "£4.49",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/829110/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/829110/header.jpg"
   },
   {
    "id": "hukd-pc-megabonk-steam-deck-verified-pc-steam-2026-12",
@@ -596,7 +752,9 @@
    "store": "Steam",
    "url": "https://www.hotukdeals.com/deals/megabonk-steam-deck-verified-pcsteam-5070302?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=megabonk-steam-deck-verified-pcsteam-5070302",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£4.67"
+   "price": "£4.67",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3405340/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3405340/header.jpg"
   },
   {
    "id": "hukd-pc-dino-crisis-pc-2026-12",
@@ -606,7 +764,9 @@
    "store": "ShopTo",
    "url": "https://www.hotukdeals.com/deals/dino-crisis-pc-5070296?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=dino-crisis-pc-5070296",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£2.93"
+   "price": "£2.93",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249130/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249130/header.jpg"
   },
   {
    "id": "hukd-pc-resident-evil-hd-remaster-pc-2026-12",
@@ -616,7 +776,9 @@
    "store": "ShopTo",
    "url": "https://www.hotukdeals.com/deals/resident-evil-hd-remaster-pc-5070290?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=resident-evil-hd-remaster-pc-5070290",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£2.96"
+   "price": "£2.96",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg"
   },
   {
    "id": "cs-lego-star-wars-the-skywalker-saga-galact-2026-12",
@@ -629,7 +791,10 @@
    "price": "~£4.52",
    "was": "~£54.78",
    "fans": 38780,
-   "low": true
+   "low": true,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/785847/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/785847/header.jpg",
+   "rating": 90
   },
   {
    "id": "cs-bioshock-2026-12",
@@ -642,7 +807,10 @@
    "price": "~£2.62",
    "was": "~£15.65",
    "fans": 12842,
-   "low": true
+   "low": true,
+   "img": "https://sttc.gamersgate.com/images/product/bioshock/cover-180-b0e244.jpg",
+   "wideImg": "https://sttc.gamersgate.com/images/product/bioshock/cover-180-b0e244.jpg",
+   "rating": 93
   },
   {
    "id": "cs-half-life-2-2026-12",
@@ -654,7 +822,10 @@
    "note": "80% off (about £1.56 in UK). Overwhelmingly Positive on Steam.",
    "price": "~£1.56",
    "was": "~£7.82",
-   "fans": 92768
+   "fans": 92768,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/header.jpg",
+   "rating": 97
   },
   {
    "id": "cs-metro-2033-redux-2026-12",
@@ -666,7 +837,10 @@
    "note": "90% off (about £1.56 in UK). Very Positive on Steam.",
    "price": "~£1.56",
    "was": "~£15.65",
-   "fans": 30193
+   "fans": 30193,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg",
+   "rating": 88
   },
   {
    "id": "cs-shadow-tactics-blades-of-the-shogun-2026-12",
@@ -678,7 +852,10 @@
    "note": "93% off (about £2.23 in UK). Very Positive on Steam.",
    "price": "~£2.23",
    "was": "~£31.30",
-   "fans": 9131
+   "fans": 9131,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/header.jpg",
+   "rating": 94
   },
   {
    "id": "cs-sid-meier-s-civilization-v-2026-12",
@@ -690,7 +867,10 @@
    "note": "90% off (about £2.34 in UK). Overwhelmingly Positive on Steam.",
    "price": "~£2.34",
    "was": "~£23.47",
-   "fans": 79091
+   "fans": 79091,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/header.jpg",
+   "rating": 95
   },
   {
    "id": "cs-bioshock-2-2026-12",
@@ -703,7 +883,10 @@
    "price": "~£1.29",
    "was": "~£15.65",
    "fans": 5999,
-   "low": true
+   "low": true,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/header.jpg",
+   "rating": 86
   },
   {
    "id": "cs-portal-2-2026-12",
@@ -715,7 +898,10 @@
    "note": "80% off (about £1.56 in UK). Overwhelmingly Positive on Steam.",
    "price": "~£1.56",
    "was": "~£7.82",
-   "fans": 175690
+   "fans": 175690,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/header.jpg",
+   "rating": 98
   },
   {
    "id": "cs-borderlands-2-2026-12",
@@ -727,7 +913,10 @@
    "note": "90% off (about £1.56 in UK). Very Positive on Steam.",
    "price": "~£1.56",
    "was": "~£15.65",
-   "fans": 123582
+   "fans": 123582,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/49520/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/49520/header.jpg",
+   "rating": 90
   },
   {
    "id": "cs-cruelty-squad-2026-12",
@@ -740,7 +929,10 @@
    "price": "~£1.56",
    "was": "~£15.65",
    "fans": 20494,
-   "low": true
+   "low": true,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1388770/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1388770/header.jpg",
+   "rating": 96
   },
   {
    "id": "cs-super-meat-boy-2026-12",
@@ -752,7 +944,10 @@
    "note": "92% off (about £0.93 in UK). Very Positive on Steam.",
    "price": "~£0.93",
    "was": "~£11.73",
-   "fans": 14082
+   "fans": 14082,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40800/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40800/header.jpg",
+   "rating": 93
   },
   {
    "id": "cs-alan-wake-2026-12",
@@ -764,7 +959,10 @@
    "note": "92% off (about £0.94 in UK). Very Positive on Steam.",
    "price": "~£0.94",
    "was": "~£11.73",
-   "fans": 17629
+   "fans": 17629,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/header.jpg",
+   "rating": 88
   },
   {
    "id": "cs-limbo-2026-12",
@@ -776,7 +974,10 @@
    "note": "90% off (about £0.97 in UK). Very Positive on Steam.",
    "price": "~£0.97",
    "was": "~£9.78",
-   "fans": 13281
+   "fans": 13281,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/header.jpg",
+   "rating": 91
   },
   {
    "id": "cs-control-ultimate-edition-2026-12",
@@ -789,7 +990,10 @@
    "price": "~£2.62",
    "was": "~£31.30",
    "fans": 27712,
-   "low": true
+   "low": true,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/header.jpg",
+   "rating": 88
   },
   {
    "id": "cs-sid-meiers-civilization-vi-2026-12",
@@ -801,7 +1005,9 @@
    "note": "92% off (about £3.95 in UK). Very Positive on Steam.",
    "price": "~£3.95",
    "was": "~£46.95",
-   "fans": 108553
+   "fans": 108553,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg"
   },
   {
    "id": "cs-prison-architect-2026-12",
@@ -814,7 +1020,9 @@
    "price": "~£1.96",
    "was": "~£23.47",
    "fans": 34283,
-   "low": true
+   "low": true,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/header.jpg"
   },
   {
    "id": "cs-valfaris-2026-12",
@@ -826,7 +1034,9 @@
    "note": "91% off (about £1.71 in UK). Very Positive on Steam.",
    "price": "~£1.71",
    "was": "~£19.56",
-   "fans": 1829
+   "fans": 1829,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647920/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647920/header.jpg"
   },
   {
    "id": "switch-aaa-clock-gold-2026-12",
@@ -838,7 +1048,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/AAA-Clock-Gold-2605275.html",
    "note": "98% off on UK eShop. Switch deal.",
    "price": "£1.80",
-   "was": "£89.09"
+   "was": "£89.09",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_AAAClockGold_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_AAAClockGold_image500w.jpg"
   },
   {
    "id": "switch-aaa-games-ultimate-collection-2026-12",
@@ -850,7 +1062,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/AAA-Games-Ultimate-Collection-3004220.html",
    "note": "98% off on UK eShop. Switch deal.",
    "price": "£1.75",
-   "was": "£71.99"
+   "was": "£71.99",
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/aaagamesultimatecollection/1x1_AAAGamesUltimateCollection_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/aaagamesultimatecollection/1x1_AAAGamesUltimateCollection_image500w.jpg"
   },
   {
    "id": "switch-abc-kids-bundle-2026-12",
@@ -862,7 +1076,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/ABC-Kids-Bundle-2322686.html",
    "note": "96% off on UK eShop. Switch deal.",
    "price": "£0.89",
-   "was": "£22.99"
+   "was": "£22.99",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_AbcKidsBundle_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_AbcKidsBundle_image500w.jpg"
   },
   {
    "id": "switch-31in1-family-games-infinity-collection-2026-12",
@@ -874,7 +1090,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/31in1-Family-Games-INFINITY-COLLECTION-3255736.html",
    "note": "96% off on UK eShop. Switch deal.",
    "price": "£3.49",
-   "was": "£89.99"
+   "was": "£89.99",
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/31in1familygamesinfinitycollection/1x1_31in1FamilyGamesInfinityCollection_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/31in1familygamesinfinitycollection/1x1_31in1FamilyGamesInfinityCollection_image500w.jpg"
   },
   {
    "id": "switch-18-in-1-cozy-games-mega-collection-2026-12",
@@ -886,7 +1104,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/18-in-1-Cozy-Games-Mega-Collection-3260755.html",
    "note": "96% off on UK eShop. Switch deal.",
    "price": "£3.51",
-   "was": "£89.09"
+   "was": "£89.09",
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/18in1cozygamesmegacollection/1x1_18In1CozyGamesMegaCollection_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/18in1cozygamesmegacollection/1x1_18In1CozyGamesMegaCollection_image500w.jpg"
   },
   {
    "id": "switch-extreme-ride-legacy-2026-12",
@@ -898,7 +1118,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Extreme-Ride-Legacy-2811867.html",
    "note": "96% off on UK eShop. Switch deal.",
    "price": "£1.49",
-   "was": "£35.99"
+   "was": "£35.99",
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/extremeridelegacy/1x1_ExtremeRideLegacy_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/extremeridelegacy/2x1_ExtremeRideLegacy_image500w.jpg"
   },
   {
    "id": "switch-sherlock-purr-adventures-2026-12",
@@ -910,7 +1132,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Sherlock-Purr-Adventures-2748139.html",
    "note": "96% off on UK eShop. Switch deal.",
    "price": "£1.49",
-   "was": "£33.99"
+   "was": "£33.99",
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/sherlockpurradventures/1x1_SherlockPurrAdventures_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/sherlockpurradventures/2x1_SherlockPurrAdventures_image500w.jpg"
   },
   {
    "id": "switch-crazy-adventure-bundle-2026-12",
@@ -922,7 +1146,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Crazy-Adventure-Bundle-2324049.html",
    "note": "96% off on UK eShop. Switch deal.",
    "price": "£0.89",
-   "was": "£19.99"
+   "was": "£19.99",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1863420/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1863420/header.jpg"
   },
   {
    "id": "switch-flipping-death-2026-12",
@@ -934,7 +1160,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Flipping-Death-1207540.html",
    "note": "95% off on UK eShop. Switch deal.",
    "price": "£0.89",
-   "was": "£17.99"
+   "was": "£17.99",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_FlippingDeath_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_FlippingDeath_image500w.jpg"
   },
   {
    "id": "switch-figment-2026-12",
@@ -946,7 +1174,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Figment-1392974.html",
    "note": "95% off on UK eShop. Switch deal.",
    "price": "£0.89",
-   "was": "£17.99"
+   "was": "£17.99",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_Figment_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_Figment_image500w.jpg"
   },
   {
    "id": "switch-the-padre-2026-12",
@@ -958,7 +1188,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/The-Padre-1545318.html",
    "note": "95% off on UK eShop. Switch deal.",
    "price": "£0.89",
-   "was": "£17.99"
+   "was": "£17.99",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_ThePadre_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_ThePadre_image500w.jpg"
   },
   {
    "id": "switch-jet-kave-adventure-2026-12",
@@ -970,7 +1202,9 @@
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Jet-Kave-Adventure-1632734.html",
    "note": "95% off on UK eShop. Switch deal.",
    "price": "£0.89",
-   "was": "£17.99"
+   "was": "£17.99",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_JetKaveAdventure_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_JetKaveAdventure_image500w.jpg"
   },
   {
    "id": "hukd-pc-pc-steam-prey-2017-steam-deck-verified-2026-12",
@@ -980,7 +1214,9 @@
    "store": "Loaded",
    "url": "https://www.hotukdeals.com/deals/pcsteam-prey-2017-steam-deck-verified-5070226?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=pcsteam-prey-2017-steam-deck-verified-5070226",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£3.79"
+   "price": "£3.79",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/480490/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/480490/header.jpg"
   },
   {
    "id": "hukd-pc-pc-steam-fallout-4-2026-12",
@@ -990,7 +1226,9 @@
    "store": "Greenman Gaming",
    "url": "https://www.hotukdeals.com/deals/pcsteam-fallout-4-5070224?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=pcsteam-fallout-4-5070224",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£3.36"
+   "price": "£3.36",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377160/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg"
   },
   {
    "id": "hukd-pc-pc-steam-fallout-3-2026-12",
@@ -1000,7 +1238,9 @@
    "store": "Greenman Gaming",
    "url": "https://www.hotukdeals.com/deals/pcsteam-fallout-3-5070221?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=pcsteam-fallout-3-5070221",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£1.89"
+   "price": "£1.89",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22300/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22300/header.jpg"
   },
   {
    "id": "hukd-pc-pc-steam-dome-keeper-windows-macos-2026-12",
@@ -1010,7 +1250,9 @@
    "store": "Greenman Gaming",
    "url": "https://www.hotukdeals.com/deals/pcsteam-dome-keeper-windows-macos-5070218?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=pcsteam-dome-keeper-windows-macos-5070218",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£1.32"
+   "price": "£1.32",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1637320/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1637320/header.jpg"
   },
   {
    "id": "hukd-pc-pc-steam-citizen-sleeper-2-starward-vect-2026-12",
@@ -1020,7 +1262,9 @@
    "store": "Loaded",
    "url": "https://www.hotukdeals.com/deals/pcsteam-citizen-sleeper-2-starward-vector-windows-macos-5070214?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=pcsteam-citizen-sleeper-2-starward-vector-windows-macos-5070214",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£0.89"
+   "price": "£0.89",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2442460/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2442460/header.jpg"
   },
   {
    "id": "hukd-pc-steamworld-dig-pc-steam-2026-12",
@@ -1030,7 +1274,9 @@
    "store": "Steam",
    "url": "https://www.hotukdeals.com/deals/steamworld-dig-pc-90-off-in-the-steam-winter-sale-5070213?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=steamworld-dig-pc-90-off-in-the-steam-winter-sale-5070213",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£0.71"
+   "price": "£0.71",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252410/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252410/header.jpg"
   },
   {
    "id": "hukd-pc-do-not-feed-the-monkeys-pc-steam-2026-12",
@@ -1040,7 +1286,9 @@
    "store": "Steam",
    "url": "https://www.hotukdeals.com/deals/do-not-feed-the-monkeys-pc-90-off-in-the-steam-winter-sale-5070212?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=do-not-feed-the-monkeys-pc-90-off-in-the-steam-winter-sale-5070212",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£1.34"
+   "price": "£1.34",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/658850/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/658850/header.jpg"
   },
   {
    "id": "hukd-pc-pc-steam-citizen-sleeper-windows-macos-2026-12",
@@ -1050,7 +1298,9 @@
    "store": "Loaded",
    "url": "https://www.hotukdeals.com/deals/pcsteam-citizen-sleeper-windows-macos-5070210?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=pcsteam-citizen-sleeper-windows-macos-5070210",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£0.79"
+   "price": "£0.79",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1578650/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1578650/header.jpg"
   },
   {
    "id": "hukd-xbox-resident-evil-remaster-xbox-one-xbox-ser-2026-12",
@@ -1061,7 +1311,9 @@
    "store": "Xbox",
    "url": "https://www.hotukdeals.com/deals/resident-evil-remake-5070169?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=resident-evil-remake-5070169",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£3.99"
+   "price": "£3.99",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg"
   },
   {
    "id": "hukd-xbox-unravel-two-xbox-pc-2026-12",
@@ -1072,7 +1324,9 @@
    "store": "Xbox",
    "url": "https://www.hotukdeals.com/deals/unravel-two-xbox-pc-5070163?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=unravel-two-xbox-pc-5070163",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£2.69"
+   "price": "£2.69",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1225570/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1225570/header.jpg"
   },
   {
    "id": "hukd-pc-crazy-machines-3-pc-steam-2026-12",
@@ -1082,7 +1336,9 @@
    "store": "Steam",
    "url": "https://www.hotukdeals.com/deals/steam-crazy-machines-3-pc-ps089-physics-puzzle-sandbox-with-chain-reactions-90-off-5070162?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=steam-crazy-machines-3-pc-ps089-physics-puzzle-sandbox-with-chain-reactions-90-off-5070162",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£0.89"
+   "price": "£0.89",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/351920/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/351920/header.jpg"
   },
   {
    "id": "hukd-pc-distraint-2-pc-steam-2026-12",
@@ -1092,7 +1348,9 @@
    "store": "Steam",
    "url": "https://www.hotukdeals.com/deals/steam-distraint-2-pc-ps074-bleak-psychological-horror-adventure-90-off-in-the-winter-sale-5070159?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=steam-distraint-2-pc-ps074-bleak-psychological-horror-adventure-90-off-in-the-winter-sale-5070159",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "£0.74"
+   "price": "£0.74",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/743390/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/743390/header.jpg"
   },
   {
    "id": "cs-divinity-original-sin-enhanced-edition-2026-12",
@@ -1106,7 +1364,10 @@
    "was": "~£31.30",
    "fans": 12066,
    "art": "sword",
-   "low": true
+   "low": true,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/header.jpg",
+   "rating": 86
   },
   {
    "id": "cs-half-life-2026-12",
@@ -1119,7 +1380,10 @@
    "price": "~£1.56",
    "was": "~£7.82",
    "fans": 60100,
-   "art": "corridor"
+   "art": "corridor",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/70/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/70/header.jpg",
+   "rating": 96
   },
   {
    "id": "cs-against-the-storm-2026-12",
@@ -1133,7 +1397,10 @@
    "was": "~£23.47",
    "fans": 19557,
    "art": "farm",
-   "low": true
+   "low": true,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1336490/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1336490/header.jpg",
+   "rating": 95
   },
   {
    "id": "cs-battlefield-1-2026-12",
@@ -1147,7 +1414,10 @@
    "was": "~£31.30",
    "fans": 48015,
    "art": "road",
-   "low": true
+   "low": true,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238840/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238840/header.jpg",
+   "rating": 86
   },
   {
    "id": "cs-deus-ex-human-revolution-director-s-cut-2026-12",
@@ -1160,7 +1430,10 @@
    "price": "~£1.56",
    "was": "~£15.65",
    "fans": 13701,
-   "art": "neon"
+   "art": "neon",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/header.jpg",
+   "rating": 91
   },
   {
    "id": "switch-little-friends-dogs-cats-2026-12",
@@ -1173,7 +1446,9 @@
    "note": "95% off on UK eShop. Full Switch release.",
    "price": "£1.99",
    "was": "£39.99",
-   "art": "bunny"
+   "art": "bunny",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/SQ_NSwitch_LittleFriendsDogsAndCats_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_LittleFriendsDogsAndCats_image500w.jpg"
   },
   {
    "id": "switch-little-friends-puppy-island-2026-12",
@@ -1186,7 +1461,9 @@
    "note": "95% off on UK eShop. Full Switch release.",
    "price": "£1.49",
    "was": "£29.99",
-   "art": "meadow"
+   "art": "meadow",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2172900/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2172900/header.jpg"
   },
   {
    "id": "switch-lego-the-incredibles-2026-12",
@@ -1199,7 +1476,9 @@
    "note": "94% off on UK eShop. Full Switch release.",
    "price": "£2.99",
    "was": "£49.99",
-   "art": "blocks"
+   "art": "blocks",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/818320/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/818320/header.jpg"
   },
   {
    "id": "switch-immortals-fenyx-rising-2026-12",
@@ -1212,7 +1491,9 @@
    "note": "93% off on UK eShop. Full Switch release.",
    "price": "£3.49",
    "was": "£49.99",
-   "art": "temple"
+   "art": "temple",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2221920/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2221920/header.jpg"
   },
   {
    "id": "steam-astroneer-2026-12",
@@ -1226,7 +1507,9 @@
    "was": "£23.99",
    "ends": "2027-01-04T18:00:00Z",
    "art": "space",
-   "fans": 110000
+   "fans": 110000,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/header.jpg"
   },
   {
    "id": "steam-disco-elysium-2026-12",
@@ -1242,7 +1525,10 @@
    "art": "corridor",
    "fans": 96000,
    "cw": "18+ / Mature — adult themes and strong language",
-   "top": true
+   "top": true,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/header.jpg",
+   "rating": 92
   },
   {
    "id": "steam-mass-effect-le-2026-12",
@@ -1256,7 +1542,9 @@
    "was": "£49.99",
    "ends": "2027-01-04T18:00:00Z",
    "art": "space",
-   "fans": 48000
+   "fans": 48000,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1328670/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg"
   },
   {
    "id": "steam-hogwarts-legacy-2026-12",
@@ -1270,7 +1558,9 @@
    "was": "£49.99",
    "ends": "2027-01-04T18:00:00Z",
    "art": "castle",
-   "fans": 225000
+   "fans": 225000,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg"
   },
   {
    "id": "gog-tomb-raider-legend-trio-2026-12",
@@ -1284,7 +1574,9 @@
    "was": "£20.97",
    "ends": "2027-01-03T07:59:00Z",
    "art": "temple",
-   "top": true
+   "top": true,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7000/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg"
   },
   {
    "id": "gog-tomb-raider-1-3-remastered-2026-12",
@@ -1298,7 +1590,9 @@
    "was": "£24.99",
    "ends": "2027-01-03T07:59:00Z",
    "art": "temple",
-   "fans": 3686
+   "fans": 3686,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/header.jpg"
   },
   {
    "id": "gog-metro-exodus-2026-12",
@@ -1312,7 +1606,9 @@
    "was": "£26.49",
    "ends": "2027-01-03T07:59:00Z",
    "art": "tunnel",
-   "fans": 137175
+   "fans": 137175,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412020/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg"
   },
   {
    "id": "switch-hogwarts-legacy-2026-12",
@@ -1325,7 +1621,9 @@
    "note": "90% off. Sale runs to about 31 Dec.",
    "price": "£4.99",
    "art": "castle",
-   "top": true
+   "top": true,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg"
   },
   {
    "id": "xbox-metro-redux-pair-2026-12",
@@ -1337,7 +1635,9 @@
    "url": "https://www.xbox.com/en-GB/search/results/games?q=metro%20redux",
    "note": "90% off. £1.49 each.",
    "price": "£2.98",
-   "art": "tunnel"
+   "art": "tunnel",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg"
   },
   {
    "id": "xbox-lego-incredibles-2026-12",
@@ -1351,7 +1651,9 @@
    "price": "£4.99",
    "was": "£49.99",
    "ends": "2026-12-22T07:59:00Z",
-   "art": "blocks"
+   "art": "blocks",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/818320/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/818320/header.jpg"
   },
   {
    "id": "silver-palace-codes-2026-12-c",
@@ -1652,7 +1954,10 @@
    "name": "Train Sim World 7: Metrolink Holiday Train Pack",
    "url": "https://www.gamerpower.com/open/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway",
    "note": "All aboard the holiday express, Southern California style!",
-   "ends": "2027-01-04T23:59:00.000Z"
+   "ends": "2027-01-04T23:59:00.000Z",
+   "img": "https://www.gamerpower.com/offers/1b/6b2430b10066f.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b2430b10066f.jpg",
+   "was": "~£4.69"
   },
   {
    "id": "gp-loot-3891",
@@ -1662,7 +1967,10 @@
    "name": "Train Simulator Classic: The Holiday Express DLC",
    "url": "https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway",
    "note": "All aboard the tiny Christmas train!",
-   "ends": "2027-01-04T23:59:00.000Z"
+   "ends": "2027-01-04T23:59:00.000Z",
+   "img": "https://www.gamerpower.com/offers/1b/6b242e656655f.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b242e656655f.jpg",
+   "was": "~£5.47"
   },
   {
    "id": "gp-loot-3890",
@@ -1672,7 +1980,9 @@
    "name": "Epic Extras",
    "url": "https://www.gamerpower.com/open/epic-extras-epic-games-giveaway",
    "note": "Epic is handing out holiday loot.",
-   "ends": "2027-01-07T23:59:00.000Z"
+   "ends": "2027-01-07T23:59:00.000Z",
+   "img": "https://www.gamerpower.com/offers/1b/epicextras2026.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/epicextras2026.jpg"
   },
   {
    "id": "gp-loot-3868",
@@ -1682,7 +1992,9 @@
    "name": "3on3 FreeStyle: 10th Anniversary Memory Pack Steam",
    "url": "https://www.gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-pack-steam-giveaway",
    "note": "Score 3on3 FreeStyle - 10th Anniversary Memory Pack (DLC) for free on Steam and unlock cool gear!",
-   "ends": "2026-12-29T23:59:00.000Z"
+   "ends": "2026-12-29T23:59:00.000Z",
+   "img": "https://www.gamerpower.com/offers/1b/6b11719c6b265.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b11719c6b265.jpg"
   },
   {
    "id": "gp-loot-3656",
@@ -1693,7 +2005,9 @@
    "name": "007 First Light: Ops Radiant Outfit Key",
    "url": "https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway",
    "note": "Redeem the 007 First Light: Ops Radiant Outfit Key to unlock the Ops Radiant outfit for 007.",
-   "ends": "2027-05-27T23:59:00.000Z"
+   "ends": "2027-05-27T23:59:00.000Z",
+   "img": "https://www.gamerpower.com/offers/1b/6a171b5b30add.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6a171b5b30add.jpg"
   },
   {
    "id": "gp-loot-2856",
@@ -1703,7 +2017,9 @@
    "name": "DAVE THE DIVER - Godzilla Content Pack",
    "url": "https://www.gamerpower.com/open/dave-the-diver-godzilla-content-pack-steam-giveaway",
    "note": "Grab your free Godzilla DLC for DAVE THE DIVER on Steam!",
-   "ends": "2026-12-31T23:59:00.000Z"
+   "ends": "2026-12-31T23:59:00.000Z",
+   "img": "https://www.gamerpower.com/offers/1b/664f58a123dcd.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/664f58a123dcd.jpg"
   },
   {
    "id": "gp-loot-3903",
@@ -1713,7 +2029,182 @@
    "name": "Avatar Legends: Tagah Character Pack DLC",
    "url": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
    "note": "A new airbender just dropped into the roster.",
-   "ends": "2026-12-27T23:59:00.000Z"
+   "ends": "2026-12-27T23:59:00.000Z",
+   "img": "https://www.gamerpower.com/offers/1b/6b2963e6cb90f.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b2963e6cb90f.jpg",
+   "was": "~£5.47"
+  },
+  {
+   "id": "fan-bundle-movember-charity-bundle-2026-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "Movember Charity Bundle (2026)",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/movember-charity-bundle-2026",
+   "note": "10 official Steam keys to keep forever on Fanatical.",
+   "price": "£8.99",
+   "was": "£220.16",
+   "games": 10,
+   "img": "https://cdn.fanatical.com/production/product/400x225/dea286f9-b20e-4872-a9ec-da43fc243dc7.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/dea286f9-b20e-4872-a9ec-da43fc243dc7.jpeg",
+   "ends": "2026-12-31T08:00:00.000Z"
+  },
+  {
+   "id": "fan-bundle-mystery-festive-bundle-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "Mystery Festive Bundle",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/mystery-festive-bundle",
+   "note": "Official mystery Steam keys to keep forever on Fanatical.",
+   "price": "£1.00",
+   "games": 25,
+   "img": "https://cdn.fanatical.com/production/product/400x225/4568206f-7959-4284-a8b2-337af733a358.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/4568206f-7959-4284-a8b2-337af733a358.jpeg",
+   "ends": "2027-01-12T08:00:00.000Z"
+  },
+  {
+   "id": "fan-bundle-very-positive-mystery-bundle-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "Very Positive Mystery Bundle",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/very-positive-mystery-bundle",
+   "note": "Official mystery Steam keys to keep forever on Fanatical.",
+   "price": "£2.49",
+   "games": 4,
+   "img": "https://cdn.fanatical.com/production/product/400x225/f4b70eaf-ee63-4a47-81e5-b156b42f7ff7.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/f4b70eaf-ee63-4a47-81e5-b156b42f7ff7.jpeg"
+  },
+  {
+   "id": "fan-bundle-rpg-mystery-bundle-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "RPG Mystery Bundle",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/rpg-mystery-bundle",
+   "note": "Official mystery Steam keys to keep forever on Fanatical.",
+   "price": "£2.49",
+   "games": 4,
+   "img": "https://cdn.fanatical.com/production/product/400x225/ac1d09d3-cd1f-41cf-b5da-c6c3572d0c42.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/ac1d09d3-cd1f-41cf-b5da-c6c3572d0c42.jpeg"
+  },
+  {
+   "id": "fan-bundle-action-mystery-bundle-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "Action Mystery Bundle",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/action-mystery-bundle",
+   "note": "Official mystery Steam keys to keep forever on Fanatical.",
+   "price": "£2.49",
+   "games": 4,
+   "img": "https://cdn.fanatical.com/production/product/400x225/645a632f-6b0e-466f-8ba2-50853ee5e948.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/645a632f-6b0e-466f-8ba2-50853ee5e948.jpeg"
+  },
+  {
+   "id": "fan-bundle-cozy-mystery-bundle-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "Cozy Mystery Bundle",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/cozy-mystery-bundle",
+   "note": "Official mystery Steam keys to keep forever on Fanatical.",
+   "price": "£2.49",
+   "games": 4,
+   "img": "https://cdn.fanatical.com/production/product/400x225/d9fc7499-c06e-4b61-ac95-f5edb3803b61.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/d9fc7499-c06e-4b61-ac95-f5edb3803b61.jpeg"
+  },
+  {
+   "id": "fan-bundle-strategy-mystery-bundle-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "Strategy Mystery Bundle",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/strategy-mystery-bundle",
+   "note": "Official mystery Steam keys to keep forever on Fanatical.",
+   "price": "£2.49",
+   "games": 4,
+   "img": "https://cdn.fanatical.com/production/product/400x225/bd57428a-a699-4dc8-a8b4-a2347d13aa4b.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/bd57428a-a699-4dc8-a8b4-a2347d13aa4b.jpeg"
+  },
+  {
+   "id": "fan-bundle-casual-mystery-bundle-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "Casual Mystery Bundle",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/casual-mystery-bundle",
+   "note": "Official mystery Steam keys to keep forever on Fanatical.",
+   "price": "£2.49",
+   "games": 4,
+   "img": "https://cdn.fanatical.com/production/product/400x225/2144f42f-dd0d-40af-a730-0edb037e4406.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/2144f42f-dd0d-40af-a730-0edb037e4406.jpeg"
+  },
+  {
+   "id": "fan-bundle-adventure-mystery-bundle-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "Adventure Mystery Bundle",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/adventure-mystery-bundle",
+   "note": "Official mystery Steam keys to keep forever on Fanatical.",
+   "price": "£2.49",
+   "games": 4,
+   "img": "https://cdn.fanatical.com/production/product/400x225/b995654f-84ed-43d2-b26f-cbed3d863aaa.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/b995654f-84ed-43d2-b26f-cbed3d863aaa.jpeg"
+  },
+  {
+   "id": "fan-bundle-shooter-mystery-bundle-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "Shooter Mystery Bundle",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/shooter-mystery-bundle",
+   "note": "Official mystery Steam keys to keep forever on Fanatical.",
+   "price": "£2.49",
+   "games": 4,
+   "img": "https://cdn.fanatical.com/production/product/400x225/9af2ced6-ff14-4fe7-be7a-f07a6dea61b8.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/9af2ced6-ff14-4fe7-be7a-f07a6dea61b8.jpeg"
+  },
+  {
+   "id": "fan-bundle-vip-mystery-bundle-elite-edition-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "VIP Mystery Bundle - Elite Edition",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/vip-mystery-bundle-elite-edition",
+   "note": "Official mystery Steam keys to keep forever on Fanatical.",
+   "price": "£5.99",
+   "games": 3,
+   "img": "https://cdn.fanatical.com/production/product/400x225/4763524e-b5a4-4fff-96e4-d2dddf813a32.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/4763524e-b5a4-4fff-96e4-d2dddf813a32.jpeg"
+  },
+  {
+   "id": "fan-bundle-spotlight-mystery-bundle-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "Spotlight Mystery Bundle",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/spotlight-mystery-bundle",
+   "note": "Official mystery Steam keys to keep forever on Fanatical.",
+   "price": "£6.99",
+   "games": 5,
+   "img": "https://cdn.fanatical.com/production/product/400x225/860cb7cd-a616-4d68-a916-570a459491eb.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/860cb7cd-a616-4d68-a916-570a459491eb.jpeg"
+  },
+  {
+   "id": "fan-bundle-haunted-mystery-bundle-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "Haunted Mystery Bundle",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/haunted-mystery-bundle",
+   "note": "Official mystery Steam keys to keep forever on Fanatical.",
+   "price": "£6.99",
+   "games": 5,
+   "img": "https://cdn.fanatical.com/production/product/400x225/18812d9e-7189-4a56-9840-f8bd0c3b861b.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/18812d9e-7189-4a56-9840-f8bd0c3b861b.jpeg"
   }
  ]
 }
