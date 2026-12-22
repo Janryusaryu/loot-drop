@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T04:42:29Z",
+ "checked": "2026-12-22T11:24:02Z",
  "freeWorth": {
   "count": 112,
   "gbp": 407
@@ -232,6 +232,76 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-switch-owlboy-nintendo-switch-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "OwlBoy Nintendo Switch",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/owlboy-nintend-switch-5071606?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=owlboy-nintend-switch-5071606",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.79 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/536520/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/536520/header.jpg"
+  },
+  {
+   "id": "hukd-switch-shogun-showdown-nintendo-switch-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Shogun Showdown - Nintendo Switch",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/shogun-showdown-nintendo-switch-5071603?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=shogun-showdown-nintendo-switch-5071603",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £4.99 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2084000/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2084000/header.jpg"
+  },
+  {
+   "id": "hukd-pc-the-escapists-2-pc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "The Escapists 2 (PC)",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/the-escapists-2-pc-5071545?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-escapists-2-pc-5071545",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £1.99 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/641990/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/641990/header.jpg"
+  },
+  {
+   "id": "hukd-pc-green-hell-pc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Green Hell (PC)",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/green-hell-pc-5071531?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=green-hell-pc-5071531",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £1.94 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/815370/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/815370/header.jpg"
+  },
+  {
+   "id": "hukd-pc-little-nightmares-secrets-of-the-maw-exp-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Little Nightmares - Secrets of The Maw Expansion Pass PC - DLC Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/little-nightmares-secrets-of-the-maw-expansion-pass-pc-dlc-key-5071435?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=little-nightmares-secrets-of-the-maw-expansion-pass-pc-dlc-key-5071435",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.99 on HotUKDeals UK. Check store for live price."
   },
   {
    "id": "cs-inside-2026-12",
@@ -1801,22 +1871,6 @@
    "art": "tunnel",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg"
-  },
-  {
-   "id": "xbox-lego-incredibles-2026-12",
-   "cat": "game",
-   "kind": "cheap",
-   "platform": "xbox",
-   "name": "LEGO The Incredibles",
-   "store": "Xbox Store",
-   "url": "https://www.xbox.com/en-GB/games/store/lego-the-incredibles/BZP3R43F8DNH",
-   "note": "90% off. Fun for all ages.",
-   "price": "£4.99",
-   "was": "£49.99",
-   "ends": "2026-12-22T07:59:00Z",
-   "art": "blocks",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/818320/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/818320/header.jpg"
   },
   {
    "id": "silver-palace-codes-2026-12-c",
