@@ -23,6 +23,41 @@ const cleanTitle = t => String(t || '')
   .replace(/\s*Giveaway$/i, '')
   .trim();
 
+function underBracket(gbp) {
+  const n = Number(gbp);
+  if (!(n > 0)) return 'Cheap';
+  if (n <= 1.8) return 'Under £2';
+  if (n <= 2.75) return 'Under £3';
+  if (n <= 4.6) return 'Under £5';
+  if (n <= 9.2) return 'Under £10';
+  return `Under £${Math.ceil(n + 1)}`;
+}
+
+async function fetchSteamUkPrices(appIds = []) {
+  const out = new Map();
+  const clean = [...new Set(appIds.map(id => String(id || '').replace(/\D/g, '')).filter(Boolean))];
+  if (!clean.length) return out;
+  for (let i = 0; i < clean.length; i += 25) {
+    const chunk = clean.slice(i, i + 25);
+    try {
+      const res = await fetch(`https://store.steampowered.com/api/appdetails?appids=${chunk.join(',')}&cc=gb&filters=price_overview`, { headers: UA });
+      if (!res.ok) continue;
+      const j = await res.json();
+      for (const id of chunk) {
+        const po = j?.[id]?.success ? j[id]?.data?.price_overview : null;
+        if (po && po.currency === 'GBP' && Number(po.final) > 0) {
+          out.set(id, {
+            price: Number(po.final) / 100,
+            was: Number(po.initial) > Number(po.final) ? Number(po.initial) / 100 : 0,
+            pct: Number(po.discount_percent || 0)
+          });
+        }
+      }
+    } catch {}
+  }
+  return out;
+}
+
 let cachedGbpRate = null;
 async function getGbpRate() {
   if (cachedGbpRate) return cachedGbpRate;
@@ -218,6 +253,8 @@ async function fetchSteamUK() {
       url: `https://store.steampowered.com/app/${d.id}/`,
       note: `${pct}% off on Steam UK.`,
       price: `£${gbp}`,
+      verified: true,
+      priceNote: 'Verified UK Steam price.',
       ...(was ? { was: `£${was}` } : {}),
       ...(art.img ? { img: art.img } : {}),
       ...(wideImg ? { wideImg } : {}),
@@ -264,6 +301,8 @@ async function fetchITAD() {
       url: dealUrl,
       note: noOxford(`${cut}% off in UK GBP${isLow ? '. Lowest price ever recorded.' : '.'}`),
       price: `£${price.toFixed(2)}`,
+      verified: true,
+      priceNote: 'Verified UK store price.',
       ...(regular > price ? { was: `£${regular.toFixed(2)}` } : {}),
       ...(itadImg ? { img: itadImg } : {}),
       ...(itadWide ? { wideImg: itadWide } : {}),
@@ -306,6 +345,8 @@ async function fetchCheapShark() {
       }
     } catch {}
   }
+  const steamIds = picked.filter(d => String(d.storeID) === '1' && d.steamAppID).map(d => d.steamAppID);
+  const steamUkMap = await fetchSteamUkPrices(steamIds);
   const out = [];
   for (const d of picked) {
     const savings = Math.round(Number(d.savings || 0));
@@ -314,13 +355,20 @@ async function fetchCheapShark() {
     const saleUsd = Number(d.salePrice);
     const everUsd = lowMap.get(String(d.gameID));
     const isLow = everUsd > 0 && saleUsd <= everUsd + 0.01;
-    const gbp = (saleUsd * gbpRate).toFixed(2);
-    const was = (Number(d.normalPrice) * gbpRate).toFixed(2);
+    const ukSteam = String(d.storeID) === '1' && d.steamAppID ? steamUkMap.get(String(d.steamAppID)) : null;
+    const estGbp = saleUsd * Math.max(gbpRate, 0.85);
+    const price = ukSteam ? `£${ukSteam.price.toFixed(2)}` : underBracket(estGbp);
+    const was = ukSteam && ukSteam.was > ukSteam.price ? `£${ukSteam.was.toFixed(2)}` : undefined;
+    const verified = !!ukSteam;
+    const priceNote = ukSteam
+      ? 'Verified UK Steam price.'
+      : 'Estimated from USD. Check store for exact UK price.';
     const dealUrl = d.storeID === '1' && d.steamAppID
       ? `https://store.steampowered.com/app/${d.steamAppID}/`
       : `https://www.cheapshark.com/redirect?dealID=${encodeURIComponent(d.dealID)}`;
     const art = d.steamAppID ? steamArt(d.steamAppID) : (httpsUrl(d.thumb) ? { img: httpsUrl(d.thumb), wideImg: httpsUrl(d.thumb) } : {});
     const rating = Number(d.steamRatingPercent) || 0;
+    const pctShow = ukSteam?.pct || savings;
     out.push({
       id: `cs-${slug(d.title)}-${ym}`,
       cat: 'game',
@@ -328,9 +376,11 @@ async function fetchCheapShark() {
       name: d.title,
       store,
       url: dealUrl,
-      note: `${savings}% off (about £${gbp} in UK). ${d.steamRatingText || 'Well reviewed'} on Steam.`,
-      price: `~£${gbp}`,
-      was: `~£${was}`,
+      note: `${pctShow}% off. ${d.steamRatingText || 'Well reviewed'} on Steam.`,
+      price,
+      verified,
+      priceNote,
+      ...(was ? { was } : {}),
       fans: revs,
       ...(rating > 0 ? { rating } : {}),
       ...art,
@@ -366,6 +416,8 @@ async function fetchSwitch() {
       url: `https://www.nintendo.com${path}`,
       note: `${pct}% off on UK eShop. Switch deal.`,
       price: `£${price.toFixed(2)}`,
+      verified: true,
+      priceNote: 'Verified UK eShop price.',
       was: `£${was.toFixed(2)}`,
       ...(swImg ? { img: swImg } : {}),
       ...(swWide ? { wideImg: swWide } : {}),
@@ -420,7 +472,7 @@ async function fetchHotUKDeals() {
           store: merch || (platform === 'ps' ? 'PlayStation Store' : platform === 'xbox' ? 'Xbox Store' : platform === 'switch' ? 'Nintendo eShop' : 'UK Deal'),
           url: link,
           note: 'Spotted on HotUKDeals UK.',
-          ...(num > 0 ? { price: `£${num.toFixed(2)}` } : {})
+          ...(num > 0 ? { price: underBracket(num), verified: false, priceNote: `Spotted at £${num.toFixed(2)} on HotUKDeals UK. Check store for live price.` } : {})
         };
         if (num === 0) freeOut.push(item);
         else cheapOut.push(item);
@@ -450,12 +502,32 @@ async function fetchFanaticalBundles() {
     const ends = b.available_valid_until && b.available_valid_until > Math.floor(now / 1000) && b.available_valid_until < maxValidTs
       ? new Date(b.available_valid_until * 1000).toISOString()
       : undefined;
+    const rawTiers = Array.isArray(b.bundle_tiers) ? b.bundle_tiers : [];
+    const tiers = rawTiers
+      .filter(t => Number(t?.price?.GBP) > 0)
+      .map(t => {
+        const cnt = Number(t.displayTotal || t.deliveredProducts || (Array.isArray(t.products) ? t.products.length : 0));
+        const tPrice = Number(t.price.GBP);
+        return {
+          games: cnt,
+          gbp: tPrice,
+          label: cnt > 0 ? `${cnt} ${cnt === 1 ? 'game' : 'games'}` : 'Bundle tier',
+          price: `£${tPrice.toFixed(2)}`
+        };
+      })
+      .sort((a, b2) => a.gbp - b2.gbp)
+      .map(({ label, price }) => ({ label, price }));
+    const multiTier = tiers.length > 1 || !!b.tiered || isByo;
+    const lowPrice = tiers.length ? tiers[0].price : `£${gbp.toFixed(2)}`;
+    const highPrice = tiers.length > 1 ? tiers[tiers.length - 1].price : '';
     const games = Number(b.game_total || 0);
-    const note = b.mystery
-      ? 'Official mystery Steam keys to keep forever on Fanatical.'
-      : (isByo && games > 1
-        ? `Pick from ${games} official Steam keys to keep forever on Fanatical.`
-        : `${games > 1 ? games + ' official' : 'Official'} Steam keys to keep forever on Fanatical.`);
+    const note = multiTier && highPrice
+      ? `${b.mystery ? 'Mystery' : 'Official'} Steam key bundle on Fanatical. Tiers range from ${lowPrice} to ${highPrice} depending on how many games you pick.`
+      : (b.mystery
+        ? 'Official mystery Steam keys to keep forever on Fanatical.'
+        : (isByo && games > 1
+          ? `Pick from ${games} official Steam keys to keep forever on Fanatical.`
+          : `${games > 1 ? games + ' official' : 'Official'} Steam keys to keep forever on Fanatical.`));
     out.push({
       id: `fan-bundle-${slug(b.slug || b.name)}-${ym}`,
       cat: 'bundle',
@@ -464,7 +536,10 @@ async function fetchFanaticalBundles() {
       store: 'Fanatical',
       url,
       note,
-      price: `${isByo ? 'From ' : ''}£${gbp.toFixed(2)}`,
+      price: `${multiTier ? 'From ' : ''}${lowPrice}`,
+      verified: true,
+      priceNote: multiTier ? 'Verified Fanatical UK tier prices.' : 'Verified Fanatical UK bundle price.',
+      ...(tiers.length ? { tiers } : {}),
       ...(full > gbp + 0.5 ? { was: `£${full.toFixed(2)}` } : {}),
       ...(games > 1 ? { games } : {}),
       ...(img ? { img, wideImg: img } : {}),
@@ -773,6 +848,15 @@ async function enrichCovers(items) {
           if (item.wideImg && !match.wideImg) match.wideImg = item.wideImg;
           if (item.rating && !match.rating) match.rating = item.rating;
           if (item.was && !match.was) match.was = item.was;
+          if (item.tiers && item.tiers.length) match.tiers = item.tiers;
+          if (item.verified === true || (item.price && match.verified !== true)) {
+            if (item.price) match.price = item.price;
+            if (item.was) match.was = item.was;
+            else if (item.verified === false && String(match.was || '').startsWith('~£')) delete match.was;
+            if (typeof item.verified === 'boolean') match.verified = item.verified;
+            if (item.priceNote) match.priceNote = item.priceNote;
+            if (item.cat === 'bundle' && item.note) match.note = item.note;
+          }
         }
         continue;
       }
@@ -824,6 +908,30 @@ async function enrichCovers(items) {
   const nextItems = firstCheapIdx >= 0
     ? [...addedFree, ...existing.slice(0, firstCheapIdx), ...addedCheap, ...existing.slice(firstCheapIdx), ...addedBundles, ...addedMoney]
     : [...addedFree, ...existing, ...addedCheap, ...addedBundles, ...addedMoney];
+
+  // Clean up any legacy unverified ~£ or HotUKDeals prices already in deals.json
+  for (const item of nextItems) {
+    if (item.kind !== 'cheap') continue;
+    const id = String(item.id || '');
+    if (typeof item.verified !== 'boolean') {
+      if (String(item.price || '').startsWith('~£')) {
+        const n = parseFloat(String(item.price).replace(/[^0-9.]/g, ''));
+        if (n > 0) item.price = underBracket(n * 1.08);
+        if (String(item.was || '').startsWith('~£')) delete item.was;
+        item.verified = false;
+        item.priceNote = 'Estimated from USD. Check store for exact UK price.';
+      } else if (id.startsWith('hukd-')) {
+        const n = parseFloat(String(item.price || '').replace(/[^0-9.]/g, ''));
+        if (n > 0 && !String(item.price).startsWith('Under ')) {
+          item.price = underBracket(n);
+          item.priceNote = `Spotted at £${n.toFixed(2)} on HotUKDeals UK. Check store for live price.`;
+        }
+        item.verified = false;
+      } else if (id.startsWith('steam-') || id.startsWith('switch-') || id.startsWith('itad-') || id.startsWith('fan-bundle-')) {
+        item.verified = true;
+      }
+    }
+  }
 
   const coversAdded = await enrichCovers(nextItems);
 
