@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-21T18:51:55Z",
+ "checked": "2026-12-22T02:39:11Z",
  "freeWorth": {
-  "count": 111,
-  "gbp": 409
+  "count": 110,
+  "gbp": 402
  },
  "items": [
   {
@@ -15,16 +15,6 @@
    "note": "Free to keep on Epic Games Store.",
    "ends": "2026-12-22T16:00:00.000Z",
    "top": true
-  },
-  {
-   "id": "gp-3894",
-   "cat": "game",
-   "kind": "free",
-   "name": "Circle Empires",
-   "store": "GOG",
-   "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
-   "note": "Build an empire one circle at a time!",
-   "ends": "2026-12-21T23:59:00.000Z"
   },
   {
    "id": "epic-mystery-game-6-holiday-sale-2026-2026-12",
@@ -201,6 +191,39 @@
    "url": "https://luna.amazon.co.uk/claims/home",
    "note": "Needs Amazon Prime. Code for Epic.",
    "art": "corridor"
+  },
+  {
+   "id": "hukd-ps-roguebook-deluxe-edition-ps4-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Roguebook Deluxe Edition (PS4/PS5)",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/roguebook-deluxe-edition-ps4ps5-game-3-add-ons-5071319?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=roguebook-deluxe-edition-ps4ps5-game-3-add-ons-5071319",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£1.99"
+  },
+  {
+   "id": "hukd-xbox-roguebook-pc-steam-xbox-series-x-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Roguebook (PC Steam / Xbox Series X|S)",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/roguebook-pc-steam-xbox-series-xs-roguelike-deckbuilder-co-designed-by-richard-garfield-5071315?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=roguebook-pc-steam-xbox-series-xs-roguelike-deckbuilder-co-designed-by-richard-garfield-5071315",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£1.39"
+  },
+  {
+   "id": "hukd-switch-lego-bricktales-nintendo-switch-game-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "LEGO Bricktales (Nintendo Switch Game)",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/lego-bricktales-nintendo-switch-5071261?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lego-bricktales-nintendo-switch-5071261",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "£2.49"
   },
   {
    "id": "hukd-pc-control-ultimate-edition-pc-2026-12",
@@ -1303,45 +1326,6 @@
    "price": "£4.99",
    "art": "castle",
    "top": true
-  },
-  {
-   "id": "ps-pepper-grinder-2026-12",
-   "cat": "game",
-   "kind": "cheap",
-   "platform": "ps",
-   "name": "Pepper Grinder",
-   "store": "PlayStation Store",
-   "url": "https://store.playstation.com/en-gb/search/pepper%20grinder",
-   "note": "85% off. PS5. Fun drill platformer.",
-   "price": "£1.94",
-   "ends": "2026-12-21T23:59:00Z",
-   "art": "race"
-  },
-  {
-   "id": "ps-talos-principle-2-2026-12",
-   "cat": "game",
-   "kind": "cheap",
-   "platform": "ps",
-   "name": "The Talos Principle II",
-   "store": "PlayStation Store",
-   "url": "https://store.playstation.com/en-gb/search/talos%20principle%20ii",
-   "note": "PS5 puzzle game.",
-   "price": "£4.99",
-   "ends": "2026-12-21T23:59:00Z",
-   "art": "temple"
-  },
-  {
-   "id": "ps-sherlock-awakened-2026-12",
-   "cat": "game",
-   "kind": "cheap",
-   "platform": "ps",
-   "name": "Sherlock Holmes The Awakened",
-   "store": "PlayStation Store",
-   "url": "https://store.playstation.com/en-gb/search/sherlock%20holmes%20the%20awakened",
-   "note": "90% off. PS5 mystery.",
-   "price": "£3.29",
-   "ends": "2026-12-21T23:59:00Z",
-   "art": "noir"
   },
   {
    "id": "xbox-metro-redux-pair-2026-12",
