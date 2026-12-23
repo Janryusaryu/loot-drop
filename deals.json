@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-23T15:42:59Z",
+ "checked": "2026-12-23T21:14:55Z",
  "freeWorth": {
   "count": 111,
-  "gbp": 402
+  "gbp": 395
  },
  "items": [
   {
@@ -17,21 +17,8 @@
    "ends": "2026-12-24T16:00:00.000Z",
    "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-jyflw.jpg",
    "wideImg": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
-   "top": true
-  },
-  {
-   "id": "epic-dungeon-clawler-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "Dungeon Clawler",
-   "store": "Epic",
-   "url": "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f",
-   "note": "Free to keep on Epic Games Store.",
-   "ends": "2026-12-23T16:00:00.000Z",
-   "img": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-15ivd.png",
-   "wideImg": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
    "top": true,
-   "was": "~£11.72"
+   "was": "~£5.47"
   },
   {
    "id": "epic-mystery-game-8-holiday-sale-2026-2026-12",
@@ -246,6 +233,48 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-pc-tunic-steam-pc-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "TUNIC Steam/PC Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/tunic-steampc-key-5072804?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=tunic-steampc-key-5072804",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £4.29 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553420/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553420/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-xmas-survivors-pegi-7-xbox-one-xbox-seri-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Xmas Survivors [PEGI 7] - XBOX One / XBOX Series X|S",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/xmas-survivors-pegi-7-xbox-one-xbox-series-xs-5072794?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=xmas-survivors-pegi-7-xbox-one-xbox-series-xs-5072794",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.82 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4184540/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4184540/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-santa-s-world-pegi-3-xbox-one-xbox-serie-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Santa´s World [PEGI 3] - XBOX One / XBOX Series X|S",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/santas-world-pegi-3-xbox-one-xbox-series-xs-5072716?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=santas-world-pegi-3-xbox-one-xbox-series-xs-5072716",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £4.68 on HotUKDeals UK. Check store for live price."
   },
   {
    "id": "hukd-switch-turrican-flashback-collection-4-games-tu-2026-12",
