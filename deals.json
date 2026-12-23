@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T19:12:06Z",
+ "checked": "2026-12-23T00:22:53Z",
  "freeWorth": {
   "count": 111,
   "gbp": 402
@@ -16,7 +16,8 @@
    "ends": "2026-12-23T16:00:00.000Z",
    "img": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-15ivd.png",
    "wideImg": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
-   "top": true
+   "top": true,
+   "was": "~£11.72"
   },
   {
    "id": "epic-mystery-game-8-holiday-sale-2026-2026-12",
@@ -231,6 +232,50 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-switch-zombie-army-trilogy-nintendo-switch-game-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Zombie Army Trilogy - Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/zombie-army-trilogy-5072039?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=zombie-army-trilogy-5072039",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £4.49 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/301640/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/301640/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-the-last-campfire-xbox-one-series-x-s-di-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "The Last Campfire (Xbox One / Series X|S Digital)",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/the-last-campfire-xbox-one-series-xs-digital-ps119-was-ps1199-90-off-at-microsoft-xbox-store-5071989?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-last-campfire-xbox-one-series-xs-digital-ps119-was-ps1199-90-off-at-microsoft-xbox-store-5071989",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.19 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990630/header.jpg"
+  },
+  {
+   "id": "hukd-pc-need-for-speed-heat-deluxe-edition-pc-st-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Need for Speed Heat Deluxe Edition (PC, Steam)",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/need-for-speed-heat-deluxe-edition-pc-steam-5071976?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=need-for-speed-heat-deluxe-edition-pc-steam-5071976",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £2.99 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222680/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222680/header.jpg"
   },
   {
    "id": "hukd-pc-warhammer-40-000-mechanicus-pc-steam-key-2026-12",
