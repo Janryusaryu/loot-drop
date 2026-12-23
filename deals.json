@@ -1,10 +1,24 @@
 {
- "checked": "2026-12-23T07:07:43Z",
+ "checked": "2026-12-23T15:42:59Z",
  "freeWorth": {
   "count": 111,
   "gbp": 402
  },
  "items": [
+  {
+   "id": "epic-fortune-seller-2026-12",
+   "cat": "game",
+   "kind": "free",
+   "name": "Fortune Seller",
+   "store": "Epic",
+   "url": "https://store.epicgames.com/en-US/p/fortune-seller-218103",
+   "note": "Free to keep on Epic Games Store.",
+   "starts": "2026-12-23T16:00:00.000Z",
+   "ends": "2026-12-24T16:00:00.000Z",
+   "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-jyflw.jpg",
+   "wideImg": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
+   "top": true
+  },
   {
    "id": "epic-dungeon-clawler-2026-12",
    "cat": "game",
@@ -232,6 +246,59 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-switch-turrican-flashback-collection-4-games-tu-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Turrican Flashback Collection - 4 games: Turrican, Turrican II, Mega Turrican an",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/turrican-flashback-collection-4-games-turrican-turrican-ii-mega-turrican-and-super-turrican-pegi-7-nintendo-switch-game-5072662?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=turrican-flashback-collection-4-games-turrican-turrican-ii-mega-turrican-and-super-turrican-pegi-7-nintendo-switch-game-5072662",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.99 on HotUKDeals UK. Check store for live price.",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/SQ_NSwitch_TurricanFlashback_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_TurricanFlashback_image500w.jpg"
+  },
+  {
+   "id": "hukd-pc-dying-light-2-stay-human-digital-extras--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Dying Light 2: Stay Human Digital Extras Edition PC Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/dying-light-2-stay-human-digital-extras-edition-pc-5072450?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=dying-light-2-stay-human-digital-extras-edition-pc-5072450",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.99 on HotUKDeals UK. Check store for live price."
+  },
+  {
+   "id": "hukd-xbox-gears-of-war-4-xbox-one-xbox-series-x-s--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Gears of War 4 Xbox One/Xbox Series X|S/PC (Europe & UK) Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/gears-of-war-4-xbox-onexbox-series-xspc-europe-uk-key-5072340?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=gears-of-war-4-xbox-onexbox-series-xspc-europe-uk-key-5072340",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £4.29 on HotUKDeals UK. Check store for live price."
+  },
+  {
+   "id": "hukd-xbox-gears-of-war-4-xbox-one-used-w-code-stud-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Gears of War 4 - Xbox One - Used w/code Student & Graduate Beans",
+   "store": "musicMagpie",
+   "url": "https://www.hotukdeals.com/deals/gears-of-war-4-xbox-one-used-wcode-student-graduate-beans-5072338?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=gears-of-war-4-xbox-one-used-wcode-student-graduate-beans-5072338",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £4.24 on HotUKDeals UK. Check store for live price."
   },
   {
    "id": "hukd-xbox-mafia-iii-xbox-one-used-free-upgrade-to--2026-12",
@@ -2183,8 +2250,14 @@
    "game": "Honkai: Star Rail",
    "name": "About 380 Stellar Jade",
    "url": "https://www.icy-veins.com/honkai-star-rail/redemption-codes",
-   "note": "8 active codes. Auto-checked daily.",
+   "note": "9 active codes. Auto-checked daily.",
    "codes": [
+    {
+     "code": "STARRAILZZZERO",
+     "gives": "In-game rewards",
+     "url": "https://hsr.hoyoverse.com/gift?code=STARRAILZZZERO",
+     "type": "new"
+    },
     {
      "code": "5S6ZHRWTDNJB",
      "gives": "60 stellar jade",
