@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T00:22:53Z",
+ "checked": "2026-12-23T07:07:43Z",
  "freeWorth": {
   "count": 111,
   "gbp": 402
@@ -232,6 +232,46 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-mafia-iii-xbox-one-used-free-upgrade-to--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Mafia III - Xbox One - Used - Free Upgrade to Xbox Series X|S Version - Free C&C",
+   "store": "CeX",
+   "url": "https://www.hotukdeals.com/deals/mafia-iii-xbox-one-used-free-upgrade-to-xbox-series-xs-version-free-cc-5072207?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=mafia-iii-xbox-one-used-free-upgrade-to-xbox-series-xs-version-free-cc-5072207",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £4.00 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/360430/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg"
+  },
+  {
+   "id": "hukd-pc-killing-floor-3-pc-steam-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Killing Floor 3 - PC - Steam Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/killing-floor-3-pc-steam-key-5072152?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=killing-floor-3-pc-steam-key-5072152",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.49 on HotUKDeals UK. Check store for live price."
+  },
+  {
+   "id": "hukd-ps-flatout-4-total-insanity-ps4-0-79-ps-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "FlatOut 4 - Total Insanity PS4 / £0.79 PS+",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/flatout-4-total-insanity-ps079-5072113?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=flatout-4-total-insanity-ps079-5072113",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.99 on HotUKDeals UK. Check store for live price."
   },
   {
    "id": "hukd-switch-zombie-army-trilogy-nintendo-switch-game-2026-12",
@@ -929,7 +969,8 @@
    "was": "£17.99",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_Lacuna_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_Lacuna_image500w.jpg",
-   "verified": true
+   "verified": true,
+   "priceNote": "Verified UK eShop price."
   },
   {
    "id": "hukd-switch-flipping-death-switch-2026-12",
