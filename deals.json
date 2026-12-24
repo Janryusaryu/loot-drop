@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-23T21:14:55Z",
+ "checked": "2026-12-24T02:27:12Z",
  "freeWorth": {
-  "count": 111,
-  "gbp": 395
+  "count": 110,
+  "gbp": 394
  },
  "items": [
   {
@@ -170,32 +170,6 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671480/header.jpg"
   },
   {
-   "id": "prime-clem-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "CLeM",
-   "store": "Prime",
-   "url": "https://luna.amazon.co.uk/claims/home",
-   "note": "Needs Amazon Prime. Code for Epic.",
-   "ends": "2026-12-23T23:59:00Z",
-   "art": "puzzle",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1861440/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1861440/header.jpg"
-  },
-  {
-   "id": "prime-werewolf-earthblood-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "Werewolf: The Apocalypse - Earthblood",
-   "store": "Prime",
-   "url": "https://luna.amazon.co.uk/claims/home",
-   "note": "Needs Amazon Prime. Code for Epic.",
-   "ends": "2026-12-23T23:59:00Z",
-   "art": "sword",
-   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/679110/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/679110/header.jpg"
-  },
-  {
    "id": "prime-warbreeds-2026-12",
    "cat": "game",
    "kind": "free",
@@ -233,6 +207,48 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-dlc-train-sim-world-7-the-holiday-expres-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "[DLC] Train Sim World 7: The Holiday Express: Runaway Elf - XBOX Series X|S / PC",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/dlc-train-sim-world-7-the-holiday-express-runaway-elf-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5072977?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=dlc-train-sim-world-7-the-holiday-express-runaway-elf-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5072977",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.59 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4679600/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4679600/header.jpg"
+  },
+  {
+   "id": "hukd-pc-star-wars-squadrons-steam-deck-verified--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Star Wars: Squadrons (Steam Deck Verified) - PC/Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/star-wars-squadrons-steam-deck-verified-pcsteam-5072880?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=star-wars-squadrons-steam-deck-verified-pcsteam-5072880",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.49 on HotUKDeals UK. Check store for live price.",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222730/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222730/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-battlefield-2042-cross-gen-bundle-xbox-o-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Battlefield 2042 Cross-Gen Bundle Xbox One & Xbox Series X|S (UK) Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/battlefield-2042-cross-gen-bundle-xbox-one-xbox-series-xs-uk-key-5072855?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=battlefield-2042-cross-gen-bundle-xbox-one-xbox-series-xs-uk-key-5072855",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.49 on HotUKDeals UK. Check store for live price."
   },
   {
    "id": "hukd-pc-tunic-steam-pc-key-2026-12",
