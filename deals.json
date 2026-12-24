@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T01:13:25Z",
+ "checked": "2026-12-24T10:07:37Z",
  "freeWorth": {
   "count": 110,
   "gbp": 394
@@ -28,7 +28,8 @@
    "ends": "2026-12-24T16:00:00.000Z",
    "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-jyflw.jpg",
    "wideImg": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
-   "top": true
+   "top": true,
+   "was": "~£5.48"
   },
   {
    "id": "gp-1482",
@@ -205,6 +206,53 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "switch-drift-legacy-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Drift Legacy",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Drift-Legacy-2546028.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£0.89",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£17.99",
+   "tier": "u5",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_DriftLegacy_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_DriftLegacy_image500w.jpg"
+  },
+  {
+   "id": "hukd-xbox-14-days-xbox-game-pass-essential-premium-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "14 days Xbox Game Pass (Essential, Premium, Ultimate)",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/ps1-for-14-days-xbox-game-pass-essential-premium-ultimate-5073170?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ps1-for-14-days-xbox-game-pass-essential-premium-ultimate-5073170",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.00 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5"
+  },
+  {
+   "id": "hukd-xbox-dlc-train-sim-world-7-the-holiday-expres-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "[DLC] Train Sim World 7: The Holiday Express: Runaway Elf - XBOX Series X|S / PC",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/dlc-train-sim-world-7-the-holiday-express-runaway-elf-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5072977?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=dlc-train-sim-world-7-the-holiday-express-runaway-elf-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5072977",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.59 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4679600/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4679600/header.jpg"
   },
   {
    "id": "cs-sid-meiers-civilization-vi-2026-12",
@@ -1924,6 +1972,52 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg"
   },
   {
+   "id": "hukd-pc-resident-evil-4-steam-deck-verified-pc-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Resident Evil 4 (Steam Deck Verified) PC/Steam",
+   "store": "ShopTo",
+   "url": "https://www.hotukdeals.com/deals/resident-evil-4-steam-deck-verified-pcsteam-5073146?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=resident-evil-4-steam-deck-verified-pcsteam-5073146",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.21 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg"
+  },
+  {
+   "id": "hukd-ps-playstation-marvel-s-guardians-of-the-ga-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "[PlayStation] Marvel's Guardians of the Galaxy (PS4/PS5)",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/playstation-marvels-guardians-of-the-galaxy-ps4ps5-85-ps824-5073030?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=playstation-marvels-guardians-of-the-galaxy-ps4ps5-85-ps824-5073030",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.24 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/header.jpg"
+  },
+  {
+   "id": "hukd-pc-red-dead-redemption-2-pc-rockstar-games--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Red Dead Redemption 2 (PC / Rockstar Games Launcher Key)",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/red-dead-redemption-2-pc-rockstar-games-launcher-key-5072984?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=red-dead-redemption-2-pc-rockstar-games-launcher-key-5072984",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £11",
+   "verified": false,
+   "priceNote": "Spotted at £9.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
+   "wideImg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961"
+  },
+  {
    "id": "cs-company-of-heroes-2026-12",
    "cat": "game",
    "kind": "cheap",
@@ -2012,6 +2106,51 @@
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg"
+  },
+  {
+   "id": "hukd-ps-the-last-of-us-2-sony-ps4-game-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "The Last Of Us 2 Sony PS4 Game",
+   "store": "Joybuy",
+   "url": "https://www.hotukdeals.com/deals/the-last-of-us-2-sony-ps4-game-5073164?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-last-of-us-2-sony-ps4-game-5073164",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £12",
+   "verified": false,
+   "priceNote": "Spotted at £10.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15"
+  },
+  {
+   "id": "hukd-ps-borderlands-4-standard-edition-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Borderlands 4 Standard Edition - PS5",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/borderlands-4-standard-edition-playstation-5-5073088?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=borderlands-4-standard-edition-playstation-5-5073088",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £14",
+   "verified": false,
+   "priceNote": "Spotted at £12.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285190/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285190/header.jpg"
+  },
+  {
+   "id": "hukd-pc-red-dead-redemption-2-ultimate-edition-p-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Red Dead Redemption 2 - Ultimate Edition (PC / Rockstar Games Launcher Key)",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/red-dead-redemption-2-ultimate-edition-pc-rockstar-games-launcher-key-5072985?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=red-dead-redemption-2-ultimate-edition-pc-rockstar-games-launcher-key-5072985",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £14",
+   "verified": false,
+   "priceNote": "Spotted at £12.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
+   "wideImg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961"
   },
   {
    "id": "steam-1174180-2026-12",
@@ -2835,6 +2974,28 @@
    ],
    "verified": true,
    "priceNote": "Verified Fanatical UK bundle price."
+  },
+  {
+   "id": "fan-bundle-premier-mystery-bundle-2026-12",
+   "cat": "bundle",
+   "kind": "cheap",
+   "name": "Premier Mystery Bundle",
+   "store": "Fanatical",
+   "url": "https://www.fanatical.com/en/bundle/premier-mystery-bundle",
+   "note": "Official mystery Steam keys to keep forever on Fanatical.",
+   "price": "£13.99",
+   "verified": true,
+   "priceNote": "Verified Fanatical UK bundle price.",
+   "tier": "u15",
+   "tiers": [
+    {
+     "label": "5 games",
+     "price": "£13.99"
+    }
+   ],
+   "games": 5,
+   "img": "https://cdn.fanatical.com/production/product/400x225/0ed25930-f3b1-4ea0-9152-0f2b27a300aa.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/0ed25930-f3b1-4ea0-9152-0f2b27a300aa.jpeg"
   }
  ]
 }
