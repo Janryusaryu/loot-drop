@@ -1,10 +1,37 @@
 {
- "checked": "2026-12-24T10:07:37Z",
+ "checked": "2026-12-24T17:39:54Z",
  "freeWorth": {
   "count": 110,
-  "gbp": 394
+  "gbp": 421
  },
  "items": [
+  {
+   "id": "epic-sea-of-stars-sunset-edition-2026-12",
+   "cat": "game",
+   "kind": "free",
+   "name": "Sea of Stars: Sunset Edition",
+   "store": "Epic",
+   "url": "https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97",
+   "note": "Free to keep on Epic Games Store.",
+   "ends": "2026-12-25T16:00:00.000Z",
+   "img": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-1wgi1.jpg",
+   "wideImg": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+   "top": true
+  },
+  {
+   "id": "gp-3909",
+   "cat": "game",
+   "kind": "free",
+   "platform": "mobile",
+   "name": "Calico",
+   "store": "Epic Mobile",
+   "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
+   "note": "Calico is a cozy day-in-the-life sim about rebuilding a cat café.",
+   "was": "~£9.40",
+   "img": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
+   "ends": "2026-12-31T23:59:00.000Z"
+  },
   {
    "id": "epic-mystery-game-9-holiday-sale-2026-2026-12",
    "cat": "game",
@@ -16,20 +43,6 @@
    "starts": "2026-12-24T16:00:00.000Z",
    "ends": "2026-12-25T16:00:00.000Z",
    "art": "mystery"
-  },
-  {
-   "id": "epic-fortune-seller-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "Fortune Seller",
-   "store": "Epic",
-   "url": "https://store.epicgames.com/en-US/p/fortune-seller-218103",
-   "note": "Free to keep on Epic Games Store.",
-   "ends": "2026-12-24T16:00:00.000Z",
-   "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-jyflw.jpg",
-   "wideImg": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
-   "top": true,
-   "was": "~£5.48"
   },
   {
    "id": "gp-1482",
@@ -98,21 +111,6 @@
    "img": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
    "was": "~£3.90"
-  },
-  {
-   "id": "epic-mobile-dark-meadow-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "platform": "mobile",
-   "name": "The Dark Meadow",
-   "store": "Epic Mobile",
-   "url": "https://store.epicgames.com/en-US/mobile",
-   "note": "Free on Android worldwide and iOS in the EU via the Epic mobile store.",
-   "ends": "2026-12-24T16:00:00Z",
-   "art": "corridor",
-   "img": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
-   "wideImg": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
-   "was": "~£4.69"
   },
   {
    "id": "epic-courier-of-the-dead-2026-12",
@@ -206,6 +204,66 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-ps-timesplitters-timesplitters-2-timesplitt-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "TimeSplitters / TimeSplitters 2 / TimeSplitters: Future Perfect (PS5 / PS4) (Eac",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/timesplitters-timesplitters-2-timesplitters-future-perfect-ps5-ps4-each-5073399?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=timesplitters-timesplitters-2-timesplitters-future-perfect-ps5-ps4-each-5073399",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £1.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5"
+  },
+  {
+   "id": "hukd-ps-spirit-of-the-north-enhanced-edition-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Spirit of the North: Enhanced Edition (PS5)",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/spirit-of-the-north-enhanced-edition-ps5-5073388?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=spirit-of-the-north-enhanced-edition-ps5-5073388",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £1.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5"
+  },
+  {
+   "id": "hukd-ps-r-ki-ps4-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Röki (PS4 / PS5)",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/roki-ps4-ps5-5073385?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=roki-ps4-ps5-5073385",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.59 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1067540/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1067540/header.jpg"
+  },
+  {
+   "id": "hukd-ps-flashback-ps4-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Flashback (PS4 / PS5)",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/flashback-ps4-ps5-5073380?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=flashback-ps4-ps5-5073380",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.79 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2008420/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2008420/header.jpg"
   },
   {
    "id": "switch-drift-legacy-2026-12",
@@ -1972,6 +2030,35 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg"
   },
   {
+   "id": "hukd-ps-hail-to-the-rainbow-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Hail to the Rainbow - PS5",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/hail-to-the-rainbow-ps-store-5073290?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=hail-to-the-rainbow-ps-store-5073290",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.39 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1699230/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1699230/header.jpg"
+  },
+  {
+   "id": "hukd-pc-pc-steam-tiny-glade-windows-macos-steamo-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "[PC/Steam] Tiny Glade - Windows / MacOS / SteamOS + Linux",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/pcsteam-tiny-glade-windows-macos-steamos-linux-5071876?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=pcsteam-tiny-glade-windows-macos-steamos-linux-5071876",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.95 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10"
+  },
+  {
    "id": "hukd-pc-resident-evil-4-steam-deck-verified-pc-s-2026-12",
    "cat": "game",
    "kind": "cheap",
@@ -2106,6 +2193,33 @@
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg"
+  },
+  {
+   "id": "hukd-pc-gog-sale-9-000-drm-free-pc-games-e-g-cyb-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "GOG Sale 9,000+ DRM-free PC games e.g. Cyberpunk 2077, Witcher 3 Remastered £15.",
+   "store": "GOG",
+   "url": "https://www.hotukdeals.com/deals/gog-winter-sale-up-to-95-off-9000-drm-free-pc-games-eg-cyberpunk-2077-ps1499-witcher-3-remastered-ps1599-at-gog-5073407?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=gog-winter-sale-up-to-95-off-9000-drm-free-pc-games-eg-cyberpunk-2077-ps1499-witcher-3-remastered-ps1599-at-gog-5073407",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £16",
+   "verified": false,
+   "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15"
+  },
+  {
+   "id": "hukd-switch-nintendo-mario-luma-amiibo-sold-by-curry-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "NINTENDO Mario & Luma Amiibo - Sold by Curry's Clearance",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/mario-luma-amiibo-super-mario-galaxy-movie-5073193?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=mario-luma-amiibo-super-mario-galaxy-movie-5073193",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £13.47 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15"
   },
   {
    "id": "hukd-ps-the-last-of-us-2-sony-ps4-game-2026-12",
@@ -2375,12 +2489,18 @@
    "game": "Honkai: Star Rail",
    "name": "About 380 Stellar Jade",
    "url": "https://www.icy-veins.com/honkai-star-rail/redemption-codes",
-   "note": "9 active codes. Auto-checked daily.",
+   "note": "10 active codes. Auto-checked daily.",
    "codes": [
     {
      "code": "STARRAILZZZERO",
      "gives": "In-game rewards",
      "url": "https://hsr.hoyoverse.com/gift?code=STARRAILZZZERO",
+     "type": "new"
+    },
+    {
+     "code": "5A5VAMGNBAV3",
+     "gives": "In-game rewards",
+     "url": "https://hsr.hoyoverse.com/gift?code=5A5VAMGNBAV3",
      "type": "new"
     },
     {
