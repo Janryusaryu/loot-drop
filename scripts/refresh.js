@@ -1,11 +1,11 @@
 // Full-autopilot multi-source refresh for Loot Drop (zero Claude quota needed, zero user tracking).
 // 1. Epic Games Store official API (UK free games + upcoming mystery games)
 // 2. GamerPower API (free games + free in-game loot across PC, console and mobile + live GBP worth)
-// 3. Steam Store UK (native GBP featured specials under £5 at 70%+ off)
-// 4. IsThereAnyDeal API v2 (optional free ITAD_API_KEY for native UK GBP PC deals + All Time Low flags)
-// 5. CheapShark API + live USD->GBP FX (top 75%+ off PC deals under ~£5)
-// 6. Nintendo UK eShop official search API (75%+ off Switch games under £5)
-// 7. HotUKDeals UK Gaming RSS (UK console, retail and PC bargains under £5 or free)
+// 3. Steam Store UK (native GBP featured specials under £15, tiered discount bar by price)
+// 4. IsThereAnyDeal API v2 (optional free ITAD_API_KEY for native UK GBP PC deals + All Time Low flags, under £15)
+// 5. CheapShark API + live USD->GBP FX (PC deals under £15, tiered discount/review bar by price)
+// 6. Nintendo UK eShop official search API (Switch games under £15, tiered discount bar by price)
+// 7. HotUKDeals UK Gaming RSS (UK console, retail and PC bargains under £15 or free)
 // 8. hoyo-codes.seria.moe (active redeem codes for Genshin, HSR and ZZZ)
 // 9. Optional Gemini API (free tier with Google Search) for extra UK console sales + codes
 // Keeps hand-curated deals and existing ids intact so OneSignal never double-notifies.
@@ -31,6 +31,14 @@ function underBracket(gbp) {
   if (n <= 4.6) return 'Under £5';
   if (n <= 9.2) return 'Under £10';
   return `Under £${Math.ceil(n + 1)}`;
+}
+
+function priceTier(gbp) {
+  const n = Number(gbp);
+  if (!(n > 0)) return 'u5';
+  if (n <= 5) return 'u5';
+  if (n <= 10) return 'u10';
+  return 'u15';
 }
 
 async function fetchSteamUkPrices(appIds = []) {
@@ -238,7 +246,10 @@ async function fetchSteamUK() {
     const pct = Number(d.discount_percent || 0);
     const finalPence = Number(d.final_price || 0);
     const origPence = Number(d.original_price || 0);
-    if (!d.id || !d.name || pct < 70 || finalPence <= 0 || finalPence > 500) continue;
+    if (!d.id || !d.name || finalPence <= 0 || finalPence > 1500) continue;
+    // Wider price bands need a lower discount bar: 70%+ under £5, 50%+ under £10, 35%+ under £15.
+    const minPct = finalPence <= 500 ? 70 : finalPence <= 1000 ? 50 : 35;
+    if (pct < minPct) continue;
     const gbp = (finalPence / 100).toFixed(2);
     const was = origPence > finalPence ? (origPence / 100).toFixed(2) : null;
     const ends = d.discount_expiration ? new Date(Number(d.discount_expiration) * 1000).toISOString() : undefined;
@@ -255,12 +266,13 @@ async function fetchSteamUK() {
       price: `£${gbp}`,
       verified: true,
       priceNote: 'Verified UK Steam price.',
+      tier: priceTier(gbp),
       ...(was ? { was: `£${was}` } : {}),
       ...(art.img ? { img: art.img } : {}),
       ...(wideImg ? { wideImg } : {}),
       ...(ends ? { ends } : {})
     });
-    if (out.length >= 12) break;
+    if (out.length >= 18) break;
   }
   return out;
 }
@@ -283,7 +295,9 @@ async function fetchITAD() {
     const price = Number(deal.price?.amount);
     const regular = Number(deal.regular?.amount);
     const cut = Math.round(Number(deal.cut || 0));
-    if (!(price > 0) || price > 5 || cut < 75) continue;
+    if (!(price > 0) || price > 15) continue;
+    const minCut = price <= 5 ? 75 : price <= 10 ? 50 : 35;
+    if (cut < minCut) continue;
     const shopName = deal.shop?.name || 'PC Store';
     const dealUrl = deal.url || '';
     if (!/^https:\/\//.test(dealUrl)) continue;
@@ -303,6 +317,7 @@ async function fetchITAD() {
       price: `£${price.toFixed(2)}`,
       verified: true,
       priceNote: 'Verified UK store price.',
+      tier: priceTier(price),
       ...(regular > price ? { was: `£${regular.toFixed(2)}` } : {}),
       ...(itadImg ? { img: itadImg } : {}),
       ...(itadWide ? { wideImg: itadWide } : {}),
@@ -316,7 +331,7 @@ async function fetchITAD() {
 
 async function fetchCheapShark() {
   const gbpRate = await getGbpRate();
-  const url = 'https://www.cheapshark.com/api/1.0/deals?storeID=1&onSale=1&lowerPrice=0.01&upperPrice=5.8&steamRating=80&sortBy=DealRating&pageSize=40';
+  const url = 'https://www.cheapshark.com/api/1.0/deals?storeID=1&onSale=1&lowerPrice=0.01&upperPrice=17&steamRating=80&sortBy=DealRating&pageSize=40';
   const res = await fetch(url, { headers: UA });
   if (!res.ok) throw new Error('CheapShark API ' + res.status);
   const list = await res.json();
@@ -325,7 +340,8 @@ async function fetchCheapShark() {
   for (const d of list) {
     const savings = Math.round(Number(d.savings || 0));
     const revs = Number(d.steamRatingCount || 0);
-    if (savings < 75 || revs < 1500) continue;
+    // Loosest possible bar just to gather candidates; the real per-tier check happens once we know the verified UK price.
+    if (savings < 35 || revs < 500) continue;
     if (String(d.storeID) !== '1' || !d.steamAppID) continue;
     picked.push(d);
     if (picked.length >= 25) break;
@@ -355,7 +371,10 @@ async function fetchCheapShark() {
     const everUsd = lowMap.get(String(d.gameID));
     const isLow = everUsd > 0 && saleUsd <= everUsd + 0.01;
     const ukSteam = steamUkMap.get(String(d.steamAppID));
-    if (!ukSteam || ukSteam.price <= 0 || ukSteam.price > 5) continue;
+    if (!ukSteam || ukSteam.price <= 0 || ukSteam.price > 15) continue;
+    const minSavings = ukSteam.price <= 5 ? 75 : ukSteam.price <= 10 ? 50 : 35;
+    const minRevs = ukSteam.price <= 5 ? 1500 : ukSteam.price <= 10 ? 1000 : 500;
+    if (savings < minSavings || revs < minRevs) continue;
     const price = `£${ukSteam.price.toFixed(2)}`;
     const was = ukSteam.was > ukSteam.price ? `£${ukSteam.was.toFixed(2)}` : undefined;
     const verified = true;
@@ -375,6 +394,7 @@ async function fetchCheapShark() {
       price,
       verified,
       priceNote,
+      tier: priceTier(ukSteam.price),
       ...(was ? { was } : {}),
       fans: revs,
       ...(rating > 0 ? { rating } : {}),
@@ -385,8 +405,8 @@ async function fetchCheapShark() {
   return out;
 }
 
-async function fetchSwitch() {
-  const url = 'https://searching.nintendo-europe.com/en/select?q=*&fq=type:GAME%20AND%20price_has_discount_b:true%20AND%20price_discounted_f:[0.5%20TO%205]%20AND%20price_discount_percentage_f:[75%20TO%2099]&sort=price_discount_percentage_f%20desc&rows=30&wt=json';
+async function fetchSwitchRange(priceLo, priceHi, pctLo) {
+  const url = `https://searching.nintendo-europe.com/en/select?q=*&fq=type:GAME%20AND%20price_has_discount_b:true%20AND%20price_discounted_f:[${priceLo}%20TO%20${priceHi}]%20AND%20price_discount_percentage_f:[${pctLo}%20TO%2099]&sort=price_discount_percentage_f%20desc&rows=30&wt=json`;
   const res = await fetch(url, { headers: UA });
   if (!res.ok) throw new Error('Nintendo UK API ' + res.status);
   const docs = (await res.json())?.response?.docs || [];
@@ -396,7 +416,7 @@ async function fetchSwitch() {
     const price = Number(d.price_discounted_f);
     const was = Number(d.price_regular_f);
     const pct = Math.round(Number(d.price_discount_percentage_f || 0));
-    if (!title || !(price > 0) || price > 5 || was < 15) continue;
+    if (!title || !(price > 0) || price > priceHi || was < 15) continue;
     const path = String(d.url || '').startsWith('/') ? d.url : '/' + d.url;
     const is18 = Number(d.age_rating_value) >= 18;
     const swImg = httpsUrl(d.image_url_sq_s || d.image_url || d.image_url_h2x1_s);
@@ -414,13 +434,22 @@ async function fetchSwitch() {
       verified: true,
       priceNote: 'Verified UK eShop price.',
       was: `£${was.toFixed(2)}`,
+      tier: priceTier(price),
       ...(swImg ? { img: swImg } : {}),
       ...(swWide ? { wideImg: swWide } : {}),
       ...(is18 ? { cw: '18+ / Mature' } : {})
     });
-    if (out.length >= 12) break;
   }
   return out;
+}
+
+async function fetchSwitch() {
+  const [u5, u10, u15] = await Promise.all([
+    fetchSwitchRange('0.5', '5', 75),
+    fetchSwitchRange('5.01', '10', 50),
+    fetchSwitchRange('10.01', '15', 35)
+  ]);
+  return [...u5, ...u10, ...u15].slice(0, 18);
 }
 
 async function fetchHotUKDeals() {
@@ -447,7 +476,7 @@ async function fetchHotUKDeals() {
         if (!/gaming/i.test(cat) && !/(ps4|ps5|playstation|xbox|nintendo|switch|eshop|steam|epic games|gog)/i.test(titleRaw)) continue;
         if (/(controller|headset|console|subscription|gift card|top-?up|membership|mouse|keyboard|chair|monitor|desk|tea towel|cooker|cable|charger|case|ssd|nvme|graphics card|gpu|laptop|vpn|iceland|turkey|argentina|brazil|egypt|nigeria|colombia|eneba|cdkeys|gamivo|kinguin|g2a|instant gaming)/i.test(titleRaw)) continue;
         const num = priceStr.toLowerCase() === 'free' ? 0 : parseFloat(priceStr.replace(/[^0-9.]/g, ''));
-        if (isNaN(num) || num > 5) continue;
+        if (isNaN(num) || num > 15) continue;
         const hay = titleRaw + ' ' + merch;
         let platform;
         if (/(ps5|ps4|playstation)/i.test(hay)) platform = 'ps';
@@ -467,7 +496,7 @@ async function fetchHotUKDeals() {
           store: merch || (platform === 'ps' ? 'PlayStation Store' : platform === 'xbox' ? 'Xbox Store' : platform === 'switch' ? 'Nintendo eShop' : 'UK Deal'),
           url: link,
           note: 'Spotted on HotUKDeals UK.',
-          ...(num > 0 ? { price: underBracket(num), verified: false, priceNote: `Spotted at £${num.toFixed(2)} on HotUKDeals UK. Check store for live price.` } : {})
+          ...(num > 0 ? { price: underBracket(num), verified: false, priceNote: `Spotted at £${num.toFixed(2)} on HotUKDeals UK. Check store for live price.`, tier: priceTier(num) } : {})
         };
         if (num === 0) freeOut.push(item);
         else cheapOut.push(item);
@@ -485,7 +514,7 @@ async function fetchFanaticalBundles() {
   const NON_GAME = /\b(book|ebook|comic|software|music|audio|soundtrack|elearning|course|unity|unreal|asset|rpg pdf|tabletop|font)\b/i;
   const maxValidTs = Math.floor(now / 1000) + 180 * 86400; // ignore year-3000 evergreen sentinels
   const picked = list
-    .filter(b => b.type === 'bundle' && Array.isArray(b.drm) && b.drm.includes('steam') && b.price?.GBP > 0 && b.price.GBP <= 10 && !NON_GAME.test(b.name || ''))
+    .filter(b => b.type === 'bundle' && Array.isArray(b.drm) && b.drm.includes('steam') && b.price?.GBP > 0 && b.price.GBP <= 15 && !NON_GAME.test(b.name || ''))
     .sort((a, b) => Number(!!a.mystery) - Number(!!b.mystery) || Number(a.price.GBP) - Number(b.price.GBP));
   const out = [];
   for (const b of picked) {
@@ -534,6 +563,7 @@ async function fetchFanaticalBundles() {
       price: `${multiTier ? 'From ' : ''}${lowPrice}`,
       verified: true,
       priceNote: multiTier ? 'Verified Fanatical UK tier prices.' : 'Verified Fanatical UK bundle price.',
+      tier: priceTier(gbp),
       ...(tiers.length ? { tiers } : {}),
       ...(full > gbp + 0.5 ? { was: `£${full.toFixed(2)}` } : {}),
       ...(games > 1 ? { games } : {}),
@@ -927,6 +957,19 @@ async function enrichCovers(items) {
       }
     }
   }
+
+  // Keep the stronger Under £5 bargains ahead of the wider Under £10/£15 tiers without disturbing free, bundle or money items.
+  const TIER_RANK = { u5: 0, u10: 1, u15: 2 };
+  const cheapIdxs = nextItems.reduce((acc, item, i) => {
+    if (item.cat === 'game' && item.kind === 'cheap') acc.push(i);
+    return acc;
+  }, []);
+  const sortedCheap = cheapIdxs
+    .map(i => nextItems[i])
+    .map((item, order) => ({ item, order, rank: TIER_RANK[item.tier] ?? 0 }))
+    .sort((a, b) => a.rank - b.rank || a.order - b.order)
+    .map(x => x.item);
+  cheapIdxs.forEach((i, j) => { nextItems[i] = sortedCheap[j]; });
 
   const coversAdded = await enrichCovers(nextItems);
 
