@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T02:59:47Z",
+ "checked": "2026-12-25T10:16:36Z",
  "freeWorth": {
   "count": 110,
   "gbp": 420
@@ -2182,6 +2182,48 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg"
   },
   {
+   "id": "hukd-xbox-xbox-game-pass-essentials-1-month-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Xbox Game Pass Essentials - 1 Month",
+   "store": "ShopTo",
+   "url": "https://www.hotukdeals.com/deals/xbox-game-pass-essentials-1-month-5073871?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=xbox-game-pass-essentials-1-month-5073871",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.85 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10"
+  },
+  {
+   "id": "hukd-pc-minecraft-java-bedrock-edition-pc-window-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "MINECRAFT (Java & Bedrock Edition PC Windows)",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/minecraft-java-bedrock-edition-pc-windows-5073819?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=minecraft-java-bedrock-edition-pc-windows-5073819",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £7.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1912410/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1912410/header.jpg"
+  },
+  {
+   "id": "hukd-pc-tower-ceraglide-steam-iron-2600w-purple-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Tower CeraGlide Steam Iron, 2600W, Purple",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/tower-ceraglide-steam-iron-2600w-purple-5073061?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=tower-ceraglide-steam-iron-2600w-purple-5073061",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £11",
+   "verified": false,
+   "priceNote": "Spotted at £9.74 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10"
+  },
+  {
    "id": "hukd-ps-hail-to-the-rainbow-ps5-2026-12",
    "cat": "game",
    "kind": "cheap",
@@ -2345,6 +2387,36 @@
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg"
+  },
+  {
+   "id": "hukd-switch-red-dead-redemption-nintendo-switch-swit-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Red Dead Redemption (Nintendo Switch & Switch 2 - Free Upgrade to 4K 60fps)",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/red-dead-redemption-nintendo-switch-switch-2-free-upgrade-to-4k-60fps-5073803?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=red-dead-redemption-nintendo-switch-switch-2-free-upgrade-to-4k-60fps-5073803",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £16",
+   "verified": false,
+   "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg"
+  },
+  {
+   "id": "hukd-ps-screamer-day-one-edition-ps5-chromed-sty-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Screamer - Day One Edition PS5 (Chromed Style Pack- Exclusive to Amazon)",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/screamer-day-one-edition-chromed-style-pack-exclusive-to-amazon-playstation-5-5073729?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=screamer-day-one-edition-chromed-style-pack-exclusive-to-amazon-playstation-5-5073729",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £16",
+   "verified": false,
+   "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15"
   },
   {
    "id": "hukd-ps-screamer-day-one-edition-chromed-style-p-2026-12",
@@ -2625,7 +2697,7 @@
    "game": "Genshin Impact",
    "name": "240 Primogems",
    "url": "https://www.prydwen.gg/genshin-impact/codes",
-   "note": "8 active codes. Auto-checked daily.",
+   "note": "9 active codes. Auto-checked daily.",
    "codes": [
     {
      "code": "AMONGSNEZHNAYA",
@@ -2643,6 +2715,12 @@
      "code": "ULBBS93Q1I7R",
      "gives": "Mora ×10000, Adventurer's Experience ×10",
      "url": "https://genshin.hoyoverse.com/en/gift?code=ULBBS93Q1I7R",
+     "type": "new"
+    },
+    {
+     "code": "IVYY41SS212I",
+     "gives": "In-game rewards",
+     "url": "https://genshin.hoyoverse.com/en/gift?code=IVYY41SS212I",
      "type": "new"
     },
     {
