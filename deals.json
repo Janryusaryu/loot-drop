@@ -1,10 +1,23 @@
 {
- "checked": "2026-12-25T17:39:15Z",
+ "checked": "2026-12-25T22:45:21Z",
  "freeWorth": {
-  "count": 126,
-  "gbp": 502
+  "count": 127,
+  "gbp": 510
  },
  "items": [
+  {
+   "id": "gp-3915",
+   "cat": "game",
+   "kind": "free",
+   "name": "The Seven Enchantments",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
+   "note": "Explore a cursed village today!",
+   "was": "~£7.82",
+   "img": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
+   "ends": "2026-12-29T23:59:00.000Z"
+  },
   {
    "id": "epic-deathloop-2026-12",
    "cat": "game",
@@ -16,7 +29,8 @@
    "ends": "2026-12-26T16:00:00.000Z",
    "img": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S2_1200x1600-d062aa01760072626d27af24af05db77",
    "wideImg": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
-   "top": true
+   "top": true,
+   "was": "~£46.93"
   },
   {
    "id": "epic-mystery-game-11-holiday-sale-2026-2026-12",
@@ -412,6 +426,33 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-pc-mad-max-pc-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Mad Max - PC Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/mad-max-pc-key-5074157?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=mad-max-pc-key-5074157",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.29 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5"
+  },
+  {
+   "id": "hukd-xbox-slay-the-spire-xbox-europe-uk-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Slay The Spire Xbox (Europe & UK) Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/slay-the-spire-xbox-europe-uk-key-5074128?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=slay-the-spire-xbox-europe-uk-key-5074128",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £4.89 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5"
   },
   {
    "id": "switch-double-action-bundle-shing-corridor-z-2026-12",
@@ -2454,6 +2495,22 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg"
   },
   {
+   "id": "hukd-ps-thirsty-suitors-ps4-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Thirsty Suitors (PS4/PS5)",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/thirsty-suitors-ps4ps5-5074174?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=thirsty-suitors-ps4ps5-5074174",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £11",
+   "verified": false,
+   "priceNote": "Spotted at £9.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1617220/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1617220/header.jpg"
+  },
+  {
    "id": "hukd-ps-the-elf-on-the-shelf-christmas-heroes-ps-2026-12",
    "cat": "game",
    "kind": "cheap",
@@ -2675,6 +2732,35 @@
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg"
+  },
+  {
+   "id": "hukd-pc-ratchet-clank-rift-apart-pc-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Ratchet & Clank: Rift Apart - PC Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/ratchet-clank-rift-apart-pc-key-5074172?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ratchet-clank-rift-apart-pc-key-5074172",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £14",
+   "verified": false,
+   "priceNote": "Spotted at £12.49 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15"
+  },
+  {
+   "id": "hukd-ps-star-wars-jedi-survivor-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Star Wars Jedi: Survivor (PS5)",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/star-wars-jedi-survivor-ps5-5071699?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=star-wars-jedi-survivor-ps5-5071699",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £12",
+   "verified": false,
+   "priceNote": "Spotted at £10.49 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1774580/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1774580/header.jpg"
   },
   {
    "id": "hukd-ps-it-takes-two-ps4-2026-12",
