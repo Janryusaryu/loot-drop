@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-24T22:45:52Z",
+ "checked": "2026-12-25T02:59:47Z",
  "freeWorth": {
   "count": 110,
-  "gbp": 421
+  "gbp": 420
  },
  "items": [
   {
@@ -205,6 +205,38 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-switch-brotatoe-nintendo-switch-switch-2-free-u-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Brotatoe - Nintendo Switch & Switch 2 (Free upgrade)",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/brotatoe-nintendo-switch-switch-2-free-upgrade-5073679?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=brotatoe-nintendo-switch-switch-2-free-upgrade-5073679",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.49 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_Brotato_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_Brotato_image500w.jpg"
+  },
+  {
+   "id": "hukd-ps-zool-redimensioned-ps4-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Zool Redimensioned - PS4 / PS5",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/zool-redimensioned-ps4-5073652?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=zool-redimensioned-ps4-5073652",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.97 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647730/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647730/header.jpg"
   },
   {
    "id": "hukd-ps-fatal-fury-city-of-the-wolves-ps5-ps4-2026-12",
@@ -795,7 +827,8 @@
    "was": "£17.99",
    "img": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wl6a1uxvsd7wgtedcra9",
    "wideImg": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wl6a1uxvsd7wgtedcra9",
-   "verified": true
+   "verified": true,
+   "priceNote": "Verified UK eShop price."
   },
   {
    "id": "switch-the-wardrobe-even-better-edition-2026-12",
@@ -2312,6 +2345,20 @@
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg"
+  },
+  {
+   "id": "hukd-ps-screamer-day-one-edition-chromed-style-p-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Screamer - Day One Edition (Chromed Style Pack- Exclusive to Amazon) (Playstatio",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/screamer-day-one-edition-chromed-style-pack-exclusive-to-amazon-playstation-5-5073729?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=screamer-day-one-edition-chromed-style-pack-exclusive-to-amazon-playstation-5-5073729",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £16",
+   "verified": false,
+   "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15"
   },
   {
    "id": "hukd-switch-nier-automata-the-end-of-yorha-edition-s-2026-12",
