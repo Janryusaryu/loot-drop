@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-26T16:16:06Z",
+ "checked": "2026-12-26T20:47:35Z",
  "freeWorth": {
-  "count": 128,
-  "gbp": 512
+  "count": 127,
+  "gbp": 482
  },
  "items": [
   {
@@ -16,7 +16,8 @@
    "ends": "2026-12-27T16:00:00.000Z",
    "img": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1engi.jpg",
    "wideImg": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
-   "top": true
+   "top": true,
+   "was": "~£21.89"
   },
   {
    "id": "gp-3555",
@@ -412,6 +413,36 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-pc-rollercoaster-tycoon-3-complete-edition--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "RollerCoaster Tycoon 3 Complete Edition - PC",
+   "store": "Epic Games",
+   "url": "https://www.hotukdeals.com/deals/rollercoaster-tycoon-3-complete-edition-5074930?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=rollercoaster-tycoon-3-complete-edition-5074930",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.74 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1368820/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1368820/header.jpg"
+  },
+  {
+   "id": "hukd-pc-niro-pc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "NIRO - PC",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/niro-pc-5074880?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=niro-pc-5074880",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.39 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1448610/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1448610/header.jpg"
   },
   {
    "id": "hukd-pc-alan-wake-epic-games-2026-12",
@@ -2729,6 +2760,21 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg"
   },
   {
+   "id": "hukd-pc-the-elder-scrolls-v-skyrim-special-editi-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "The Elder Scrolls V: Skyrim Special Edition (PC Steam)",
+   "store": "Fanatical",
+   "url": "https://www.hotukdeals.com/deals/the-elder-scrolls-v-skyrim-special-edition-pc-steam-ps629-at-fanatical-5074963?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-elder-scrolls-v-skyrim-special-edition-pc-steam-ps629-at-fanatical-5074963",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.29 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg"
+  },
+  {
    "id": "hukd-pc-mega-man-zero-zx-legacy-collection-pc-st-2026-12",
    "cat": "game",
    "kind": "cheap",
@@ -3106,6 +3152,20 @@
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg"
+  },
+  {
+   "id": "hukd-ps-plateup-collector-s-edition-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "PlateUp! - Collector's Edition (PS5)",
+   "store": "The Game Collection",
+   "url": "https://www.hotukdeals.com/deals/plateup-collectors-edition-ps5-5074904?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=plateup-collectors-edition-ps5-5074904",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £14",
+   "verified": false,
+   "priceNote": "Spotted at £12.95 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15"
   },
   {
    "id": "hukd-pc-kingdom-come-deliverance-ii-pc-key-2026-12",
