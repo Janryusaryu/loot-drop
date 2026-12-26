@@ -1,10 +1,23 @@
 {
- "checked": "2026-12-25T22:45:21Z",
+ "checked": "2026-12-26T02:55:16Z",
  "freeWorth": {
-  "count": 127,
-  "gbp": 510
+  "count": 128,
+  "gbp": 512
  },
  "items": [
+  {
+   "id": "gp-3555",
+   "cat": "game",
+   "kind": "free",
+   "name": "Together After Dark",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+   "note": "Who does not like to dive deep into a dark and dangerous forest?",
+   "was": "~£2.34",
+   "img": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+   "ends": "2027-01-02T23:59:00.000Z"
+  },
   {
    "id": "gp-3915",
    "cat": "game",
@@ -84,19 +97,6 @@
    "ends": "2027-01-05T23:59:00.000Z"
   },
   {
-   "id": "gp-3432",
-   "cat": "game",
-   "kind": "free",
-   "name": "Saga of the Moon Priestess",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/saga-of-the-moon-priestess-itch-io-giveaway",
-   "note": "Download Saga of the Moon Priestess for free via Itch.io!",
-   "was": "~£4.69",
-   "img": "https://www.gamerpower.com/offers/1b/694d5a27e244c.jpg",
-   "wideImg": "https://www.gamerpower.com/offers/1b/694d5a27e244c.jpg",
-   "ends": "2026-12-25T23:59:00.000Z"
-  },
-  {
    "id": "gp-3912",
    "cat": "game",
    "kind": "free",
@@ -147,19 +147,6 @@
    "img": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
    "ends": "2027-01-01T23:59:00.000Z"
-  },
-  {
-   "id": "gp-3765",
-   "cat": "game",
-   "kind": "free",
-   "name": "Poubelle City",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway",
-   "note": "Download Poubelle City for free via Itch.io!",
-   "was": "~£3.12",
-   "img": "https://www.gamerpower.com/offers/1b/6a9990ba771d1.jpg",
-   "wideImg": "https://www.gamerpower.com/offers/1b/6a9990ba771d1.jpg",
-   "ends": "2026-12-25T23:59:00.000Z"
   },
   {
    "id": "gp-3911",
@@ -426,6 +413,100 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-switch-lacuna-nintendo-switch-digital-download--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Lacuna (Nintendo Switch Digital Download) £0.89 at Nintendo eShop",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/lacuna-nintendo-switch-digital-download-ps089-at-nintendo-eshop-5074258?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lacuna-nintendo-switch-digital-download-ps089-at-nintendo-eshop-5074258",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.89 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_Lacuna_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_Lacuna_image500w.jpg"
+  },
+  {
+   "id": "hukd-switch-112-operator-nintendo-switch-digital-dow-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "112 Operator (Nintendo Switch Digital Download) £0.89 at Nintendo eShop",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/112-operator-nintendo-switch-digital-download-ps089-at-nintendo-eshop-5074240?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=112-operator-nintendo-switch-digital-download-ps089-at-nintendo-eshop-5074240",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.89 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_112Operator_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_112Operator_image500w.jpg"
+  },
+  {
+   "id": "hukd-switch-headbangers-rhythm-royale-nintendo-switc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Headbangers: Rhythm Royale - Nintendo switch",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/headbangers-rhythm-royale-nintendo-switch-5074225?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=headbangers-rhythm-royale-nintendo-switch-5074225",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1761620/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1761620/header.jpg"
+  },
+  {
+   "id": "hukd-ps-indiana-jones-and-the-staff-of-kings-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Indiana Jones and the Staff of Kings - PS5/PS4",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/indiana-jones-and-the-staff-of-kings-ps5ps4-5074216?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=indiana-jones-and-the-staff-of-kings-ps5ps4-5074216",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £2.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5"
+  },
+  {
+   "id": "hukd-switch-blasphemous-nintendo-switch-game-pegi-16-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Blasphemous (Nintendo Switch Game) - PEGI 16",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/blasphemous-nintendo-switch-game-pegi-18-5074208?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=blasphemous-nintendo-switch-game-pegi-18-5074208",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £1.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2114740/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2114740/header.jpg"
+  },
+  {
+   "id": "hukd-ps-cake-bash-ps4-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Cake Bash - PS4",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/cake-bash-5074205?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=cake-bash-5074205",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.59 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/971690/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/971690/header.jpg"
   },
   {
    "id": "hukd-pc-mad-max-pc-key-2026-12",
@@ -2495,6 +2576,68 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg"
   },
   {
+   "id": "hukd-switch-dredge-nintendo-switch-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "DREDGE - Nintendo switch",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/dredge-nintendo-switch-5074228?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=dredge-nintendo-switch-5074228",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.79 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1562430/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg"
+  },
+  {
+   "id": "hukd-ps-mafia-definitive-edition-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Mafia definitive edition",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/mafia-definitive-edition-5074223?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=mafia-definitive-edition-5074223",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.24 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1941540/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1941540/header.jpg"
+  },
+  {
+   "id": "hukd-switch-worms-armageddon-anniversary-edition-nin-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Worms Armageddon: Anniversary Edition - Nintendo switch",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/worms-armageddon-anniversary-edition-nintendo-switch-5074222?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=worms-armageddon-anniversary-edition-nintendo-switch-5074222",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.24 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/1x1_NSwitch_WormsArmageddonAnniversaryEdition_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/2x1_NSwitch_WormsArmageddonAnniversaryEdition_image500w.jpg"
+  },
+  {
+   "id": "hukd-xbox-the-witcher-3-wild-hunt-complete-edition-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "The Witcher 3: Wild Hunt Complete Edition (Xbox Series X) Free Remastered Xbox S",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/the-witcher-3-wild-hunt-complete-edition-xbox-series-x-free-remastered-xbox-series-x-version-download-discount-at-checkout-5074217?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-witcher-3-wild-hunt-complete-edition-xbox-series-x-free-remastered-xbox-series-x-version-download-discount-at-checkout-5074217",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £11",
+   "verified": false,
+   "priceNote": "Spotted at £9.79 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10"
+  },
+  {
    "id": "hukd-ps-thirsty-suitors-ps4-ps5-2026-12",
    "cat": "game",
    "kind": "cheap",
@@ -2732,6 +2875,38 @@
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg"
+  },
+  {
+   "id": "hukd-switch-the-walking-dead-streets-of-survival-nin-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "The Walking Dead: Streets of Survival - Nintendo Switch 2",
+   "store": "Smyths",
+   "url": "https://www.hotukdeals.com/deals/the-walking-dead-streets-of-survival-nintendo-switch-2-5074245?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-walking-dead-streets-of-survival-nintendo-switch-2-5074245",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £16",
+   "verified": false,
+   "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3777850/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3777850/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-alan-wake-2-xbox-series-x-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Alan Wake 2 - Xbox Series X|S",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/alan-wake-2-xbox-series-xs-5074220?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=alan-wake-2-xbox-series-xs-5074220",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £13.19 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15",
+   "img": "https://images.greenmangaming.com/42a903dfb6c94863b08bdf5e8379f949/ccab16f42c1c438b856751d5489bec61.jpg",
+   "wideImg": "https://images.greenmangaming.com/42a903dfb6c94863b08bdf5e8379f949/ccab16f42c1c438b856751d5489bec61.jpg"
   },
   {
    "id": "hukd-pc-ratchet-clank-rift-apart-pc-key-2026-12",
@@ -3780,6 +3955,19 @@
    "games": 5,
    "img": "https://cdn.fanatical.com/production/product/400x225/0ed25930-f3b1-4ea0-9152-0f2b27a300aa.jpeg",
    "wideImg": "https://cdn.fanatical.com/production/product/400x225/0ed25930-f3b1-4ea0-9152-0f2b27a300aa.jpeg"
+  },
+  {
+   "id": "gp-loot-3916",
+   "cat": "money",
+   "kind": "free",
+   "platform": "ps",
+   "game": "PlayStation Store",
+   "name": "Path of Exile 2: Conquerors of Wraeclast Mystery Box",
+   "url": "https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
+   "note": "Path of Exile 2 players can grab a free Conquerors of Wraeclast Mystery Box, normally 50 points.",
+   "img": "https://www.gamerpower.com/offers/1b/6b2f1005a7835.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b2f1005a7835.jpg",
+   "ends": "2027-01-08T23:59:00.000Z"
   }
  ]
 }
