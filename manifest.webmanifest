@@ -1,13 +1,13 @@
 {
  "name": "Loot Drop",
  "short_name": "Loot Drop",
- "description": "Free and dirt-cheap games and game money",
+ "description": "Daily free games, half price UK bargains and active codes",
  "id": "./",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#ffb703",
- "theme_color": "#ffb703",
+ "background_color": "#0B0818",
+ "theme_color": "#0B0818",
  "icons": [
   {
    "src": "icons/icon-192.png",

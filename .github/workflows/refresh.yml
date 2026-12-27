@@ -1,11 +1,14 @@
-name: Deals refresh (every hour)
+name: Deals refresh (4 times daily)
 on:
   schedule:
-    - cron: '5 * * * *'
+    - cron: '5 5,11,23 * * *'
+    - cron: '5 17 * * *'
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: refresh
+concurrency:
+  group: refresh
+  cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -25,11 +28,23 @@ jobs:
           else
             echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           fi
-      - name: Fetch deals, freebies and prune expired items
+      - name: Fetch deals, genres, artwork check and prune expired items
         run: node scripts/refresh.js
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ITAD_API_KEY: ${{ secrets.ITAD_API_KEY }}
+      - name: Post-refresh health check
+        run: |
+          node -e "
+            const d = JSON.parse(require('fs').readFileSync('deals.json', 'utf8'));
+            if (!Array.isArray(d.items) || d.items.length < 20) {
+              console.error('Health check failed: deals.json has too few items:', d.items?.length);
+              process.exit(1);
+            }
+            const games = d.items.filter(i => i.cat === 'game');
+            const withArt = games.filter(i => i.img).length;
+            console.log('Health check OK:', d.items.length, 'total deals,', withArt + '/' + games.length, 'games with cover art.');
+          "
       - name: Commit and push if deals changed
         id: commit
         run: |
