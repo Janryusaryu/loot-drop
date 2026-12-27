@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T00:36:09Z",
+ "checked": "2026-12-27T07:03:17Z",
  "freeWorth": {
   "count": 127,
   "gbp": 482
@@ -413,6 +413,34 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-pc-steam-saints-row-the-third-remastered-pc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "[Steam] Saints Row: The Third Remastered (PC) incl. all DLC -90%",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/steam-saints-row-the-third-remastered-pc-incl-all-dlc-90-5075173?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=steam-saints-row-the-third-remastered-pc-incl-all-dlc-90-5075173",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.64 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5"
+  },
+  {
+   "id": "hukd-pc-super-meat-boy-forever-epic-games-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Super Meat Boy Forever (Epic Games)",
+   "store": "Epic Games",
+   "url": "https://www.hotukdeals.com/deals/super-meat-boy-forever-epic-games-5075157?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=super-meat-boy-forever-epic-games-5075157",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.39 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581660/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581660/header.jpg"
   },
   {
    "id": "hukd-pc-fallout-new-vegas-ultimate-edition-pc-st-2026-12",
@@ -3197,6 +3225,36 @@
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-roots-of-pacha-half-price-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Roots of Pacha half price",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/roots-of-pacha-half-price-5075168?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=roots-of-pacha-half-price-5075168",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £12",
+   "verified": false,
+   "priceNote": "Spotted at £10.49 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15"
+  },
+  {
+   "id": "hukd-switch-the-rougue-prince-of-persia-nintendo-swi-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "The Rougue Prince of Persia, Nintendo Switch 2",
+   "store": "Sports Direct",
+   "url": "https://www.hotukdeals.com/deals/the-rougue-prince-of-persia-5075137?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-rougue-prince-of-persia-5075137",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £16",
+   "verified": false,
+   "priceNote": "Spotted at £15.00 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15",
+   "img": "https://www.nintendo.com/eu/media/images/migration/games_7/packshot/nintendo3ds_vc/landscape_4/PS_3DSVC_PrinceOfPersia_rdax_90x69_image500w.png",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/virtual_console_nintendo_3ds_7/SI_3DSVC_PrinceOfPersia_image500w.jpg"
   },
   {
    "id": "steam-3164500-2026-12",
