@@ -10,11 +10,11 @@
 <meta property="og:url" content="https://janryusaryu.github.io/loot-drop/">
 <meta property="og:image" content="https://janryusaryu.github.io/loot-drop/icons/icon-512.png">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#0B0818">
+<meta name="theme-color" id="themeColor" content="#0B0818">
 <meta name="apple-mobile-web-app-title" content="Loot Drop">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon-192.png">
-<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png?v=2">
+<link rel="apple-touch-icon" href="icons/icon-180.png?v=2">
 <title>Loot Drop</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -548,6 +548,7 @@ try { const s = localStorage.getItem('lootTheme'); if (s === 'light' || s === 'd
 const applyTheme = t => {
   theme = t;
   document.documentElement.dataset.theme = t;
+  const tc = $('themeColor'); if (tc) tc.setAttribute('content', t === 'dark' ? '#0B0818' : '#F6F4FF');
   const b = $('theme');
   if (b) {
     b.innerHTML = t === 'dark' ? SUN : MOON;
