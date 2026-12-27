@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T20:47:35Z",
+ "checked": "2026-12-27T00:36:09Z",
  "freeWorth": {
   "count": 127,
   "gbp": 482
@@ -413,6 +413,35 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-pc-fallout-new-vegas-ultimate-edition-pc-st-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Fallout: New Vegas Ultimate Edition (PC Steam)",
+   "store": "Fanatical",
+   "url": "https://www.hotukdeals.com/deals/fallout-new-vegas-ultimate-edition-pc-steam-ps359-at-fanatical-5075015?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=fallout-new-vegas-ultimate-edition-pc-steam-ps359-at-fanatical-5075015",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.59 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-join-xbox-gamepass-ultimate-essential-pr-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Join Xbox Gamepass Ultimate / Essential / Premium - £1 For 14 Days (New Customer",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/join-xbox-gamepass-ultimate-ps1-for-14-days-5064196?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=join-xbox-gamepass-ultimate-ps1-for-14-days-5064196",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.00 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5"
   },
   {
    "id": "hukd-pc-rollercoaster-tycoon-3-complete-edition--2026-12",
@@ -2760,6 +2789,22 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg"
   },
   {
+   "id": "hukd-xbox-dead-space-standard-edition-remake-delux-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Dead Space Standard Edition (Remake) / Deluxe £6.89 - Xbox Series X/S",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/dead-space-standard-edition-remake-deluxe-ps689-xbox-series-xs-5075072?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=dead-space-standard-edition-remake-deluxe-ps689-xbox-series-xs-5075072",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.19 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/header.jpg"
+  },
+  {
    "id": "hukd-pc-the-elder-scrolls-v-skyrim-special-editi-2026-12",
    "cat": "game",
    "kind": "cheap",
@@ -3152,6 +3197,23 @@
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg"
+  },
+  {
+   "id": "steam-3164500-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Schedule I",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/3164500/",
+   "note": "40% off on Steam UK.",
+   "price": "£10.05",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "tier": "u15",
+   "was": "£16.75",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3164500/library_600x900.jpg",
+   "wideImg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/86e34f84a874cf1853c6b45b7b5948694c7794cb/capsule_616x353.jpg?t=1798107365",
+   "ends": "2027-01-04T18:00:00.000Z"
   },
   {
    "id": "hukd-ps-plateup-collector-s-edition-ps5-2026-12",
