@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T07:03:17Z",
+ "checked": "2026-12-27T14:28:11Z",
  "freeWorth": {
   "count": 127,
   "gbp": 482
@@ -413,6 +413,36 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+  },
+  {
+   "id": "hukd-pc-super-wash-simulator-epic-games-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Super Wash Simulator (Epic Games)",
+   "store": "Epic Games",
+   "url": "https://www.hotukdeals.com/deals/super-wash-simulator-epic-games-5075316?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=super-wash-simulator-epic-games-5075316",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.39 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4280230/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4280230/header.jpg"
+  },
+  {
+   "id": "hukd-pc-super-meat-boy-forever-pc-epic-games-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Super Meat Boy Forever (PC / Epic Games)",
+   "store": "Epic Games",
+   "url": "https://www.hotukdeals.com/deals/super-meat-boy-forever-epic-games-5075157?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=super-meat-boy-forever-epic-games-5075157",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.39 on HotUKDeals UK. Check store for live price.",
+   "tier": "u5",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581660/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581660/header.jpg"
   },
   {
    "id": "hukd-pc-steam-saints-row-the-third-remastered-pc-2026-12",
@@ -2817,6 +2847,54 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg"
   },
   {
+   "id": "hukd-ps-biomutant-ps4-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Biomutant PS4 & PS5",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/biomutant-ps4-ps5-5075427?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=biomutant-ps4-ps5-5075427",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.74 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597820/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597820/header.jpg"
+  },
+  {
+   "id": "hukd-switch-dave-the-diver-nintendo-switch-2-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "DAVE THE DIVER - Nintendo Switch 2",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/dave-the-diver-nintendo-switch-2-5075384?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=dave-the-diver-nintendo-switch-2-5075384",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £11",
+   "verified": false,
+   "priceNote": "Spotted at £9.34 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/header.jpg"
+  },
+  {
+   "id": "hukd-switch-one-piece-pirate-warriors-4-nintendo-swi-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "ONE PIECE: PIRATE WARRIORS 4 - Nintendo Switch 2",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/one-piece-pirate-warriors-4-nintendo-switch-2-5075381?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=one-piece-pirate-warriors-4-nintendo-switch-2-5075381",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.74 on HotUKDeals UK. Check store for live price.",
+   "tier": "u10",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1089090/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1089090/header.jpg"
+  },
+  {
    "id": "hukd-xbox-dead-space-standard-edition-remake-delux-2026-12",
    "cat": "game",
    "kind": "cheap",
@@ -3225,6 +3303,54 @@
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg"
+  },
+  {
+   "id": "hukd-switch-the-rogue-prince-of-persia-nintendo-swit-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "The Rogue Prince of Persia - Nintendo Switch 2",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/the-rogue-prince-of-persia-nintendo-switch-2-5075387?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-rogue-prince-of-persia-nintendo-switch-2-5075387",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £14",
+   "verified": false,
+   "priceNote": "Spotted at £12.49 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2717880/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2717880/header.jpg"
+  },
+  {
+   "id": "hukd-switch-snoopy-the-great-mystery-club-nintendo-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Snoopy & The Great Mystery Club - Nintendo Switch 2",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/snoopy-the-great-mystery-club-nintendo-switch-2-5075386?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=snoopy-the-great-mystery-club-nintendo-switch-2-5075386",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £14",
+   "verified": false,
+   "priceNote": "Spotted at £12.24 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3328180/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3328180/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-roots-of-pacha-xbox-one-series-x-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Roots of Pacha - Xbox One / Series X/S",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/roots-of-pacha-half-price-5075168?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=roots-of-pacha-half-price-5075168",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £12",
+   "verified": false,
+   "priceNote": "Spotted at £10.49 on HotUKDeals UK. Check store for live price.",
+   "tier": "u15",
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245560/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245560/header.jpg"
   },
   {
    "id": "hukd-xbox-roots-of-pacha-half-price-2026-12",
@@ -3885,25 +4011,19 @@
    "game": "Zenless Zone Zero",
    "name": "280 Polychrome",
    "url": "https://www.icy-veins.com/zenless-zone-zero/redemption-codes",
-   "note": "7 codes. Listed as working in Europe.",
+   "note": "8 active codes. Auto-checked daily.",
    "codes": [
+    {
+     "code": "SEASUNBRINGER",
+     "gives": "In-game rewards",
+     "url": "https://zenless.hoyoverse.com/redemption?code=SEASUNBRINGER",
+     "type": "new"
+    },
     {
      "code": "RETURN2ZZZ",
      "gives": "60 Polychrome",
      "url": "https://zenless.hoyoverse.com/redemption?code=RETURN2ZZZ",
      "type": "new"
-    },
-    {
-     "code": "ZZZ34SUNBRINGER",
-     "gives": "60 Polychrome",
-     "url": "https://zenless.hoyoverse.com/redemption?code=ZZZ34SUNBRINGER",
-     "type": "older"
-    },
-    {
-     "code": "ZZZHSRCOLLAB",
-     "gives": "50 Polychrome",
-     "url": "https://zenless.hoyoverse.com/redemption?code=ZZZHSRCOLLAB",
-     "type": "older"
     },
     {
      "code": "ZENLESSGIFT",
@@ -3912,9 +4032,9 @@
      "type": "starter"
     },
     {
-     "code": "LEVELUP34",
-     "gives": "20 Polychrome",
-     "url": "https://zenless.hoyoverse.com/redemption?code=LEVELUP34",
+     "code": "ZZZ34SUNBRINGER",
+     "gives": "60 Polychrome",
+     "url": "https://zenless.hoyoverse.com/redemption?code=ZZZ34SUNBRINGER",
      "type": "older"
     },
     {
@@ -3927,6 +4047,18 @@
      "code": "HOLLOWRUN34",
      "gives": "20 Polychrome",
      "url": "https://zenless.hoyoverse.com/redemption?code=HOLLOWRUN34",
+     "type": "older"
+    },
+    {
+     "code": "LEVELUP34",
+     "gives": "20 Polychrome",
+     "url": "https://zenless.hoyoverse.com/redemption?code=LEVELUP34",
+     "type": "older"
+    },
+    {
+     "code": "ZZZHSRCOLLAB",
+     "gives": "50 Polychrome",
+     "url": "https://zenless.hoyoverse.com/redemption?code=ZZZHSRCOLLAB",
      "type": "older"
     }
    ],
