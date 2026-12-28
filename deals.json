@@ -1,23 +1,56 @@
 {
- "checked": "2026-12-27T14:28:11Z",
+ "checked": "2026-12-28T02:46:24Z",
  "freeWorth": {
-  "count": 127,
-  "gbp": 482
+  "count": 128,
+  "gbp": 473
  },
  "items": [
   {
-   "id": "epic-unbeatable-2026-12",
+   "id": "epic-monument-valley-3-2026-12",
    "cat": "game",
    "kind": "free",
-   "name": "UNBEATABLE",
+   "name": "Monument Valley 3",
    "store": "Epic",
-   "url": "https://store.epicgames.com/en-US/p/unbeatable-e0ea49",
+   "url": "https://store.epicgames.com/en-US/p/monument-valley-3-e8f642",
    "note": "Free to keep on Epic Games Store.",
-   "ends": "2026-12-27T16:00:00.000Z",
-   "img": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1engi.jpg",
-   "wideImg": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
+   "ends": "2026-12-28T16:00:00.000Z",
+   "img": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-192ie.png",
+   "wideImg": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
    "top": true,
-   "was": "~£21.89"
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "epic-mystery-game-13-holiday-sale-2026-2026-12",
+   "cat": "game",
+   "kind": "free",
+   "name": "Mystery Game 13 - Holiday Sale 2026",
+   "store": "Epic",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "note": "24 hours only.",
+   "starts": "2026-12-28T16:00:00.000Z",
+   "ends": "2026-12-29T16:00:00.000Z",
+   "art": "mystery",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "gp-3919",
+   "cat": "game",
+   "kind": "free",
+   "name": "Two Skateboards Driving Simulator",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
+   "note": "Two Skateboards Driving Simulator is free on the Epic Games Store right now.",
+   "was": "~£1.40",
+   "img": "https://www.gamerpower.com/offers/1b/6b319c067c7f1.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b319c067c7f1.jpg",
+   "ends": "2027-01-10T23:59:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3555",
@@ -30,7 +63,10 @@
    "was": "~£2.34",
    "img": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
-   "ends": "2027-01-02T23:59:00.000Z"
+   "ends": "2027-01-02T23:59:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3915",
@@ -43,19 +79,10 @@
    "was": "~£7.82",
    "img": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
-   "ends": "2026-12-29T23:59:00.000Z"
-  },
-  {
-   "id": "epic-mystery-game-11-holiday-sale-2026-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "Mystery Game 11 - Holiday Sale 2026",
-   "store": "Epic",
-   "url": "https://store.epicgames.com/en-US/free-games",
-   "note": "24 hours only.",
-   "starts": "2026-12-26T16:00:00.000Z",
-   "ends": "2026-12-27T16:00:00.000Z",
-   "art": "mystery"
+   "ends": "2026-12-29T23:59:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3910",
@@ -68,7 +95,10 @@
    "was": "~£15.64",
    "img": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
-   "ends": "2026-12-28T23:59:00.000Z"
+   "ends": "2026-12-28T23:59:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3913",
@@ -81,7 +111,10 @@
    "was": "~£2.74",
    "img": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
-   "ends": "2027-01-01T23:59:00.000Z"
+   "ends": "2027-01-01T23:59:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3914",
@@ -94,7 +127,11 @@
    "was": "~£3.91",
    "img": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
-   "ends": "2027-01-05T23:59:00.000Z"
+   "ends": "2027-01-05T23:59:00.000Z",
+   "genres": [
+    "Puzzle",
+    "Adventure"
+   ]
   },
   {
    "id": "gp-3912",
@@ -107,7 +144,10 @@
    "was": "~£1.56",
    "img": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
-   "ends": "2027-01-05T23:59:00.000Z"
+   "ends": "2027-01-05T23:59:00.000Z",
+   "genres": [
+    "Horror"
+   ]
   },
   {
    "id": "gp-3697",
@@ -120,7 +160,10 @@
    "was": "~£3.12",
    "img": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
-   "ends": "2026-12-31T23:59:00.000Z"
+   "ends": "2026-12-31T23:59:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3676",
@@ -133,7 +176,10 @@
    "was": "~£4.69",
    "img": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
-   "ends": "2026-12-31T23:59:00.000Z"
+   "ends": "2026-12-31T23:59:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3628",
@@ -146,7 +192,10 @@
    "was": "~£1.56",
    "img": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
-   "ends": "2027-01-01T23:59:00.000Z"
+   "ends": "2027-01-01T23:59:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3911",
@@ -159,7 +208,10 @@
    "was": "~£2.46",
    "img": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
-   "ends": "2027-01-05T23:59:00.000Z"
+   "ends": "2027-01-05T23:59:00.000Z",
+   "genres": [
+    "Puzzle"
+   ]
   },
   {
    "id": "gp-1669",
@@ -172,7 +224,10 @@
    "was": "~£3.90",
    "img": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg",
-   "ends": "2027-01-05T23:59:59.000Z"
+   "ends": "2027-01-05T23:59:59.000Z",
+   "genres": [
+    "Action"
+   ]
   },
   {
    "id": "gp-3771",
@@ -185,7 +240,10 @@
    "was": "~£2.35",
    "img": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
-   "ends": "2027-01-01T23:59:00.000Z"
+   "ends": "2027-01-01T23:59:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3096",
@@ -198,7 +256,10 @@
    "was": "~£5.47",
    "img": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
-   "ends": "2026-12-31T23:59:59.000Z"
+   "ends": "2026-12-31T23:59:59.000Z",
+   "genres": [
+    "Puzzle"
+   ]
   },
   {
    "id": "gp-3595",
@@ -211,7 +272,10 @@
    "was": "~£2.34",
    "img": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
-   "ends": "2027-01-01T23:59:00.000Z"
+   "ends": "2027-01-01T23:59:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3386",
@@ -224,7 +288,10 @@
    "was": "~£2.34",
    "img": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
-   "ends": "2027-01-05T23:59:00.000Z"
+   "ends": "2027-01-05T23:59:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3553",
@@ -237,7 +304,10 @@
    "was": "~£1.56",
    "img": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
-   "ends": "2027-01-01T23:59:00.000Z"
+   "ends": "2027-01-01T23:59:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3909",
@@ -251,7 +321,10 @@
    "was": "~£9.40",
    "img": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
-   "ends": "2026-12-31T23:59:00.000Z"
+   "ends": "2026-12-31T23:59:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-1482",
@@ -264,7 +337,10 @@
    "ends": "2027-01-05T23:59:59.000Z",
    "img": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
-   "was": "~£2.34"
+   "was": "~£2.34",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3861",
@@ -277,7 +353,10 @@
    "ends": "2026-12-31T23:59:00.000Z",
    "img": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-   "was": "~£5.47"
+   "was": "~£5.47",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3900",
@@ -291,7 +370,10 @@
    "art": "monster",
    "img": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
-   "was": "~£3.51"
+   "was": "~£3.51",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3877",
@@ -305,7 +387,10 @@
    "art": "neon",
    "img": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
-   "was": "~£3.90"
+   "was": "~£3.90",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "gp-3876",
@@ -319,7 +404,10 @@
    "art": "meadow",
    "img": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
-   "was": "~£3.90"
+   "was": "~£3.90",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "epic-courier-of-the-dead-2026-12",
@@ -333,7 +421,10 @@
    "art": "corridor",
    "img": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
-   "was": "~£5.47"
+   "was": "~£5.47",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "prime-space-marine-2026-12",
@@ -346,7 +437,10 @@
    "ends": "2027-01-06T23:59:00Z",
    "art": "space",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg",
+   "genres": [
+    "Action"
+   ]
   },
   {
    "id": "prime-bloodshed-2026-12",
@@ -360,7 +454,10 @@
    "art": "monster",
    "fans": 1959,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2747550/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2747550/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2747550/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "prime-abriss-2026-12",
@@ -373,7 +470,10 @@
    "ends": "2027-01-13T23:59:00Z",
    "art": "towers",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671480/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671480/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1671480/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "prime-warbreeds-2026-12",
@@ -386,7 +486,10 @@
    "ends": "2027-01-08T23:59:00Z",
    "art": "farm",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2464660/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2464660/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2464660/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "epic-bunnyhop-2026-12",
@@ -400,7 +503,10 @@
    "art": "bunny",
    "img": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-   "was": "~£3.90"
+   "was": "~£3.90",
+   "genres": [
+    "Puzzle"
+   ]
   },
   {
    "id": "prime-coma-2b-2026-12",
@@ -412,7 +518,824 @@
    "note": "Needs Amazon Prime. Code for Epic.",
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "cs-hitman-2-silent-assassin-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Hitman 2: Silent Assassin",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/6850/",
+   "note": "90% off. Mostly Positive on Steam.",
+   "price": "£0.82",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£8.29",
+   "fans": 1895,
+   "rating": 78,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6850/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg",
+   "low": true,
+   "genres": [
+    "Action"
+   ]
+  },
+  {
+   "id": "cs-unity-of-command-ii-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Unity of Command II",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/809230/",
+   "note": "90% off. Very Positive on Steam.",
+   "price": "£2.49",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£24.99",
+   "fans": 1184,
+   "rating": 80,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/809230/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/809230/header.jpg",
+   "low": true,
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "cs-wolfenstein-ii-the-new-colossus-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Wolfenstein II: The New Colossus",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/612880/",
+   "note": "92% off. Mostly Positive on Steam.",
+   "price": "£3.99",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£49.99",
+   "fans": 18131,
+   "rating": 78,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/612880/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/612880/header.jpg",
+   "low": true,
+   "genres": [
+    "Shooter"
+   ]
+  },
+  {
+   "id": "cs-full-metal-furies-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Full Metal Furies",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/416600/",
+   "note": "90% off. Very Positive on Steam.",
+   "price": "£1.67",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£16.75",
+   "fans": 1013,
+   "rating": 90,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/416600/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/416600/header.jpg",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "cs-dead-space-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Dead Space",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1693980/",
+   "note": "90% off. Very Positive on Steam.",
+   "price": "£4.99",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£49.99",
+   "fans": 33734,
+   "rating": 89,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/header.jpg",
+   "genres": [
+    "Horror"
+   ]
+  },
+  {
+   "id": "cs-prison-architect-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Prison Architect",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/233450/",
+   "note": "90% off. Very Positive on Steam.",
+   "price": "£2.49",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£24.99",
+   "fans": 34305,
+   "rating": 88,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/header.jpg",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "cs-just-cause-2-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Just Cause 2",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/8190/",
+   "note": "90% off. Very Positive on Steam.",
+   "price": "£0.99",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£9.99",
+   "fans": 19142,
+   "rating": 91,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8190/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8190/header.jpg",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "cs-injustice-2-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Injustice 2",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/627270/",
+   "note": "90% off. Very Positive on Steam.",
+   "price": "£3.99",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£39.99",
+   "fans": 7044,
+   "rating": 85,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/627270/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/627270/header.jpg",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "cs-danganronpa-trigger-happy-havoc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Danganronpa: Trigger Happy Havoc",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/413410/",
+   "note": "90% off. Overwhelmingly Positive on Steam.",
+   "price": "£1.49",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£14.99",
+   "fans": 18452,
+   "rating": 95,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413410/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413410/header.jpg",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "cs-wingspan-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Wingspan",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1054490/",
+   "note": "90% off. Very Positive on Steam.",
+   "price": "£1.59",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£15.99",
+   "fans": 6762,
+   "rating": 94,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1054490/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1054490/header.jpg",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "cs-mirror-s-edge-catalyst-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Mirror's Edge Catalyst",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1233570/",
+   "note": "95% off. Mostly Positive on Steam.",
+   "price": "£0.89",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£17.99",
+   "fans": 6966,
+   "rating": 76,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1233570/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1233570/header.jpg",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "cs-alan-wake-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Alan Wake",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/108710/",
+   "note": "90% off. Very Positive on Steam.",
+   "price": "£1.19",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£11.99",
+   "fans": 17744,
+   "rating": 88,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/header.jpg",
+   "genres": [
+    "Horror"
+   ]
+  },
+  {
+   "id": "cs-the-witcher-3-wild-hunt-remastered-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "The Witcher 3: Wild Hunt  Remastered",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/292030/",
+   "note": "60% off. Overwhelmingly Positive on Steam.",
+   "price": "£15.99",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£39.99",
+   "fans": 254985,
+   "rating": 96,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
+   "genres": [
+    "RPG"
+   ]
+  },
+  {
+   "id": "cs-beyond-two-souls-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Beyond: Two Souls",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/960990/",
+   "note": "95% off. Very Positive on Steam.",
+   "price": "£0.84",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£16.99",
+   "fans": 9357,
+   "rating": 84,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960990/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960990/header.jpg",
+   "genres": [
+    "RPG"
+   ]
+  },
+  {
+   "id": "cs-the-witcher-2-assassins-of-kings-enhance-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/20920/",
+   "note": "85% off. Very Positive on Steam.",
+   "price": "£2.24",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£14.99",
+   "fans": 26509,
+   "rating": 87,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20920/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/20920/header.jpg",
+   "genres": [
+    "RPG"
+   ]
+  },
+  {
+   "id": "cs-final-fantasy-vii-rebirth-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "FINAL FANTASY VII REBIRTH",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/2909400/",
+   "note": "85% off. Mostly Positive on Steam.",
+   "price": "£5.99",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£39.99",
+   "fans": 14959,
+   "rating": 77,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2909400/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2909400/header.jpg",
+   "genres": [
+    "RPG"
+   ]
+  },
+  {
+   "id": "cs-dungeon-siege-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Dungeon Siege",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/39190/",
+   "note": "86% off. Mostly Positive on Steam.",
+   "price": "£0.69",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£4.99",
+   "fans": 2254,
+   "rating": 79,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39190/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39190/header.jpg",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "switch-waku-waku-sweets-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "WAKU WAKU SWEETS",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/WAKU-WAKU-SWEETS-1473629.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£1.79",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£35.99",
+   "genres": [
+    "Strategy"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_WakuWakuSweets_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_WakuWakuSweets_image500w.jpg"
+  },
+  {
+   "id": "switch-xenon-racer-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Xenon Racer",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Xenon-Racer-1500595.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£0.99",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£19.99",
+   "genres": [
+    "Racing"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/SQ_NSwitch_XenonRacer_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_XenonRacer_image500w.jpg"
+  },
+  {
+   "id": "switch-overlanders-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Overlanders",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Overlanders-1679448.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£0.99",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£19.99",
+   "genres": [
+    "Shooter",
+    "Action"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_Overlanders_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_Overlanders_image500w.jpg"
+  },
+  {
+   "id": "switch-agent-a-a-puzzle-in-disguise-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Agent A: A puzzle in disguise",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Agent-A-A-puzzle-in-disguise-1612909.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£0.99",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£19.99",
+   "genres": [
+    "Puzzle",
+    "Adventure"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_AgentAAPuzzleInDisguise_enGB_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_AgentAAPuzzleInDisguise_enGB_image500w.jpg"
+  },
+  {
+   "id": "switch-down-in-bermuda-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Down in Bermuda",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Down-in-Bermuda-1899812.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£0.99",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£19.99",
+   "genres": [
+    "RPG",
+    "Puzzle"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_DownInBermuda_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_DownInBermuda_image500w.jpg"
+  },
+  {
+   "id": "switch-nos-new-operating-system-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "nOS new Operating System",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/nOS-new-Operating-System-2331291.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£1.80",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£36.19",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_NosNewOperatingSystem_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_NosNewOperatingSystem_image500w.jpg"
+  },
+  {
+   "id": "switch-30-in-1-family-games-mega-collection-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "30 in 1 Family Games Mega Collection",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/30-in-1-Family-Games-Mega-Collection-3028409.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£4.49",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£89.09",
+   "genres": [
+    "Action",
+    "Puzzle"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/30in1familygamesmegacollection/1x1_30In1FamilyGamesMegaCollection_EN_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/30in1familygamesmegacollection/1x1_30In1FamilyGamesMegaCollection_EN_image500w.jpg"
+  },
+  {
+   "id": "switch-farm-tycoon-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Farm Tycoon",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Farm-Tycoon-2205685.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£0.89",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£16.99",
+   "genres": [
+    "Strategy"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_FarmTycoon_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_FarmTycoon_image500w.jpg"
+  },
+  {
+   "id": "switch-bullet-battle-evolution-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Bullet Battle: Evolution",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Bullet-Battle-Evolution-1571795.html",
+   "note": "94% off on UK eShop. Switch deal.",
+   "price": "£0.89",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£14.99",
+   "genres": [
+    "Action"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_BulletBattleEvolution_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_BulletBattleEvolution_image500w.jpg"
+  },
+  {
+   "id": "switch-helheim-hassle-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Helheim Hassle",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Helheim-Hassle-1824909.html",
+   "note": "94% off on UK eShop. Switch deal.",
+   "price": "£0.89",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£15.09",
+   "genres": [
+    "Action",
+    "Puzzle"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_HelheimHassle_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_HelheimHassle_image500w.jpg"
+  },
+  {
+   "id": "hukd-switch-survival-kids-switch-2-nintendo-switch-2-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Survival Kids - Switch 2 [Nintendo Switch 2 - Key Card]",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/survival-kids-switch-2-nintendo-switch-2-key-card-5075689?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=survival-kids-switch-2-nintendo-switch-2-key-card-5075689",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £18.48 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/survivalkids/1x1_SurvivalKids_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/survivalkids/2x1_SurvivalKids_image500w.jpg"
+  },
+  {
+   "id": "hukd-switch-resident-evil-7-biohazard-gold-edition-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Resident Evil 7 biohazard Gold Edition - Switch 2 Download",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/resident-evil-7-biohazard-gold-edition-switch-2-download-5075683?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=resident-evil-7-biohazard-gold-edition-switch-2-download-5075683",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £17.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Horror"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/05_packshots/games_13/gamecube_1/PS_GCN_ResidentEvil_image500w.png",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/gamecube_12/SI_GCN_ResidentEvil_image500w.jpg"
+  },
+  {
+   "id": "hukd-switch-darkwood-nintendo-switch-game-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Darkwood - Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/darkwood-switch-eshop-5075649?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=darkwood-switch-eshop-5075649",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.59 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/274520/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/274520/header.jpg"
+  },
+  {
+   "id": "hukd-switch-grand-theft-auto-the-trilogy-the-definit-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Grand Theft Auto: The Trilogy - The Definitive Edition - Nintendo Switch - Code ",
+   "store": "Argos",
+   "url": "https://www.hotukdeals.com/deals/grand-theft-auto-the-trilogy-the-definitive-edition-nintendo-switch-switch-2-compatible-code-in-box-5075647?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=grand-theft-auto-the-trilogy-the-definitive-edition-nintendo-switch-switch-2-compatible-code-in-box-5075647",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £21",
+   "verified": false,
+   "priceNote": "Spotted at £19.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/SQ_NSwitch_GrandTheftAutoTheTrilogyTheDefinitiveEdition_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_GrandTheftAutoTheTrilogyTheDefinitiveEdition_image500w.jpg"
+  },
+  {
+   "id": "hukd-xbox-racing-champions-xbox-one-xbox-series-x--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Racing Champions - XBOX One / XBOX Series X|S",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/racing-champions-xbox-one-xbox-series-xs-5075643?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=racing-champions-xbox-one-xbox-series-xs-5075643",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.83 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Racing"
+   ]
+  },
+  {
+   "id": "hukd-ps-days-gone-remastered-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Days Gone Remastered - PS5",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/days-gone-remastered-5075631?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=days-gone-remastered-5075631",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £17.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1259420/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1259420/header.jpg"
+  },
+  {
+   "id": "hukd-ps-mindseye-playstation-5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "MindsEye (Playstation 5)",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/mindseye-playstation-5-5075572?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=mindseye-playstation-5-5075572",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £9.27 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3265250/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3265250/header.jpg"
+  },
+  {
+   "id": "hukd-pc-pc-steam-dungeons-degenerate-gamblers-wi-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "[PC/Steam] Dungeons & Degenerate Gamblers - Windows / MacOS / SteamOS + Linux (S",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/pcsteam-dungeons-degenerate-gamblers-windows-macos-steamos-linux-steam-deck-verified-5075556?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=pcsteam-dungeons-degenerate-gamblers-windows-macos-steamos-linux-steam-deck-verified-5075556",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.79 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-ps-darksiders-warmastered-edition-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Darksiders Warmastered Edition - PS5",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/darksiders-warmastered-edition-ps5-5075552?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=darksiders-warmastered-edition-ps5-5075552",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £15.80 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/462780/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/462780/header.jpg"
+  },
+  {
+   "id": "hukd-ps-sonic-x-shadow-generations-playstation-5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Sonic x Shadow Generations (Playstation 5)",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/sonic-x-shadow-generations-playstation-5-5075534?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=sonic-x-shadow-generations-playstation-5-5075534",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2513280/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2513280/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-atom-rpg-post-apocalyptic-indie-game-xbo-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "ATOM RPG: Post-apocalyptic indie game - XBOX One / XBOX Series X|S",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/atom-rpg-post-apocalyptic-indie-game-xbox-one-xbox-series-xs-5075531?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=atom-rpg-post-apocalyptic-indie-game-xbox-one-xbox-series-xs-5075531",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.84 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552620/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552620/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-hot-wheels-unleashed-xbox-europe-uk-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Hot Wheels Unleashed Xbox (Europe & UK) Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/hot-wheels-unleashed-xbox-europe-uk-key-5075527?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=hot-wheels-unleashed-xbox-europe-uk-key-5075527",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.79 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-xbox-xbox-x-s-one-ea-family-bundle-need-for-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "[Xbox X|S/One] EA Family Bundle (Need for Speed / Plants vs. Zombies Garden Warf",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/xbox-xsone-ea-family-bundle-need-for-speed-plants-vs-zombies-garden-warfare-2-unravel-pegi-12-or-via-hungary-store-ps230-5075510?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=xbox-xsone-ea-family-bundle-need-for-speed-plants-vs-zombies-garden-warfare-2-unravel-pegi-12-or-via-hungary-store-ps230-5075510",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op",
+    "Racing"
+   ]
+  },
+  {
+   "id": "hukd-ps-the-last-of-us-part-ii-ps4-used-w-code-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "The Last of Us Part II PS4 - Used - W/Code - Sold by musicMagpie Shop",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/the-last-of-us-part-ii-ps4-used-wcode-sold-by-musicmagpie-shop-5075504?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-last-of-us-part-ii-ps4-used-wcode-sold-by-musicmagpie-shop-5075504",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £9.85 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-switch-moving-out-deluxe-edition-nintendo-switc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Moving Out Deluxe Edition (Nintendo Switch Game) - PEGI 7 - Log In To Buy Or Che",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/moving-out-deluxe-edition-nintendo-switch-game-pegi-7-log-in-to-buy-or-check-description-5075503?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=moving-out-deluxe-edition-nintendo-switch-game-pegi-7-log-in-to-buy-or-check-description-5075503",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/SQ_NSwitch_MovingOut_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_MovingOut_image500w.jpg"
+  },
+  {
+   "id": "hukd-ps-invincible-vs-omni-edition-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Invincible VS Omni Edition - PS5",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/invincible-vs-omni-edition-ps5-ps1785-w-ps-giftcard-from-shopto-5075495?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=invincible-vs-omni-edition-ps5-ps1785-w-ps-giftcard-from-shopto-5075495",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £21",
+   "verified": false,
+   "priceNote": "Spotted at £19.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-super-wash-simulator-epic-games-2026-12",
@@ -426,6 +1349,9 @@
    "verified": false,
    "priceNote": "Spotted at £0.39 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
+   "genres": [
+    "Indie"
+   ],
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4280230/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4280230/header.jpg"
   },
@@ -442,7 +1368,10 @@
    "priceNote": "Spotted at £0.39 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581660/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581660/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581660/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-steam-saints-row-the-third-remastered-pc-2026-12",
@@ -455,7 +1384,10 @@
    "price": "Under £3",
    "verified": false,
    "priceNote": "Spotted at £2.64 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-super-meat-boy-forever-epic-games-2026-12",
@@ -470,7 +1402,10 @@
    "priceNote": "Spotted at £0.39 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581660/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581660/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581660/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-fallout-new-vegas-ultimate-edition-pc-st-2026-12",
@@ -485,7 +1420,10 @@
    "priceNote": "Spotted at £3.59 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "hukd-xbox-join-xbox-gamepass-ultimate-essential-pr-2026-12",
@@ -499,7 +1437,10 @@
    "price": "Under £2",
    "verified": false,
    "priceNote": "Spotted at £1.00 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-rollercoaster-tycoon-3-complete-edition--2026-12",
@@ -514,7 +1455,10 @@
    "priceNote": "Spotted at £3.74 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1368820/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1368820/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1368820/header.jpg",
+   "genres": [
+    "Strategy"
+   ]
   },
   {
    "id": "hukd-pc-niro-pc-2026-12",
@@ -529,7 +1473,10 @@
    "priceNote": "Spotted at £1.39 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1448610/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1448610/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1448610/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-alan-wake-epic-games-2026-12",
@@ -544,7 +1491,10 @@
    "priceNote": "Spotted at £1.13 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/header.jpg",
+   "genres": [
+    "Horror"
+   ]
   },
   {
    "id": "hukd-ps-quake-1-2-bundle-ps5-2026-12",
@@ -558,7 +1508,10 @@
    "price": "Under £10",
    "verified": false,
    "priceNote": "Spotted at £4.79 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-krampus-kills-pegi-12-xbox-series-x-s-2026-12",
@@ -574,7 +1527,10 @@
    "priceNote": "Spotted at £3.12 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1844650/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1844650/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1844650/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-mega-man-legacy-collection-nintendo-swit-2026-12",
@@ -590,7 +1546,10 @@
    "priceNote": "Spotted at £3.95 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/363440/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/363440/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/363440/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-mega-man-legacy-collection-2-steam-switc-2026-12",
@@ -604,7 +1563,10 @@
    "price": "Under £5",
    "verified": false,
    "priceNote": "Spotted at £3.95 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-return-to-monkey-island-steam-deck-verif-2026-12",
@@ -619,7 +1581,10 @@
    "priceNote": "Spotted at £1.89 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2060130/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2060130/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2060130/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-hentai-games-collection-vol-3-2026-12",
@@ -636,7 +1601,10 @@
    "was": "£44.99",
    "tier": "u5",
    "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/hentaigamescollectionvol3/1x1_HentaiGamesCollectionVol3_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/hentaigamescollectionvol3/1x1_HentaiGamesCollectionVol3_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/hentaigamescollectionvol3/1x1_HentaiGamesCollectionVol3_image500w.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-steam-prison-architect-pc-2026-12",
@@ -651,7 +1619,10 @@
    "priceNote": "Spotted at £2.49 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233450/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-alex-kidd-in-miracle-world-dx-ps4-ps5-di-2026-12",
@@ -667,7 +1638,10 @@
    "priceNote": "Spotted at £1.59 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1333470/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1333470/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1333470/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-lacuna-nintendo-switch-digital-download-2026-12",
@@ -683,7 +1657,10 @@
    "priceNote": "Spotted at £0.89 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_Lacuna_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_Lacuna_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_Lacuna_image500w.jpg",
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "hukd-switch-lacuna-nintendo-switch-digital-download--2026-12",
@@ -699,7 +1676,10 @@
    "priceNote": "Spotted at £0.89 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_Lacuna_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_Lacuna_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_Lacuna_image500w.jpg",
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "hukd-switch-112-operator-nintendo-switch-digital-dow-2026-12",
@@ -715,7 +1695,10 @@
    "priceNote": "Spotted at £0.89 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_112Operator_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_112Operator_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_112Operator_image500w.jpg",
+   "genres": [
+    "Strategy"
+   ]
   },
   {
    "id": "hukd-switch-headbangers-rhythm-royale-nintendo-switc-2026-12",
@@ -731,7 +1714,10 @@
    "priceNote": "Spotted at £3.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1761620/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1761620/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1761620/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-indiana-jones-and-the-staff-of-kings-ps5-2026-12",
@@ -745,7 +1731,10 @@
    "price": "Under £5",
    "verified": false,
    "priceNote": "Spotted at £2.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-blasphemous-nintendo-switch-game-pegi-16-2026-12",
@@ -761,7 +1750,10 @@
    "priceNote": "Spotted at £1.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2114740/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2114740/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2114740/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-cake-bash-ps4-2026-12",
@@ -777,7 +1769,10 @@
    "priceNote": "Spotted at £1.59 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/971690/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/971690/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/971690/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-mad-max-pc-key-2026-12",
@@ -790,7 +1785,10 @@
    "price": "Under £2",
    "verified": false,
    "priceNote": "Spotted at £1.29 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-slay-the-spire-xbox-europe-uk-key-2026-12",
@@ -804,7 +1802,10 @@
    "price": "Under £10",
    "verified": false,
    "priceNote": "Spotted at £4.89 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-double-action-bundle-shing-corridor-z-2026-12",
@@ -821,7 +1822,10 @@
    "was": "£21.00",
    "tier": "u5",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_DoubleActionBundleShingAndCorridorZ_LogoOnly_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_DoubleActionBundleShingAndCorridorZ_LogoOnly_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_DoubleActionBundleShingAndCorridorZ_LogoOnly_image500w.jpg",
+   "genres": [
+    "Action"
+   ]
   },
   {
    "id": "hukd-switch-among-us-nintendo-switch-2026-12",
@@ -837,7 +1841,10 @@
    "priceNote": "Spotted at £2.33 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/945360/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/945360/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/945360/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-unravel-two-ps4-ps5-2026-12",
@@ -853,7 +1860,10 @@
    "priceNote": "Spotted at £3.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1225570/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1225570/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1225570/header.jpg",
+   "genres": [
+    "Family & Co-op"
+   ]
   },
   {
    "id": "hukd-ps-lego-harry-potter-collection-ps5-2026-12",
@@ -869,7 +1879,10 @@
    "priceNote": "Spotted at £4.94 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2950340/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2950340/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2950340/header.jpg",
+   "genres": [
+    "Family & Co-op"
+   ]
   },
   {
    "id": "hukd-switch-brotatoe-nintendo-switch-switch-2-free-u-2026-12",
@@ -885,7 +1898,10 @@
    "priceNote": "Spotted at £3.49 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_Brotato_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_Brotato_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_Brotato_image500w.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-zool-redimensioned-ps4-ps5-2026-12",
@@ -901,7 +1917,10 @@
    "priceNote": "Spotted at £0.97 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647730/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647730/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647730/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-fatal-fury-city-of-the-wolves-ps5-ps4-2026-12",
@@ -917,7 +1936,10 @@
    "priceNote": "Spotted at £3.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2492040/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2492040/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2492040/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-middle-earth-the-shadow-bundle-pc-key-2026-12",
@@ -930,7 +1952,10 @@
    "price": "Under £5",
    "verified": false,
    "priceNote": "Spotted at £3.49 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-zool-redimensioned-ps4-2026-12",
@@ -946,7 +1971,10 @@
    "priceNote": "Spotted at £0.97 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647730/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647730/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647730/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-call-of-juarez-gunslinger-pc-key-2026-12",
@@ -959,7 +1987,10 @@
    "price": "Under £2",
    "verified": false,
    "priceNote": "Spotted at £1.79 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-ultimate-marvel-vs-capcom-3-pc-europe-uk-2026-12",
@@ -972,7 +2003,10 @@
    "price": "Under £5",
    "verified": false,
    "priceNote": "Spotted at £3.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-bully-scholarship-edition-pc-steam-2026-12",
@@ -987,7 +2021,10 @@
    "priceNote": "Spotted at £3.49 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12200/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12200/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12200/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-overcooked-ps4-ps5-2026-12",
@@ -1003,7 +2040,10 @@
    "priceNote": "Spotted at £1.29 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/728880/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/728880/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/728880/header.jpg",
+   "genres": [
+    "Family & Co-op"
+   ]
   },
   {
    "id": "hukd-ps-ps4-ps5-rollercoaster-tycoon-classic-peg-2026-12",
@@ -1019,7 +2059,10 @@
    "priceNote": "Spotted at £4.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683900/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683900/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/683900/header.jpg",
+   "genres": [
+    "Strategy"
+   ]
   },
   {
    "id": "hukd-ps-timesplitters-timesplitters-2-timesplitt-2026-12",
@@ -1033,7 +2076,10 @@
    "price": "Under £3",
    "verified": false,
    "priceNote": "Spotted at £1.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-spirit-of-the-north-enhanced-edition-ps5-2026-12",
@@ -1047,7 +2093,10 @@
    "price": "Under £3",
    "verified": false,
    "priceNote": "Spotted at £1.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-r-ki-ps4-ps5-2026-12",
@@ -1063,7 +2112,10 @@
    "priceNote": "Spotted at £1.59 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1067540/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1067540/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1067540/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-flashback-ps4-ps5-2026-12",
@@ -1079,7 +2131,10 @@
    "priceNote": "Spotted at £1.79 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2008420/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2008420/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2008420/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-drift-legacy-2026-12",
@@ -1096,7 +2151,10 @@
    "was": "£17.99",
    "tier": "u5",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_DriftLegacy_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_DriftLegacy_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_DriftLegacy_image500w.jpg",
+   "genres": [
+    "Racing"
+   ]
   },
   {
    "id": "hukd-xbox-14-days-xbox-game-pass-essential-premium-2026-12",
@@ -1110,7 +2168,10 @@
    "price": "Under £2",
    "verified": false,
    "priceNote": "Spotted at £1.00 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-dlc-train-sim-world-7-the-holiday-expres-2026-12",
@@ -1126,7 +2187,10 @@
    "priceNote": "Spotted at £1.59 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4679600/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4679600/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4679600/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "cs-sid-meiers-civilization-vi-2026-12",
@@ -1144,7 +2208,10 @@
    "fans": 108591,
    "rating": 85,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg",
+   "genres": [
+    "Strategy"
+   ]
   },
   {
    "id": "switch-orbital-bullet-2026-12",
@@ -1161,7 +2228,10 @@
    "was": "£17.99",
    "tier": "u5",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_OrbitalBullet_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_OrbitalBullet_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_OrbitalBullet_image500w.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-ultimate-adom-caverns-of-chaos-2026-12",
@@ -1178,7 +2248,10 @@
    "was": "£17.99",
    "tier": "u5",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_UltimateAdomCavernsOfChaos_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_UltimateAdomCavernsOfChaos_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_UltimateAdomCavernsOfChaos_image500w.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-itorah-2026-12",
@@ -1195,7 +2268,10 @@
    "was": "£17.99",
    "tier": "u5",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_Itorah_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_Itorah_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_Itorah_image500w.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-rainbow-runner-2026-12",
@@ -1212,7 +2288,10 @@
    "was": "£17.99",
    "tier": "u5",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_RainbowRunner_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_RainbowRunner_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_RainbowRunner_image500w.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-wroom-wroom-puzzles-2026-12",
@@ -1229,7 +2308,10 @@
    "was": "£17.99",
    "tier": "u5",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_WroomWroomPuzzles_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_WroomWroomPuzzles_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_WroomWroomPuzzles_image500w.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-star-wars-squadrons-steam-deck-verified--2026-12",
@@ -1244,7 +2326,10 @@
    "priceNote": "Spotted at £3.49 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222730/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222730/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222730/header.jpg",
+   "genres": [
+    "Action"
+   ]
   },
   {
    "id": "hukd-xbox-battlefield-2042-cross-gen-bundle-xbox-o-2026-12",
@@ -1258,7 +2343,10 @@
    "price": "Under £3",
    "verified": false,
    "priceNote": "Spotted at £2.49 on HotUKDeals UK. Check store for live price.",
-   "tier": "u5"
+   "tier": "u5",
+   "genres": [
+    "Shooter"
+   ]
   },
   {
    "id": "hukd-pc-tunic-steam-pc-key-2026-12",
@@ -1273,7 +2361,10 @@
    "priceNote": "Spotted at £4.29 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553420/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553420/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553420/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "cs-inside-2026-12",
@@ -1290,7 +2381,10 @@
    "fans": 24789,
    "rating": 96,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304430/header.jpg",
+   "genres": [
+    "Puzzle"
+   ]
   },
   {
    "id": "cs-sid-meier-s-civilization-iv-2026-12",
@@ -1307,7 +2401,10 @@
    "fans": 1967,
    "rating": 92,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3900/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3900/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3900/header.jpg",
+   "genres": [
+    "Strategy"
+   ]
   },
   {
    "id": "cs-battlefield-4-2026-12",
@@ -1325,7 +2422,10 @@
    "rating": 83,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238860/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238860/header.jpg",
-   "low": true
+   "low": true,
+   "genres": [
+    "Shooter"
+   ]
   },
   {
    "id": "cs-valfaris-2026-12",
@@ -1342,7 +2442,10 @@
    "fans": 1829,
    "rating": 85,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/600130/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/600130/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/600130/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "cs-shadow-tactics-blades-of-the-shogun-2026-12",
@@ -1359,7 +2462,10 @@
    "fans": 9131,
    "rating": 94,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418240/header.jpg",
+   "genres": [
+    "Strategy"
+   ]
   },
   {
    "id": "cs-rise-of-the-tomb-raider-2026-12",
@@ -1377,7 +2483,10 @@
    "rating": 92,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391220/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391220/header.jpg",
-   "low": true
+   "low": true,
+   "genres": [
+    "Action"
+   ]
   },
   {
    "id": "cs-rogue-legacy-2026-12",
@@ -1395,7 +2504,10 @@
    "rating": 91,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241600/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241600/header.jpg",
-   "low": true
+   "low": true,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "cs-frostpunk-2026-12",
@@ -1412,7 +2524,10 @@
    "fans": 39555,
    "rating": 92,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/323190/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/323190/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/323190/header.jpg",
+   "genres": [
+    "Strategy"
+   ]
   },
   {
    "id": "cs-steamworld-dig-2-2026-12",
@@ -1429,7 +2544,10 @@
    "fans": 3128,
    "rating": 95,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/571310/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/571310/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/571310/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "cs-citizen-sleeper-2-starward-vector-2026-12",
@@ -1447,7 +2565,10 @@
    "rating": 91,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2442460/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2442460/header.jpg",
-   "low": true
+   "low": true,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-breakout-recharged-ps5-ps4-pc-xbox-2026-12",
@@ -1462,7 +2583,10 @@
    "verified": false,
    "priceNote": "Spotted at £1.10 on HotUKDeals UK. Check store for live price.",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1714190/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1714190/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1714190/header.jpg",
+   "genres": [
+    "Puzzle"
+   ]
   },
   {
    "id": "hukd-ps-little-noah-scion-of-paradise-ps4-xbox-p-2026-12",
@@ -1477,7 +2601,10 @@
    "verified": false,
    "priceNote": "Spotted at £3.59 on HotUKDeals UK. Check store for live price.",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1883260/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1883260/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1883260/header.jpg",
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "switch-little-genius-spot-the-difference-2026-12",
@@ -1493,7 +2620,11 @@
    "img": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wl6a1uxvsd7wgtedcra9",
    "wideImg": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/wl6a1uxvsd7wgtedcra9",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Puzzle",
+    "Family & Co-op"
+   ]
   },
   {
    "id": "switch-the-wardrobe-even-better-edition-2026-12",
@@ -1509,7 +2640,10 @@
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_TheWardrobeEvenBetterEdition_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_TheWardrobeEvenBetterEdition_image500w.jpg",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "switch-112-operator-2026-12",
@@ -1525,7 +2659,10 @@
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_112Operator_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_112Operator_image500w.jpg",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Strategy"
+   ]
   },
   {
    "id": "hukd-ps-roguebook-deluxe-edition-ps4-ps5-2026-12",
@@ -1540,7 +2677,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1076200/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1076200/header.jpg",
    "verified": false,
-   "priceNote": "Spotted at £1.99 on HotUKDeals UK. Check store for live price."
+   "priceNote": "Spotted at £1.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "hukd-xbox-roguebook-pc-steam-xbox-series-x-s-2026-12",
@@ -1555,7 +2695,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1076200/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1076200/header.jpg",
    "verified": false,
-   "priceNote": "Spotted at £1.39 on HotUKDeals UK. Check store for live price."
+   "priceNote": "Spotted at £1.39 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "hukd-switch-lego-bricktales-nintendo-switch-game-2026-12",
@@ -1570,7 +2713,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1898290/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1898290/header.jpg",
    "verified": false,
-   "priceNote": "Spotted at £2.49 on HotUKDeals UK. Check store for live price."
+   "priceNote": "Spotted at £2.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op"
+   ]
   },
   {
    "id": "hukd-pc-control-ultimate-edition-pc-2026-12",
@@ -1584,7 +2730,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669870/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669870/header.jpg",
    "priceNote": "Spotted at £3.29 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-mortal-kombat-11-ultimate-xbox-one-xbox--2026-12",
@@ -1599,7 +2748,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518699/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518699/header.jpg",
    "priceNote": "Spotted at £4.99 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Action"
+   ]
   },
   {
    "id": "hukd-ps-the-walking-dead-the-complete-first-seas-2026-12",
@@ -1614,7 +2766,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/207610/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/207610/header.jpg",
    "priceNote": "Spotted at £2.59 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Horror"
+   ]
   },
   {
    "id": "hukd-xbox-metro-saga-bundle-xbox-one-xbox-series-x-2026-12",
@@ -1629,7 +2784,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2590240/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2590240/header.jpg",
    "priceNote": "Spotted at £4.99 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Shooter"
+   ]
   },
   {
    "id": "hukd-ps-lego-star-wars-the-skywalker-saga-ps4-ps-2026-12",
@@ -1644,7 +2802,11 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/920210/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg",
    "priceNote": "Spotted at £4.99 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Action",
+    "Family & Co-op"
+   ]
   },
   {
    "id": "hukd-xbox-flipping-death-xbox-one-xbox-series-x-s-2026-12",
@@ -1659,7 +2821,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/626660/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/626660/header.jpg",
    "priceNote": "Spotted at £0.79 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "hukd-xbox-xbox-battlefield-4-battlefield-1-99p-bat-2026-12",
@@ -1674,7 +2839,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238860/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238860/header.jpg",
    "priceNote": "Spotted at £0.74 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Shooter"
+   ]
   },
   {
    "id": "hukd-switch-limbo-inside-2-09-nintendo-switch-game-2026-12",
@@ -1689,7 +2857,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/header.jpg",
    "priceNote": "Spotted at £1.04 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Puzzle"
+   ]
   },
   {
    "id": "hukd-xbox-battlefield-2042-xbox-one-xbox-series-x--2026-12",
@@ -1704,7 +2875,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517290/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1517290/header.jpg",
    "priceNote": "Spotted at £2.99 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Shooter"
+   ]
   },
   {
    "id": "hukd-xbox-thehunter-call-of-the-wild-xbox-game-2026-12",
@@ -1719,7 +2893,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518790/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518790/header.jpg",
    "priceNote": "Spotted at £3.59 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-white-shadows-xbox-series-x-s-2026-12",
@@ -1734,7 +2911,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158890/header.jpg",
    "priceNote": "Spotted at £1.69 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "switch-ritual-crown-of-horns-2026-12",
@@ -1750,7 +2930,10 @@
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_RitualCrownOfHorns_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_RitualCrownOfHorns_image500w.jpg",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Horror"
+   ]
   },
   {
    "id": "switch-lacuna-2026-12",
@@ -1766,7 +2949,10 @@
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_Lacuna_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_Lacuna_image500w.jpg",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "hukd-switch-flipping-death-switch-2026-12",
@@ -1781,7 +2967,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/626660/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/626660/header.jpg",
    "priceNote": "Spotted at £0.89 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "hukd-pc-steam-red-orchestra-2-heroes-of-stalingr-2026-12",
@@ -1795,7 +2984,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/35450/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/35450/header.jpg",
    "priceNote": "Spotted at £1.49 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-steam-the-coma-2-vicious-sisters-pc-90-1-2026-12",
@@ -1809,7 +3001,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1045720/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1045720/header.jpg",
    "priceNote": "Spotted at £1.19 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-ps4-ps5-immortals-fenyx-rising-gold-edit-2026-12",
@@ -1824,7 +3019,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2221920/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2221920/header.jpg",
    "priceNote": "Spotted at £4.99 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "hukd-ps-planet-of-lana-ps4-ps5-2026-12",
@@ -1839,7 +3037,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1608230/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1608230/header.jpg",
    "priceNote": "Spotted at £1.69 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "hukd-ps-ps4-ni-no-kuni-ii-revenant-kingdom-the-p-2026-12",
@@ -1854,7 +3055,10 @@
    "img": "https://sttc.gamersgate.com/images/product/ni-no-kunitm-ii-revenant-kingdom-the-princes-edition/cover-180-b6d878.jpg",
    "wideImg": "https://sttc.gamersgate.com/images/product/ni-no-kunitm-ii-revenant-kingdom-the-princes-edition/cover-180-b6d878.jpg",
    "priceNote": "Spotted at £4.89 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "hukd-pc-shogun-total-war-collection-pc-drm-free-2026-12",
@@ -1868,7 +3072,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345240/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345240/header.jpg",
    "priceNote": "Spotted at £1.39 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Strategy"
+   ]
   },
   {
    "id": "hukd-ps-ps4-ps5-tomb-raider-i-iii-remastered-peg-2026-12",
@@ -1883,7 +3090,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/header.jpg",
    "priceNote": "Spotted at £2.49 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Action"
+   ]
   },
   {
    "id": "hukd-pc-freedom-fighters-pc-steam-2026-12",
@@ -1897,7 +3107,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1347780/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1347780/header.jpg",
    "priceNote": "Spotted at £1.13 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-jurassic-world-evolution-complete-editio-2026-12",
@@ -1912,7 +3125,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2958130/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2958130/header.jpg",
    "priceNote": "Spotted at £4.99 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Strategy"
+   ]
   },
   {
    "id": "hukd-switch-inscryption-nintendo-switch-2026-12",
@@ -1927,7 +3143,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg",
    "priceNote": "Spotted at £4.49 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "hukd-switch-the-survivalists-nintendo-switch-game-2026-12",
@@ -1942,7 +3161,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/897450/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/897450/header.jpg",
    "priceNote": "Spotted at £2.19 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Strategy"
+   ]
   },
   {
    "id": "hukd-switch-the-smurfs-mission-vileaf-nintendo-switc-2026-12",
@@ -1957,7 +3179,10 @@
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/SQ_NSwitch_TheSmurfsMissionVileaf_EN_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_TheSmurfsMissionVileaf_EN_image500w.jpg",
    "priceNote": "Spotted at £3.49 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Family & Co-op"
+   ]
   },
   {
    "id": "hukd-switch-warhammer-40-000-mechanicus-nintendo-swi-2026-12",
@@ -1972,7 +3197,11 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673880/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673880/header.jpg",
    "priceNote": "Spotted at £3.49 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Action",
+    "Strategy"
+   ]
   },
   {
    "id": "hukd-pc-steamworld-dig-1-2-bundle-pc-steam-2026-12",
@@ -1984,7 +3213,10 @@
    "note": "Spotted on HotUKDeals UK.",
    "price": "Under £2",
    "priceNote": "Spotted at £1.80 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-lego-dc-super-villains-nintendo-switch-d-2026-12",
@@ -1999,7 +3231,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/829110/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/829110/header.jpg",
    "priceNote": "Spotted at £4.49 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Family & Co-op"
+   ]
   },
   {
    "id": "hukd-pc-megabonk-steam-deck-verified-pc-steam-2026-12",
@@ -2013,7 +3248,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3405340/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3405340/header.jpg",
    "priceNote": "Spotted at £4.67 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-dino-crisis-pc-2026-12",
@@ -2027,7 +3265,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249130/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4249130/header.jpg",
    "priceNote": "Spotted at £2.93 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-resident-evil-hd-remaster-pc-2026-12",
@@ -2041,7 +3282,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg",
    "priceNote": "Spotted at £2.96 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Horror"
+   ]
   },
   {
    "id": "cs-half-life-2-2026-12",
@@ -2058,7 +3302,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/header.jpg",
    "rating": 97,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "Shooter"
+   ]
   },
   {
    "id": "cs-metro-2033-redux-2026-12",
@@ -2075,7 +3322,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg",
    "rating": 88,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "Shooter"
+   ]
   },
   {
    "id": "cs-sid-meier-s-civilization-v-2026-12",
@@ -2092,7 +3342,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8930/header.jpg",
    "rating": 95,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "Strategy"
+   ]
   },
   {
    "id": "cs-portal-2-2026-12",
@@ -2109,7 +3362,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/header.jpg",
    "rating": 98,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "Puzzle"
+   ]
   },
   {
    "id": "cs-borderlands-2-2026-12",
@@ -2126,7 +3382,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/49520/header.jpg",
    "rating": 90,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "Shooter"
+   ]
   },
   {
    "id": "cs-cruelty-squad-2026-12",
@@ -2144,7 +3403,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1388770/header.jpg",
    "rating": 96,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "cs-super-meat-boy-2026-12",
@@ -2161,7 +3423,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40800/header.jpg",
    "rating": 93,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "cs-limbo-2026-12",
@@ -2178,7 +3443,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48000/header.jpg",
    "rating": 91,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "Puzzle"
+   ]
   },
   {
    "id": "switch-aaa-clock-gold-2026-12",
@@ -2194,7 +3462,10 @@
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_AAAClockGold_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_AAAClockGold_image500w.jpg",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-aaa-games-ultimate-collection-2026-12",
@@ -2210,7 +3481,10 @@
    "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/aaagamesultimatecollection/1x1_AAAGamesUltimateCollection_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/aaagamesultimatecollection/1x1_AAAGamesUltimateCollection_image500w.jpg",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-abc-kids-bundle-2026-12",
@@ -2225,7 +3499,10 @@
    "was": "£22.99",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_AbcKidsBundle_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_AbcKidsBundle_image500w.jpg",
-   "verified": true
+   "verified": true,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-31in1-family-games-infinity-collection-2026-12",
@@ -2241,7 +3518,10 @@
    "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/31in1familygamesinfinitycollection/1x1_31in1FamilyGamesInfinityCollection_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/31in1familygamesinfinitycollection/1x1_31in1FamilyGamesInfinityCollection_image500w.jpg",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Family & Co-op"
+   ]
   },
   {
    "id": "switch-18-in-1-cozy-games-mega-collection-2026-12",
@@ -2257,7 +3537,10 @@
    "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/18in1cozygamesmegacollection/1x1_18In1CozyGamesMegaCollection_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/18in1cozygamesmegacollection/1x1_18In1CozyGamesMegaCollection_image500w.jpg",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-extreme-ride-legacy-2026-12",
@@ -2273,7 +3556,10 @@
    "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/extremeridelegacy/1x1_ExtremeRideLegacy_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/extremeridelegacy/2x1_ExtremeRideLegacy_image500w.jpg",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-sherlock-purr-adventures-2026-12",
@@ -2288,7 +3574,10 @@
    "was": "£33.99",
    "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/sherlockpurradventures/1x1_SherlockPurrAdventures_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/sherlockpurradventures/2x1_SherlockPurrAdventures_image500w.jpg",
-   "verified": true
+   "verified": true,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-crazy-adventure-bundle-2026-12",
@@ -2303,7 +3592,10 @@
    "was": "£19.99",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1863420/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1863420/header.jpg",
-   "verified": true
+   "verified": true,
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "switch-flipping-death-2026-12",
@@ -2319,7 +3611,10 @@
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_FlippingDeath_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_FlippingDeath_image500w.jpg",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "switch-figment-2026-12",
@@ -2335,7 +3630,10 @@
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_Figment_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_Figment_image500w.jpg",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-the-padre-2026-12",
@@ -2351,7 +3649,10 @@
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_ThePadre_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_ThePadre_image500w.jpg",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-jet-kave-adventure-2026-12",
@@ -2367,7 +3668,10 @@
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_JetKaveAdventure_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_JetKaveAdventure_image500w.jpg",
    "verified": true,
-   "priceNote": "Verified UK eShop price."
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "hukd-pc-pc-steam-prey-2017-steam-deck-verified-2026-12",
@@ -2381,7 +3685,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/480490/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/480490/header.jpg",
    "priceNote": "Spotted at £3.79 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-pc-steam-fallout-4-2026-12",
@@ -2395,7 +3702,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377160/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg",
    "priceNote": "Spotted at £3.36 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "hukd-pc-pc-steam-fallout-3-2026-12",
@@ -2409,7 +3719,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22300/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22300/header.jpg",
    "priceNote": "Spotted at £1.89 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "hukd-pc-pc-steam-dome-keeper-windows-macos-2026-12",
@@ -2423,7 +3736,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1637320/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1637320/header.jpg",
    "priceNote": "Spotted at £1.32 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-pc-steam-citizen-sleeper-2-starward-vect-2026-12",
@@ -2437,7 +3753,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2442460/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2442460/header.jpg",
    "priceNote": "Spotted at £0.89 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-steamworld-dig-pc-steam-2026-12",
@@ -2451,7 +3770,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252410/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252410/header.jpg",
    "priceNote": "Spotted at £0.71 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-do-not-feed-the-monkeys-pc-steam-2026-12",
@@ -2465,7 +3787,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/658850/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/658850/header.jpg",
    "priceNote": "Spotted at £1.34 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-pc-steam-citizen-sleeper-windows-macos-2026-12",
@@ -2479,7 +3804,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1578650/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1578650/header.jpg",
    "priceNote": "Spotted at £0.79 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-resident-evil-remaster-xbox-one-xbox-ser-2026-12",
@@ -2494,7 +3822,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg",
    "priceNote": "Spotted at £3.99 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Horror"
+   ]
   },
   {
    "id": "hukd-xbox-unravel-two-xbox-pc-2026-12",
@@ -2509,7 +3840,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1225570/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1225570/header.jpg",
    "priceNote": "Spotted at £2.69 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Family & Co-op"
+   ]
   },
   {
    "id": "hukd-pc-crazy-machines-3-pc-steam-2026-12",
@@ -2523,7 +3857,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/351920/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/351920/header.jpg",
    "priceNote": "Spotted at £0.89 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-distraint-2-pc-steam-2026-12",
@@ -2537,7 +3874,10 @@
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/743390/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/743390/header.jpg",
    "priceNote": "Spotted at £0.74 on HotUKDeals UK. Check store for live price.",
-   "verified": false
+   "verified": false,
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "cs-divinity-original-sin-enhanced-edition-2026-12",
@@ -2556,7 +3896,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/header.jpg",
    "rating": 86,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "cs-half-life-2026-12",
@@ -2574,7 +3917,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/70/header.jpg",
    "rating": 96,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "Shooter"
+   ]
   },
   {
    "id": "cs-against-the-storm-2026-12",
@@ -2593,7 +3939,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1336490/header.jpg",
    "rating": 95,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "cs-battlefield-1-2026-12",
@@ -2612,7 +3961,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238840/header.jpg",
    "rating": 86,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "Shooter"
+   ]
   },
   {
    "id": "cs-deus-ex-human-revolution-director-s-cut-2026-12",
@@ -2630,7 +3982,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238010/header.jpg",
    "rating": 91,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-little-friends-dogs-cats-2026-12",
@@ -2646,7 +4001,11 @@
    "art": "bunny",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/SQ_NSwitch_LittleFriendsDogsAndCats_image500w.jpg",
    "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_LittleFriendsDogsAndCats_image500w.jpg",
-   "verified": true
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-little-friends-puppy-island-2026-12",
@@ -2662,7 +4021,11 @@
    "art": "meadow",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2172900/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2172900/header.jpg",
-   "verified": true
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "switch-lego-the-incredibles-2026-12",
@@ -2678,7 +4041,10 @@
    "art": "blocks",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/818320/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/818320/header.jpg",
-   "verified": true
+   "verified": true,
+   "genres": [
+    "Family & Co-op"
+   ]
   },
   {
    "id": "switch-immortals-fenyx-rising-2026-12",
@@ -2694,7 +4060,10 @@
    "art": "temple",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2221920/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2221920/header.jpg",
-   "verified": true
+   "verified": true,
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "steam-astroneer-2026-12",
@@ -2711,7 +4080,10 @@
    "fans": 110000,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/header.jpg",
-   "verified": true
+   "verified": true,
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "steam-disco-elysium-2026-12",
@@ -2732,7 +4104,10 @@
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/header.jpg",
    "rating": 92,
    "verified": true,
-   "priceNote": "Verified UK Steam price."
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "steam-mass-effect-le-2026-12",
@@ -2749,7 +4124,12 @@
    "fans": 48000,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1328670/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg",
-   "verified": true
+   "verified": true,
+   "rating": 91,
+   "priceNote": "Verified UK Steam price.",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "steam-hogwarts-legacy-2026-12",
@@ -2766,7 +4146,10 @@
    "fans": 225000,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg",
-   "verified": true
+   "verified": true,
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "gog-tomb-raider-legend-trio-2026-12",
@@ -2782,7 +4165,10 @@
    "art": "temple",
    "top": true,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7000/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg",
+   "genres": [
+    "Action"
+   ]
   },
   {
    "id": "gog-tomb-raider-1-3-remastered-2026-12",
@@ -2798,7 +4184,10 @@
    "art": "temple",
    "fans": 3686,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/header.jpg",
+   "genres": [
+    "Action"
+   ]
   },
   {
    "id": "gog-metro-exodus-2026-12",
@@ -2814,7 +4203,10 @@
    "art": "tunnel",
    "fans": 137175,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412020/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg",
+   "genres": [
+    "Shooter"
+   ]
   },
   {
    "id": "switch-hogwarts-legacy-2026-12",
@@ -2830,7 +4222,10 @@
    "top": true,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg",
-   "verified": true
+   "verified": true,
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "xbox-metro-redux-pair-2026-12",
@@ -2844,7 +4239,10 @@
    "price": "£2.98",
    "art": "tunnel",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg",
+   "genres": [
+    "Shooter"
+   ]
   },
   {
    "id": "hukd-ps-biomutant-ps4-ps5-2026-12",
@@ -2860,7 +4258,10 @@
    "priceNote": "Spotted at £8.74 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597820/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597820/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597820/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-dave-the-diver-nintendo-switch-2-2026-12",
@@ -2876,7 +4277,10 @@
    "priceNote": "Spotted at £9.34 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-one-piece-pirate-warriors-4-nintendo-swi-2026-12",
@@ -2892,7 +4296,10 @@
    "priceNote": "Spotted at £8.74 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1089090/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1089090/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1089090/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-dead-space-standard-edition-remake-delux-2026-12",
@@ -2908,7 +4315,10 @@
    "priceNote": "Spotted at £6.19 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/header.jpg",
+   "genres": [
+    "Horror"
+   ]
   },
   {
    "id": "hukd-pc-the-elder-scrolls-v-skyrim-special-editi-2026-12",
@@ -2923,7 +4333,10 @@
    "priceNote": "Spotted at £6.29 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "hukd-pc-mega-man-zero-zx-legacy-collection-pc-st-2026-12",
@@ -2938,7 +4351,10 @@
    "priceNote": "Spotted at £5.49 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/999020/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/999020/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/999020/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-mega-man-x-legacy-collection-1-2-bundle--2026-12",
@@ -2953,7 +4369,10 @@
    "priceNote": "Spotted at £8.49 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/743890/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/743890/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/743890/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-the-legend-of-zelda-breath-of-the-wild-n-2026-12",
@@ -2969,7 +4388,10 @@
    "priceNote": "Spotted at £7.49 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/wii_u_20/SQ_WiiU_TheLegendOfZeldaBreathOfTheWild_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/wiiu_14/SI_WiiU_TheLegendOfZeldaBreathOfTheWild_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/wiiu_14/SI_WiiU_TheLegendOfZeldaBreathOfTheWild_image500w.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-xbox-store-mafia-definitive-edition-xbox-2026-12",
@@ -2985,7 +4407,10 @@
    "priceNote": "Spotted at £5.24 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1941540/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1941540/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1941540/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-mafia-definitive-edition-ps5-2026-12",
@@ -3001,7 +4426,10 @@
    "priceNote": "Spotted at £5.24 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1941540/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1941540/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1941540/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-dredge-nintendo-switch-2026-12",
@@ -3017,7 +4445,10 @@
    "priceNote": "Spotted at £8.79 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1562430/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-mafia-definitive-edition-2026-12",
@@ -3033,7 +4464,10 @@
    "priceNote": "Spotted at £5.24 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1941540/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1941540/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1941540/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-worms-armageddon-anniversary-edition-nin-2026-12",
@@ -3049,7 +4483,10 @@
    "priceNote": "Spotted at £6.24 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/1x1_NSwitch_WormsArmageddonAnniversaryEdition_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/2x1_NSwitch_WormsArmageddonAnniversaryEdition_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/2x1_NSwitch_WormsArmageddonAnniversaryEdition_image500w.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-the-witcher-3-wild-hunt-complete-edition-2026-12",
@@ -3063,7 +4500,10 @@
    "price": "Under £11",
    "verified": false,
    "priceNote": "Spotted at £9.79 on HotUKDeals UK. Check store for live price.",
-   "tier": "u10"
+   "tier": "u10",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "hukd-ps-thirsty-suitors-ps4-ps5-2026-12",
@@ -3079,7 +4519,10 @@
    "priceNote": "Spotted at £9.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1617220/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1617220/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1617220/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-the-elf-on-the-shelf-christmas-heroes-ps-2026-12",
@@ -3095,7 +4538,10 @@
    "priceNote": "Spotted at £7.96 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3210120/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3210120/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3210120/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-xbox-game-pass-essentials-1-month-2026-12",
@@ -3109,7 +4555,10 @@
    "price": "Under £10",
    "verified": false,
    "priceNote": "Spotted at £5.85 on HotUKDeals UK. Check store for live price.",
-   "tier": "u10"
+   "tier": "u10",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-minecraft-java-bedrock-edition-pc-window-2026-12",
@@ -3124,7 +4573,10 @@
    "priceNote": "Spotted at £7.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1912410/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1912410/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1912410/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-tower-ceraglide-steam-iron-2600w-purple-2026-12",
@@ -3137,7 +4589,10 @@
    "price": "Under £11",
    "verified": false,
    "priceNote": "Spotted at £9.74 on HotUKDeals UK. Check store for live price.",
-   "tier": "u10"
+   "tier": "u10",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-hail-to-the-rainbow-ps5-2026-12",
@@ -3153,7 +4608,10 @@
    "priceNote": "Spotted at £8.39 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1699230/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1699230/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1699230/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-pc-steam-tiny-glade-windows-macos-steamo-2026-12",
@@ -3166,7 +4624,10 @@
    "price": "Under £10",
    "verified": false,
    "priceNote": "Spotted at £8.95 on HotUKDeals UK. Check store for live price.",
-   "tier": "u10"
+   "tier": "u10",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-resident-evil-4-steam-deck-verified-pc-s-2026-12",
@@ -3181,7 +4642,10 @@
    "priceNote": "Spotted at £6.21 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg",
+   "genres": [
+    "Horror"
+   ]
   },
   {
    "id": "hukd-ps-playstation-marvel-s-guardians-of-the-ga-2026-12",
@@ -3197,7 +4661,10 @@
    "priceNote": "Spotted at £8.24 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-red-dead-redemption-2-pc-rockstar-games--2026-12",
@@ -3212,7 +4679,10 @@
    "priceNote": "Spotted at £9.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
-   "wideImg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961"
+   "wideImg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "cs-company-of-heroes-2026-12",
@@ -3230,7 +4700,10 @@
    "fans": 5337,
    "rating": 94,
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4560/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4560/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4560/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-dead-island-2-day-one-edition-xbox-serie-2026-12",
@@ -3244,7 +4717,10 @@
    "price": "Under £10",
    "verified": false,
    "priceNote": "Spotted at £8.59 on HotUKDeals UK. Check store for live price.",
-   "tier": "u10"
+   "tier": "u10",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-arco-nintendo-switch-game-2026-12",
@@ -3260,7 +4736,10 @@
    "priceNote": "Spotted at £6.39 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2366970/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2366970/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2366970/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-chrono-cross-the-radical-dreamers-editio-2026-12",
@@ -3274,7 +4753,10 @@
    "price": "Under £10",
    "verified": false,
    "priceNote": "Spotted at £5.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u10"
+   "tier": "u10",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-two-point-museum-explorer-edition-steam--2026-12",
@@ -3287,7 +4769,10 @@
    "price": "Under £10",
    "verified": false,
    "priceNote": "Spotted at £8.49 on HotUKDeals UK. Check store for live price.",
-   "tier": "u10"
+   "tier": "u10",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-cuphead-steam-pc-key-2026-12",
@@ -3302,7 +4787,10 @@
    "priceNote": "Spotted at £7.49 on HotUKDeals UK. Check store for live price.",
    "tier": "u10",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-the-rogue-prince-of-persia-nintendo-swit-2026-12",
@@ -3318,7 +4806,10 @@
    "priceNote": "Spotted at £12.49 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2717880/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2717880/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2717880/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-snoopy-the-great-mystery-club-nintendo-s-2026-12",
@@ -3334,7 +4825,10 @@
    "priceNote": "Spotted at £12.24 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3328180/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3328180/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3328180/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-roots-of-pacha-xbox-one-series-x-s-2026-12",
@@ -3350,7 +4844,10 @@
    "priceNote": "Spotted at £10.49 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245560/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245560/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245560/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-roots-of-pacha-half-price-2026-12",
@@ -3364,7 +4861,10 @@
    "price": "Under £12",
    "verified": false,
    "priceNote": "Spotted at £10.49 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-the-rougue-prince-of-persia-nintendo-swi-2026-12",
@@ -3380,7 +4880,10 @@
    "priceNote": "Spotted at £15.00 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://www.nintendo.com/eu/media/images/migration/games_7/packshot/nintendo3ds_vc/landscape_4/PS_3DSVC_PrinceOfPersia_rdax_90x69_image500w.png",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/virtual_console_nintendo_3ds_7/SI_3DSVC_PrinceOfPersia_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/virtual_console_nintendo_3ds_7/SI_3DSVC_PrinceOfPersia_image500w.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "steam-3164500-2026-12",
@@ -3397,7 +4900,10 @@
    "was": "£16.75",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3164500/library_600x900.jpg",
    "wideImg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/86e34f84a874cf1853c6b45b7b5948694c7794cb/capsule_616x353.jpg?t=1798107365",
-   "ends": "2027-01-04T18:00:00.000Z"
+   "ends": "2027-01-04T18:00:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-plateup-collector-s-edition-ps5-2026-12",
@@ -3411,7 +4917,10 @@
    "price": "Under £14",
    "verified": false,
    "priceNote": "Spotted at £12.95 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-kingdom-come-deliverance-ii-pc-key-2026-12",
@@ -3424,7 +4933,10 @@
    "price": "Under £15",
    "verified": false,
    "priceNote": "Spotted at £13.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "hukd-pc-mega-man-battle-network-legacy-collectio-2026-12",
@@ -3439,7 +4951,10 @@
    "priceNote": "Spotted at £10.63 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1798010/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1798010/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1798010/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-diablo-iv-cross-gen-bundle-xbox-series-x-2026-12",
@@ -3453,7 +4968,10 @@
    "price": "Under £15",
    "verified": false,
    "priceNote": "Spotted at £13.64 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "steam-3240220-2026-12",
@@ -3470,7 +4988,10 @@
    "was": "£29.99",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/library_600x900.jpg",
    "wideImg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
-   "ends": "2027-01-04T18:00:00.000Z"
+   "ends": "2027-01-04T18:00:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-no-man-s-sky-pc-steam-2026-12",
@@ -3485,7 +5006,10 @@
    "priceNote": "Spotted at £11.49 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275850/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275850/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275850/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-the-walking-dead-streets-of-survival-nin-2026-12",
@@ -3501,7 +5025,10 @@
    "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3777850/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3777850/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3777850/header.jpg",
+   "genres": [
+    "Horror"
+   ]
   },
   {
    "id": "hukd-xbox-alan-wake-2-xbox-series-x-s-2026-12",
@@ -3517,7 +5044,10 @@
    "priceNote": "Spotted at £13.19 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://images.greenmangaming.com/42a903dfb6c94863b08bdf5e8379f949/ccab16f42c1c438b856751d5489bec61.jpg",
-   "wideImg": "https://images.greenmangaming.com/42a903dfb6c94863b08bdf5e8379f949/ccab16f42c1c438b856751d5489bec61.jpg"
+   "wideImg": "https://images.greenmangaming.com/42a903dfb6c94863b08bdf5e8379f949/ccab16f42c1c438b856751d5489bec61.jpg",
+   "genres": [
+    "Horror"
+   ]
   },
   {
    "id": "hukd-pc-ratchet-clank-rift-apart-pc-key-2026-12",
@@ -3530,7 +5060,10 @@
    "price": "Under £14",
    "verified": false,
    "priceNote": "Spotted at £12.49 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-star-wars-jedi-survivor-ps5-2026-12",
@@ -3546,7 +5079,10 @@
    "priceNote": "Spotted at £10.49 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1774580/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1774580/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1774580/header.jpg",
+   "genres": [
+    "Action"
+   ]
   },
   {
    "id": "hukd-ps-it-takes-two-ps4-2026-12",
@@ -3562,7 +5098,10 @@
    "priceNote": "Spotted at £13.98 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg",
+   "genres": [
+    "Family & Co-op"
+   ]
   },
   {
    "id": "hukd-switch-red-dead-redemption-nintendo-switch-swit-2026-12",
@@ -3578,7 +5117,10 @@
    "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-screamer-day-one-edition-ps5-chromed-sty-2026-12",
@@ -3592,7 +5134,10 @@
    "price": "Under £16",
    "verified": false,
    "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-screamer-day-one-edition-chromed-style-p-2026-12",
@@ -3606,7 +5151,10 @@
    "price": "Under £16",
    "verified": false,
    "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-switch-nier-automata-the-end-of-yorha-edition-s-2026-12",
@@ -3622,7 +5170,10 @@
    "priceNote": "Spotted at £11.89 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/1x1_NSwitch_NierAutomataTheEndOfYorhaEdition_image500w.jpg",
-   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/2x1_NSwitch_NierAutomataTheEndOfYorhaEdition_image500w.jpg"
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/2x1_NSwitch_NierAutomataTheEndOfYorhaEdition_image500w.jpg",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-xbox-warhammer-40-000-space-marine-2-xbox-ser-2026-12",
@@ -3636,7 +5187,10 @@
    "price": "Under £14",
    "verified": false,
    "priceNote": "Spotted at £12.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "Action"
+   ]
   },
   {
    "id": "hukd-pc-gog-sale-9-000-drm-free-pc-games-e-g-cyb-2026-12",
@@ -3649,7 +5203,10 @@
    "price": "Under £16",
    "verified": false,
    "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "hukd-switch-nintendo-mario-luma-amiibo-sold-by-curry-2026-12",
@@ -3663,7 +5220,10 @@
    "price": "Under £15",
    "verified": false,
    "priceNote": "Spotted at £13.47 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "Family & Co-op"
+   ]
   },
   {
    "id": "hukd-ps-the-last-of-us-2-sony-ps4-game-2026-12",
@@ -3677,7 +5237,10 @@
    "price": "Under £12",
    "verified": false,
    "priceNote": "Spotted at £10.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-ps-borderlands-4-standard-edition-ps5-2026-12",
@@ -3693,7 +5256,10 @@
    "priceNote": "Spotted at £12.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285190/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285190/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285190/header.jpg",
+   "genres": [
+    "Shooter"
+   ]
   },
   {
    "id": "hukd-pc-red-dead-redemption-2-ultimate-edition-p-2026-12",
@@ -3708,7 +5274,10 @@
    "priceNote": "Spotted at £12.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
-   "wideImg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961"
+   "wideImg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "steam-1174180-2026-12",
@@ -3725,7 +5294,10 @@
    "was": "£59.99",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
    "wideImg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961",
-   "ends": "2027-01-04T18:00:00.000Z"
+   "ends": "2027-01-04T18:00:00.000Z",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "steam-1091500-2026-12",
@@ -3742,7 +5314,10 @@
    "was": "£49.99",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg",
    "wideImg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/a757b56d2078be8b09a04e2ad531f1fefafaa129/capsule_616x353.jpg?t=1794474878",
-   "ends": "2027-01-04T18:00:00.000Z"
+   "ends": "2027-01-04T18:00:00.000Z",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": "hukd-xbox-mafia-the-old-country-xbox-series-x-free-2026-12",
@@ -3756,7 +5331,10 @@
    "price": "Under £14",
    "verified": false,
    "priceNote": "Spotted at £12.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-dying-light-the-beast-pc-key-2026-12",
@@ -3769,7 +5347,10 @@
    "price": "Under £16",
    "verified": false,
    "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "Horror"
+   ]
   },
   {
    "id": "hukd-xbox-grand-theft-auto-the-trilogy-the-definit-2026-12",
@@ -3783,7 +5364,10 @@
    "price": "Under £15",
    "verified": false,
    "priceNote": "Spotted at £13.99 on HotUKDeals UK. Check store for live price.",
-   "tier": "u15"
+   "tier": "u15",
+   "genres": [
+    "Indie"
+   ]
   },
   {
    "id": "hukd-pc-sackboy-a-big-adventure-steam-pc-key-2026-12",
@@ -3798,7 +5382,10 @@
    "priceNote": "Spotted at £11.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599660/library_600x900.jpg",
-   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599660/header.jpg"
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599660/header.jpg",
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "silver-palace-codes-2026-12-c",
@@ -4177,19 +5764,6 @@
    "ends": "2026-12-31T23:59:00.000Z",
    "img": "https://www.gamerpower.com/offers/1b/664f58a123dcd.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/664f58a123dcd.jpg"
-  },
-  {
-   "id": "gp-loot-3903",
-   "cat": "money",
-   "kind": "free",
-   "game": "Steam",
-   "name": "Avatar Legends: Tagah Character Pack DLC",
-   "url": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
-   "note": "A new airbender just dropped into the roster.",
-   "ends": "2026-12-27T23:59:00.000Z",
-   "img": "https://www.gamerpower.com/offers/1b/6b2963e6cb90f.jpg",
-   "wideImg": "https://www.gamerpower.com/offers/1b/6b2963e6cb90f.jpg",
-   "was": "~£5.47"
   },
   {
    "id": "fan-bundle-movember-charity-bundle-2026-2026-12",
@@ -4585,6 +6159,19 @@
    "img": "https://www.gamerpower.com/offers/1b/6b2f1005a7835.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6b2f1005a7835.jpg",
    "ends": "2027-01-08T23:59:00.000Z"
+  },
+  {
+   "id": "gp-loot-3903",
+   "cat": "dlc",
+   "kind": "free",
+   "game": "Steam",
+   "name": "Avatar Legends: Tagah Character Pack DLC",
+   "url": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
+   "note": "A new airbender just dropped into the roster.",
+   "was": "~£5.47",
+   "img": "https://www.gamerpower.com/offers/1b/6b2963e6cb90f.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b2963e6cb90f.jpg",
+   "ends": "2026-12-28T23:59:00.000Z"
   }
  ]
 }
