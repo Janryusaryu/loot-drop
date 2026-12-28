@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T02:46:24Z",
+ "checked": "2026-12-28T14:06:10Z",
  "freeWorth": {
   "count": 128,
   "gbp": 473
@@ -19,7 +19,8 @@
    "top": true,
    "genres": [
     "Indie"
-   ]
+   ],
+   "was": "~£11.72"
   },
   {
    "id": "epic-mystery-game-13-holiday-sale-2026-2026-12",
@@ -522,6 +523,300 @@
    "genres": [
     "Indie"
    ]
+  },
+  {
+   "id": "hukd-switch-assassin-s-creed-shadows-switch-2-refurb-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Assassin's Creed Shadows (Switch 2) - Refurbished Very Good. Sold by Amazon Resa",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/assassins-creed-shadows-switch-2-amazon-resale-refurbished-very-good-5076115?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=assassins-creed-shadows-switch-2-amazon-resale-refurbished-very-good-5076115",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £18.00 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Action"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/assassinscreedshadows/1x1_AssassinsCreedShadows_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/assassinscreedshadows/1x1_AssassinsCreedShadows_image500w.jpg"
+  },
+  {
+   "id": "hukd-xbox-cyberpunk-2077-xbox-series-x-s-one-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Cyberpunk 2077 - Xbox Series X/S & One",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/cyberpunk-2077-xbox-series-xs-one-5076019?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=cyberpunk-2077-xbox-series-xs-one-5076019",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £11.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg",
+   "wideImg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/a757b56d2078be8b09a04e2ad531f1fefafaa129/capsule_616x353.jpg?t=1794474878"
+  },
+  {
+   "id": "hukd-pc-control-ultimate-edition-steam-deck-veri-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Control: Ultimate Edition (Steam Deck Verified) PC/Steam",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/control-ultimate-edition-steam-deck-verified-pcsteam-5076016?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=control-ultimate-edition-steam-deck-verified-pcsteam-5076016",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £2.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669870/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669870/header.jpg"
+  },
+  {
+   "id": "hukd-ps-nioh-3-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Nioh 3 (PS5)",
+   "store": "The Game Collection",
+   "url": "https://www.hotukdeals.com/deals/nioh-3-ps5-5075981?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=nioh-3-ps5-5075981",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £21",
+   "verified": false,
+   "priceNote": "Spotted at £19.95 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3681010/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3681010/header.jpg"
+  },
+  {
+   "id": "hukd-switch-crysis-remastered-trilogy-switch-eu-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Crysis Remastered Trilogy Switch (EU) Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/crysis-remastered-trilogy-switch-eu-key-5075918?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=crysis-remastered-trilogy-switch-eu-key-5075918",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-ps-mad-max-ps4-playable-on-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Mad Max - PS4 (Playable on PS5)",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/mad-max-ps4-ps5-5075917?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=mad-max-ps4-ps5-5075917",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/234140/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/234140/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-robocop-rogue-city-unfinished-business-x-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "RoboCop: Rogue City - Unfinished Business Xbox Series X|S/PC (UK) Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/robocop-rogue-city-unfinished-business-xbox-series-xspc-uk-key-5075912?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=robocop-rogue-city-unfinished-business-xbox-series-xspc-uk-key-5075912",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £11.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-flower-steam-deck-verified-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Flower (Steam Deck Verified) - PC/Steam",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/flower-steam-deck-verified-pcsteam-5075910?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=flower-steam-deck-verified-pcsteam-5075910",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.79 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/966330/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/966330/header.jpg"
+  },
+  {
+   "id": "hukd-pc-sonic-racing-crossworlds-pc-steam-europe-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Sonic Racing: CrossWorlds PC / Steam (Europe & UK) Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/sonic-racing-crossworlds-pc-europe-uk-key-5075907?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=sonic-racing-crossworlds-pc-europe-uk-key-5075907",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £21",
+   "verified": false,
+   "priceNote": "Spotted at £19.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op",
+    "Racing"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2486820/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2486820/header.jpg"
+  },
+  {
+   "id": "hukd-ps-days-gone-ps4-used-no-dlc-free-c-c-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Days Gone (PS4) - Used - No DLC - Free C&C",
+   "store": "CeX",
+   "url": "https://www.hotukdeals.com/deals/days-gone-ps4-used-no-dlc-free-cc-5075896?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=days-gone-ps4-used-no-dlc-free-cc-5075896",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £10.00 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-ps-elden-ring-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Elden Ring (PS5)",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/elden-ring-ps5-5075886?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=elden-ring-ps5-5075886",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg"
+  },
+  {
+   "id": "hukd-pc-remnant-ii-ultimate-edition-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Remnant II Ultimate Edition PC Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/remnant-ii-ultimate-edition-pc-ps589-at-steam-5075876?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=remnant-ii-ultimate-edition-pc-ps589-at-steam-5075876",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.89 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1282100/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg"
+  },
+  {
+   "id": "hukd-ps-ace-combat-7-skies-unknown-ps4-used-very-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Ace Combat 7: Skies Unknown - PS4 - Used: Very Good w/Code, Sold by musicMagpie ",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/ace-combat-7-skies-unknown-ps4-used-very-good-wcode-sold-by-musicmagpie-shop-5075855?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ace-combat-7-skies-unknown-ps4-used-very-good-wcode-sold-by-musicmagpie-shop-5075855",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £14.01 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/502500/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/502500/header.jpg"
+  },
+  {
+   "id": "hukd-ps-ace-combat-7-skies-unknown-ps4-psvr-top--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Ace Combat 7: Skies Unknown (PS4 / PSVR) / Top Gun Maverick Edition (PS4) £19.85",
+   "store": "Hit",
+   "url": "https://www.hotukdeals.com/deals/ace-combat-7-skies-unknown-ps4-psvr-ps1985-top-gun-maverick-edition-ps4-xbox-ps1849-5075850?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ace-combat-7-skies-unknown-ps4-psvr-ps1985-top-gun-maverick-edition-ps4-xbox-ps1849-5075850",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £14.79 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/502500/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/502500/header.jpg"
+  },
+  {
+   "id": "hukd-switch-nicktoons-the-dice-of-destiny-nintendo-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Nicktoons & The Dice of Destiny (Nintendo Switch 2)",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/nicktoons-the-dice-of-destiny-nintendo-switch-2-5075835?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=nicktoons-the-dice-of-destiny-nintendo-switch-2-5075835",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £16.60 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/nicktoonsandthediceofdestiny/1x1_NicktoonsAndTheDiceOfDestiny_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/nicktoonsandthediceofdestiny/1x1_NicktoonsAndTheDiceOfDestiny_image500w.jpg"
+  },
+  {
+   "id": "hukd-ps-blades-of-fire-d1-edition-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Blades of Fire - D1 Edition - PS5",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/blades-of-fire-d1-edition-ps5-5075800?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=blades-of-fire-d1-edition-ps5-5075800",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £12.30 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-mega-man-11-pc-steam-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Mega Man 11 (PC Steam Key)",
+   "store": "Greenman Gaming",
+   "url": "https://www.hotukdeals.com/deals/mega-man-11-pc-steam-key-ps319-at-green-man-gaming-was-ps2498-87-off-5075789?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=mega-man-11-pc-steam-key-ps319-at-green-man-gaming-was-ps2498-87-off-5075789",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.19 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/742300/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/742300/header.jpg"
   },
   {
    "id": "cs-hitman-2-silent-assassin-2026-12",
@@ -5460,8 +5755,14 @@
    "game": "Genshin Impact",
    "name": "240 Primogems",
    "url": "https://www.prydwen.gg/genshin-impact/codes",
-   "note": "9 active codes. Auto-checked daily.",
+   "note": "10 active codes. Auto-checked daily.",
    "codes": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "gives": "Mora ×20000, Grace of Everwinter ×1",
+     "url": "https://genshin.hoyoverse.com/en/gift?code=HAPPYNEWYEAR",
+     "type": "new"
+    },
     {
      "code": "AMONGSNEZHNAYA",
      "gives": "Mora ×20000, Hero's Wit ×3",
