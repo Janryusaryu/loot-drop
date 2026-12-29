@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T00:58:07Z",
+ "checked": "2026-12-29T04:37:15Z",
  "freeWorth": {
   "count": 126,
   "gbp": 472
@@ -19,7 +19,8 @@
    "top": true,
    "genres": [
     "Indie"
-   ]
+   ],
+   "was": "~£31.31"
   },
   {
    "id": "epic-mystery-game-13-holiday-sale-2026-2026-12",
@@ -503,6 +504,57 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "cs-far-away-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Far Away",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1250760/",
+   "note": "55% off. Very Positive on Steam.",
+   "price": "£4.94",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£10.99",
+   "fans": 7630,
+   "rating": 94,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250760/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1250760/header.jpg",
+   "low": true,
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-mafia-trilogy-pc-steam-key-7-99-at-loade-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Mafia Trilogy PC Steam Key £7.99 at Loaded (includes Mafia Definitive Edition, M",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/mafia-trilogy-pc-steam-key-ps799-at-loaded-includes-mafia-definitive-edition-mafia-ii-definitive-edition-and-mafia-iii-definitive-edition-5076569?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=mafia-trilogy-pc-steam-key-ps799-at-loaded-includes-mafia-definitive-edition-mafia-ii-definitive-edition-and-mafia-iii-definitive-edition-5076569",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £7.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-vicks-vicv1300-personal-steam-inhaler-w--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "VICKS VICV1300 Personal Steam Inhaler - W/Code",
+   "store": "Currys",
+   "url": "https://www.hotukdeals.com/deals/vicks-vicv1300-personal-steam-inhaler-5076450?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=vicks-vicv1300-personal-steam-inhaler-5076450",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.67 on HotUKDeals UK. Check store for live price.",
    "genres": [
     "Indie"
    ]
