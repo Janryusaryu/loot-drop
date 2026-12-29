@@ -1,37 +1,36 @@
 {
- "checked": "2026-12-29T13:27:27Z",
+ "checked": "2026-12-29T22:40:16Z",
  "freeWorth": {
-  "count": 126,
-  "gbp": 472
+  "count": 124,
+  "gbp": 450
  },
  "items": [
   {
-   "id": "epic-alien-isolation-2026-12",
+   "id": "epic-the-survivalists-2026-12",
    "cat": "game",
    "kind": "free",
-   "name": "Alien: Isolation",
+   "name": "The Survivalists",
    "store": "Epic",
-   "url": "https://store.epicgames.com/en-US/p/alien-isolation",
+   "url": "https://store.epicgames.com/en-US/p/the-survivalists-a43bfc",
    "note": "Free to keep on Epic Games Store.",
-   "ends": "2026-12-29T16:00:00.000Z",
-   "img": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S6-1200x1600-af00adc8f67a7c6138cce183ac1e9503.jpg",
-   "wideImg": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
+   "ends": "2026-12-30T16:00:00.000Z",
+   "img": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-hn0bd.png",
+   "wideImg": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
    "top": true,
    "genres": [
-    "Indie"
-   ],
-   "was": "~£31.31"
+    "Strategy"
+   ]
   },
   {
-   "id": "epic-mystery-game-13-holiday-sale-2026-2026-12",
+   "id": "epic-mystery-game-15-holiday-sale-2026-2026-12",
    "cat": "game",
    "kind": "free",
-   "name": "Mystery Game 13 - Holiday Sale 2026",
+   "name": "Mystery Game 15 - Holiday Sale 2026",
    "store": "Epic",
    "url": "https://store.epicgames.com/en-US/free-games",
    "note": "24 hours only.",
-   "starts": "2026-12-28T16:00:00.000Z",
-   "ends": "2026-12-29T16:00:00.000Z",
+   "starts": "2026-12-30T16:00:00.000Z",
+   "ends": "2026-12-31T16:00:00.000Z",
    "art": "mystery",
    "genres": [
     "Indie"
@@ -507,6 +506,302 @@
    "genres": [
     "Indie"
    ]
+  },
+  {
+   "id": "switch-smash-buddies-tennis-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Smash Buddies Tennis",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Smash-Buddies-Tennis-3275123.html",
+   "note": "95% off on UK eShop. Switch deal.",
+   "price": "£0.89",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£17.99",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/fdconjewrl5awdkpvaio",
+   "wideImg": "https://assets.nintendo.eu/image/private/f_auto,q_auto,w_500/fdconjewrl5awdkpvaio"
+  },
+  {
+   "id": "hukd-switch-riki-8bit-game-collection-for-nintendo-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "RIKI 8Bit Game Collection - for Nintendo Switch with code. Sold by Rarewaves Out",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/riki-8bit-game-collection-for-nintendo-switch-nintendo-switch-5077164?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=riki-8bit-game-collection-for-nintendo-switch-nintendo-switch-5077164",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £14.04 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/riki8bitgamecollection/1x1_Riki8BitGameCollection_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/riki8bitgamecollection/2x1_Riki8BitGameCollection_image500w.jpg"
+  },
+  {
+   "id": "hukd-pc-wayfinder-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Wayfinder - PC / Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/wayfinder-pc-5077117?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=wayfinder-pc-5077117",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £1.88 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1171690/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1171690/header.jpg"
+  },
+  {
+   "id": "hukd-pc-canine-steam-pc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Canine (Steam PC)",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/canine-steam-pc-5077115?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=canine-steam-pc-5077115",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2334780/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2334780/header.jpg"
+  },
+  {
+   "id": "hukd-ps-lego-marvel-collection-ps4-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "LEGO Marvel Collection (PS4)",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/3-marvel-ps4-games-5077105?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=3-marvel-ps4-games-5077105",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op"
+   ]
+  },
+  {
+   "id": "hukd-pc-high-on-life-2-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "High On Life 2 - PC Steam",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/high-on-life-2-pc-steam-5077101?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=high-on-life-2-pc-steam-5077101",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £18.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2069250/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2069250/header.jpg"
+  },
+  {
+   "id": "hukd-pc-tekken-8-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Tekken 8 - PC Steam",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/tekken-8-pc-steam-5077100?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=tekken-8-pc-steam-5077100",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £12.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Action"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1778820/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1778820/header.jpg"
+  },
+  {
+   "id": "hukd-ps-five-nights-at-freddy-s-secret-of-the-mi-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Five Nights at Freddy’s: Secret of the Mimic - PS5",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/five-nights-at-freddys-secret-of-the-mimic-ps5-5077079?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=five-nights-at-freddys-secret-of-the-mimic-ps5-5077079",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215390/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215390/header.jpg"
+  },
+  {
+   "id": "hukd-pc-grand-theft-auto-v-enhanced-pc-rockstar--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Grand Theft Auto V Enhanced PC - Rockstar Games Launcher Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/grand-theft-auto-v-enhanced-pc-rockstar-games-launcher-key-5077042?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=grand-theft-auto-v-enhanced-pc-rockstar-games-launcher-key-5077042",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-ps-heading-out-deluxe-edition-ps5-with-ps-p-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Heading Out - Deluxe Edition (PS5) with PS Plus",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/heading-out-deluxe-edition-ps5-with-ps-plus-5077017?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=heading-out-deluxe-edition-ps5-with-ps-plus-5077017",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.29 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-xbox-aeon-drive-xbox-one-xbox-series-x-s-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Aeon Drive - XBOX One / XBOX Series X|S",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/aeon-drive-xbox-one-xbox-series-xs-5076949?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=aeon-drive-xbox-one-xbox-series-xs-5076949",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.19 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1252240/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1252240/header.jpg"
+  },
+  {
+   "id": "hukd-switch-warhammer-40-000-boltgun-nintendo-switch-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Warhammer 40,000: Boltgun - Nintendo switch",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/warhammer-40000-boltgun-nintendo-switch-5076892?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=warhammer-40000-boltgun-nintendo-switch-5076892",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.39 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Action"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2005010/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2005010/header.jpg"
+  },
+  {
+   "id": "hukd-ps-lego-horizon-adventures-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "LEGO Horizon Adventures - PS5",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/lego-horizon-adventures-ps5-5076890?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lego-horizon-adventures-ps5-5076890",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £9.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2428810/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2428810/header.jpg"
+  },
+  {
+   "id": "hukd-switch-guacamelee-super-turbo-championship-edit-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Guacamelee! Super Turbo Championship Edition - Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/guacamelee-super-turbo-championship-edition-5076880?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=guacamelee-super-turbo-championship-edition-5076880",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £2.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275390/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275390/header.jpg"
+  },
+  {
+   "id": "hukd-switch-virtua-fighter-5-r-e-v-o-world-stage-nin-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Virtua Fighter 5 R.E.V.O. World Stage - Nintendo Switch 2",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/virtua-fighter-5-revo-world-stage-nintendo-switch-2-5076878?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=virtua-fighter-5-revo-world-stage-nintendo-switch-2-5076878",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £7.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3112260/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3112260/header.jpg"
+  },
+  {
+   "id": "hukd-switch-subnautica-nintendo-switch-game-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Subnautica - Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/subnautica-nintendo-switch-5076874?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=subnautica-nintendo-switch-5076874",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1962700/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1962700/header.jpg"
+  },
+  {
+   "id": "hukd-switch-moss-the-forgotten-relic-nintendo-switch-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Moss: The Forgotten Relic - Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/moss-the-forgotten-relic-5076873?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=moss-the-forgotten-relic-5076873",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £11.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/mosstheforgottenrelic/1x1_MossTheForgottenRelic_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/mosstheforgottenrelic/1x1_MossTheForgottenRelic_image500w.jpg"
   },
   {
    "id": "hukd-switch-queen-s-domain-nintendo-switch-2-2026-12",
@@ -6432,7 +6727,7 @@
    "game": "Genshin Impact",
    "name": "240 Primogems",
    "url": "https://www.prydwen.gg/genshin-impact/codes",
-   "note": "11 active codes. Auto-checked daily.",
+   "note": "9 active codes. Auto-checked daily.",
    "codes": [
     {
      "code": "HAPPYNEWYEAR",
@@ -6477,22 +6772,10 @@
      "type": "new"
     },
     {
-     "code": "PJ2KEBRAYSRM",
-     "gives": "60 Primogems",
-     "url": "https://genshin.hoyoverse.com/en/gift?code=PJ2KEBRAYSRM",
-     "type": "older"
-    },
-    {
      "code": "ANASTASYA",
      "gives": "Mora ×20000, Hero's Wit ×2",
      "url": "https://genshin.hoyoverse.com/en/gift?code=ANASTASYA",
      "type": "new"
-    },
-    {
-     "code": "QYJWFB784MFL",
-     "gives": "60 Primogems",
-     "url": "https://genshin.hoyoverse.com/en/gift?code=QYJWFB784MFL",
-     "type": "older"
     },
     {
      "code": "GS73XIABBB",
