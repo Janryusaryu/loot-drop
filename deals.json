@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T04:37:15Z",
+ "checked": "2026-12-29T13:27:27Z",
  "freeWorth": {
   "count": 126,
   "gbp": 472
@@ -504,6 +504,320 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-switch-queen-s-domain-nintendo-switch-2-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Queen's Domain - Nintendo Switch 2",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/queens-domain-5076866?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=queens-domain-5076866",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £13.39 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/header.jpg"
+  },
+  {
+   "id": "hukd-pc-remnant-ii-ultimate-edition-standard-edi-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Remnant II - Ultimate Edition / Standard Edition £2.99 (PC Steam)",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/remnant-ii-ultimate-edition-standard-edition-ps299-pc-steam-5076829?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=remnant-ii-ultimate-edition-standard-edition-ps299-pc-steam-5076829",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1282100/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg"
+  },
+  {
+   "id": "hukd-pc-ruined-king-a-league-of-legends-story-st-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Ruined King: A League of Legends Story - Steam/PC",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/ruined-king-a-league-of-legends-story-steampc-5076793?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ruined-king-a-league-of-legends-story-steampc-5076793",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.24 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Adventure"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1276790/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1276790/header.jpg"
+  },
+  {
+   "id": "hukd-switch-shotgun-king-the-final-checkmate-nintend-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Shotgun King: The Final Checkmate (Nintendo Switch Game)",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/shotgun-king-the-final-checkmate-nintendo-switch-5076789?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=shotgun-king-the-final-checkmate-nintendo-switch-5076789",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £18.59 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1972440/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1972440/header.jpg"
+  },
+  {
+   "id": "hukd-pc-quake-includes-free-dawn-of-the-machine--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Quake (Includes Free Dawn of the Machine Expansion) - PC/Steam",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/quake-includes-free-dawn-of-the-machine-expansion-pcsteam-5076721?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=quake-includes-free-dawn-of-the-machine-expansion-pcsteam-5076721",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.59 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2320/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2320/header.jpg"
+  },
+  {
+   "id": "hukd-pc-lego-city-undercover-pc-w-code-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "LEGO CITY Undercover - PC - W/Code",
+   "store": "ShopTo",
+   "url": "https://www.hotukdeals.com/deals/lego-city-undercover-pc-5076718?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lego-city-undercover-pc-5076718",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.69 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op"
+   ]
+  },
+  {
+   "id": "hukd-pc-lost-judgment-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Lost Judgment - PC/Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/lost-judgment-pcsteam-5076719?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lost-judgment-pcsteam-5076719",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2058190/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2058190/header.jpg"
+  },
+  {
+   "id": "hukd-pc-zombie-army-4-dead-war-pc-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Zombie Army 4: Dead War PC Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/zombie-army-4-dead-war-pc-key-5076706?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=zombie-army-4-dead-war-pc-key-5076706",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.09 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Horror"
+   ]
+  },
+  {
+   "id": "hukd-pc-gothic-1-remake-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Gothic 1: Remake - PC/Steam",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/gothic-1-remake-pcsteam-5076705?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=gothic-1-remake-pcsteam-5076705",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £18.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1297900/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1297900/header.jpg"
+  },
+  {
+   "id": "hukd-pc-death-stranding-director-s-cut-steam-dec-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Death Stranding : Director's Cut (Steam Deck Verified) PC/Steam w/Code",
+   "store": "ShopTo",
+   "url": "https://www.hotukdeals.com/deals/death-stranding-directors-cut-steam-deck-verified-pcsteam-wcode-5076675?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=death-stranding-directors-cut-steam-deck-verified-pcsteam-wcode-5076675",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.42 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-ps-helldivers-2-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Helldivers 2 (PS5)",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/helldivers-2-ps5-5076671?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=helldivers-2-ps5-5076671",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £13.97 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg"
+  },
+  {
+   "id": "hukd-ps-lost-soul-aside-ps5-free-c-c-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Lost Soul Aside - PS5 (free C&C)",
+   "store": "Currys",
+   "url": "https://www.hotukdeals.com/deals/lost-soul-aside-ps5-5076637?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lost-soul-aside-ps5-5076637",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £7.97 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3378960/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3378960/header.jpg"
+  },
+  {
+   "id": "hukd-ps-helldivers-2-ps5-free-c-c-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Helldivers 2 - (PS5) - Free C&C",
+   "store": "Currys",
+   "url": "https://www.hotukdeals.com/deals/helldivers-2-ps5-5076635?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=helldivers-2-ps5-5076635",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £13.97 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-switch-blazblue-centralfiction-special-edition--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Blazblue Centralfiction Special Edition (Nintendo Switch Game)",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/blazblue-centralfiction-special-edition-nintendo-switch-5076599?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=blazblue-centralfiction-special-edition-nintendo-switch-5076599",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/586140/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/586140/header.jpg"
+  },
+  {
+   "id": "hukd-pc-pc-steam-metal-gear-solid-v-the-definiti-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "[PC-Steam] METAL GEAR SOLID V: The Definitive Experience - PEGI 16 - with code",
+   "store": "ShopTo",
+   "url": "https://www.hotukdeals.com/deals/pc-steam-metal-gear-solid-v-the-definitive-experience-or-metal-gear-solid-master-collection-vol-1-ps903-pegi-16-with-code-5076578?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=pc-steam-metal-gear-solid-v-the-definitive-experience-or-metal-gear-solid-master-collection-vol-1-ps903-pegi-16-with-code-5076578",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.04 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-ryse-son-of-rome-steam-deck-verified-pc--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Ryse : Son of Rome (Steam Deck Verified) PC/Steam w/Code",
+   "store": "ShopTo",
+   "url": "https://www.hotukdeals.com/deals/ryse-son-of-rome-steam-deck-verified-pcsteam-wcode-5076533?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ryse-son-of-rome-steam-deck-verified-pcsteam-wcode-5076533",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £1.95 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-xbox-spyro-a-realm-beyond-deluxe-edition-upgr-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Spyro: A Realm Beyond - Deluxe Edition Upgrade (Pre-order) - Included with Xbox ",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/xbox-deluxe-edition-upgrade-you-get-to-play-on-30th-march-3-days-early-game-is-included-with-xbox-game-pass-5076584?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=xbox-deluxe-edition-upgrade-you-get-to-play-on-30th-march-3-days-early-game-is-included-with-xbox-game-pass-5076584",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.00 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-pc-steam-deck-disco-elysium-the-final-cu-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "[PC/Steam Deck] Disco Elysium: The Final Cut + Control Ultimate Edition Bundle -",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/pcsteam-deck-disco-elysium-the-final-cut-control-ultimate-edition-bundle-pegi-1816-5076581?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=pcsteam-deck-disco-elysium-the-final-cut-control-ultimate-edition-bundle-pegi-1816-5076581",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.83 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/header.jpg"
+  },
+  {
+   "id": "hukd-pc-mafia-trilogy-pc-steam-key-includes-mafi-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Mafia Trilogy PC Steam Key (includes Mafia Definitive Edition, Mafia II Definiti",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/mafia-trilogy-pc-steam-key-ps799-at-loaded-includes-mafia-definitive-edition-mafia-ii-definitive-edition-and-mafia-iii-definitive-edition-5076569?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=mafia-trilogy-pc-steam-key-ps799-at-loaded-includes-mafia-definitive-edition-mafia-ii-definitive-edition-and-mafia-iii-definitive-edition-5076569",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £7.99 on HotUKDeals UK. Check store for live price.",
    "genres": [
     "Indie"
    ]
@@ -6118,12 +6432,18 @@
    "game": "Genshin Impact",
    "name": "240 Primogems",
    "url": "https://www.prydwen.gg/genshin-impact/codes",
-   "note": "10 active codes. Auto-checked daily.",
+   "note": "11 active codes. Auto-checked daily.",
    "codes": [
     {
      "code": "HAPPYNEWYEAR",
      "gives": "Mora ×20000, Grace of Everwinter ×1",
      "url": "https://genshin.hoyoverse.com/en/gift?code=HAPPYNEWYEAR",
+     "type": "new"
+    },
+    {
+     "code": "TSARITSA",
+     "gives": "Primogem ×30, Mora ×20000",
+     "url": "https://genshin.hoyoverse.com/en/gift?code=TSARITSA",
      "type": "new"
     },
     {
