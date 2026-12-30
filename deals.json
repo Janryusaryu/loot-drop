@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T03:27:30Z",
+ "checked": "2026-12-30T12:44:31Z",
  "freeWorth": {
   "count": 123,
   "gbp": 448
@@ -491,6 +491,237 @@
    "genres": [
     "Indie"
    ]
+  },
+  {
+   "id": "cs-chorus-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Chorus",
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1153640/",
+   "note": "95% off. Very Positive on Steam.",
+   "price": "£1.09",
+   "verified": true,
+   "priceNote": "Verified UK Steam price.",
+   "was": "£21.99",
+   "fans": 2408,
+   "rating": 81,
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1153640/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1153640/header.jpg",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-switch-cave-story-nintendo-switch-game-south-af-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Cave Story+ Nintendo Switch Game - South Africa eShop",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/cave-story-south-africa-eshop-ps569-5077548?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=cave-story-south-africa-eshop-ps569-5077548",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.69 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Adventure"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200900/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200900/header.jpg"
+  },
+  {
+   "id": "hukd-switch-pac-land-arcade-archives-nintendo-switch-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Pac-Land (Arcade Archives) Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/pac-land-arcade-archives-nintendo-switch-5077511?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=pac-land-arcade-archives-nintendo-switch-5077511",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £4.40 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/03_teaser_module_1_square/games_3/virtual_console_wii_u_2/TM_WiiUVC_PacLand_image500w.png",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/virtual_console_wii_u_7/SI_WiiUVC_PacLand_image500w.jpg"
+  },
+  {
+   "id": "hukd-ps-minecraft-legends-deluxe-edition-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Minecraft Legends - Deluxe Edition - PS5",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/minecraft-legends-deluxe-edition-ps5-5077506?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=minecraft-legends-deluxe-edition-ps5-5077506",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1928870/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1928870/header.jpg"
+  },
+  {
+   "id": "hukd-switch-itorah-nintendo-switch-game-digital-down-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Itorah (Nintendo Switch Game, Digital Download) - PEGI 7",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/itorah-nintendo-switch-game-digital-download-pegi-7-5077476?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=itorah-nintendo-switch-game-digital-download-pegi-7-5077476",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.89 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_Itorah_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_Itorah_image500w.jpg"
+  },
+  {
+   "id": "hukd-pc-tainted-grail-conquest-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Tainted Grail: Conquest - PC Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/tainted-grail-conquest-pc-5077475?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=tainted-grail-conquest-pc-5077475",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.54 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1199030/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1199030/header.jpg"
+  },
+  {
+   "id": "hukd-switch-figment-nintendo-switch-game-digital-dow-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Figment (Nintendo Switch Game, Digital Download) - PEGI 12",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/figment-nintendo-switch-digital-download-pegi-12-5077473?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=figment-nintendo-switch-digital-download-pegi-12-5077473",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.89 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_Figment_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_Figment_image500w.jpg"
+  },
+  {
+   "id": "hukd-ps-like-a-dragon-pirate-yakuza-in-hawaii-ps-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Like a Dragon: Pirate Yakuza in Hawaii (PS5)",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/like-a-dragon-pirate-yakuza-in-hawaii-playstation-5-5077426?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=like-a-dragon-pirate-yakuza-in-hawaii-playstation-5-5077426",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £17.95 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Action"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3061810/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3061810/header.jpg"
+  },
+  {
+   "id": "hukd-ps-sonic-superstars-ps4-sold-by-evergame-fb-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Sonic Superstars PS4 - Sold by EVERGAME / FBA",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/sonic-superstars-for-playstation-4-5077413?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=sonic-superstars-for-playstation-4-5077413",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £14.93 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op"
+   ]
+  },
+  {
+   "id": "hukd-ps-marvel-s-guardians-of-the-galaxy-ps5-use-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Marvel's Guardians of the Galaxy - PS5 - Used: Very Good - w/code - sold by musi",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/marvels-guardians-of-the-galaxy-ps5-used-very-good-wcode-sold-by-musicmagpie-shop-5077409?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=marvels-guardians-of-the-galaxy-ps5-used-very-good-wcode-sold-by-musicmagpie-shop-5077409",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £13.09 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/header.jpg"
+  },
+  {
+   "id": "hukd-ps-marvel-s-guardians-of-the-galaxy-ps4-use-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Marvel's Guardians of the Galaxy - PS4 - Used: Very Good - sold by musicMagpie S",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/marvels-guardians-of-the-galaxy-ps4-used-very-good-sold-by-musicmagpie-shop-5077406?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=marvels-guardians-of-the-galaxy-ps4-used-very-good-sold-by-musicmagpie-shop-5077406",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £9.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/header.jpg"
+  },
+  {
+   "id": "hukd-switch-nintendo-selects-nintendogs-cats-french--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Nintendo Selects - Nintendogs + Cats (French Bulldog + New Friend (Nintendo 3DS)",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/nintendo-selects-nintendogs-cats-french-bulldog-new-friend-nintendo-3ds-5077247?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=nintendo-selects-nintendogs-cats-french-bulldog-new-friend-nintendo-3ds-5077247",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £12.07 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-switch-the-end-is-nigh-nintendo-switch-game-peg-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "The End Is Nigh (Nintendo Switch Game) - PEGI 16",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/the-end-is-nigh-nintendo-switch-game-pegi-16-5077304?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-end-is-nigh-nintendo-switch-game-pegi-16-5077304",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £4.45 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/583470/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/583470/header.jpg"
   },
   {
    "id": "hukd-switch-five-nights-at-freddy-s-into-the-pit-nin-2026-12",
@@ -7097,12 +7328,18 @@
    "game": "Zenless Zone Zero",
    "name": "280 Polychrome",
    "url": "https://www.icy-veins.com/zenless-zone-zero/redemption-codes",
-   "note": "8 active codes. Auto-checked daily.",
+   "note": "9 active codes. Auto-checked daily.",
    "codes": [
     {
      "code": "SEASUNBRINGER",
      "gives": "In-game rewards",
      "url": "https://zenless.hoyoverse.com/redemption?code=SEASUNBRINGER",
+     "type": "new"
+    },
+    {
+     "code": "WITHCECILIA",
+     "gives": "Polychrome ×300, Senior Investigator Log ×2",
+     "url": "https://zenless.hoyoverse.com/redemption?code=WITHCECILIA",
      "type": "new"
     },
     {
