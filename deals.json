@@ -1,26 +1,41 @@
 {
- "checked": "2026-12-30T12:44:31Z",
+ "checked": "2026-12-30T22:44:14Z",
  "freeWorth": {
-  "count": 123,
-  "gbp": 448
+  "count": 124,
+  "gbp": 468
  },
  "items": [
   {
-   "id": "epic-the-survivalists-2026-12",
+   "id": "epic-another-crab-s-treasure-2026-12",
    "cat": "game",
    "kind": "free",
-   "name": "The Survivalists",
+   "name": "Another Crab's Treasure",
    "store": "Epic",
-   "url": "https://store.epicgames.com/en-US/p/the-survivalists-a43bfc",
+   "url": "https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46",
    "note": "Free to keep on Epic Games Store.",
-   "ends": "2026-12-30T16:00:00.000Z",
-   "img": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-hn0bd.png",
-   "wideImg": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
+   "ends": "2026-12-31T16:00:00.000Z",
+   "img": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-1n70t.jpg",
+   "wideImg": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
    "top": true,
    "genres": [
-    "Strategy"
-   ],
-   "was": "~£19.58"
+    "Indie"
+   ]
+  },
+  {
+   "id": "gp-3921",
+   "cat": "game",
+   "kind": "free",
+   "name": "Anna's Quest",
+   "store": "GOG",
+   "url": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
+   "note": "Anna's Quest is a hand-drawn point-and-click adventure and it's free on GOG right now.",
+   "was": "~£15.67",
+   "img": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
+   "ends": "2027-01-02T23:59:00.000Z",
+   "genres": [
+    "Adventure"
+   ]
   },
   {
    "id": "epic-mystery-game-15-holiday-sale-2026-2026-12",
@@ -491,6 +506,273 @@
    "genres": [
     "Indie"
    ]
+  },
+  {
+   "id": "hukd-pc-ikaruga-pc-steam-deck-verified-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Ikaruga (PC/Steam Deck Verified)",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/ikaruga-pcsteam-deck-verified-5078070?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ikaruga-pcsteam-deck-verified-5078070",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253750/header.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253750/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-death-stranding-director-s-cut-xbox-seri-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Death Stranding Director's Cut, Xbox Series X|S",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/death-stranding-directors-cut-xbox-series-xs-5078017?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=death-stranding-directors-cut-xbox-series-xs-5078017",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.74 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://sttc.gamersgate.com/images/product/death-stranding-collection/cover-180-48bc10.jpg",
+   "wideImg": "https://sttc.gamersgate.com/images/product/death-stranding-collection/cover-180-48bc10.jpg"
+  },
+  {
+   "id": "hukd-pc-ducktales-remastered-pc-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Ducktales: Remastered PC Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/ducktales-remastered-pc-key-5078011?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ducktales-remastered-pc-key-5078011",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £1.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-untitled-goose-game-steam-deck-verified--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Untitled Goose Game (Steam Deck Verified) - PC/Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/untitled-goose-game-steam-deck-verified-pcsteam-5078009?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=untitled-goose-game-steam-deck-verified-pcsteam-5078009",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.39 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/837470/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/837470/header.jpg"
+  },
+  {
+   "id": "hukd-pc-tom-clancy-s-ghost-recon-wildlands-pc-st-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Tom Clancy's Ghost Recon Wildlands - PC/Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/tom-clancys-ghost-recon-wildlands-pcsteam-5078005?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=tom-clancys-ghost-recon-wildlands-pcsteam-5078005",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/460930/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/460930/header.jpg"
+  },
+  {
+   "id": "hukd-pc-persona-3-reload-pc-europe-uk-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Persona 3 Reload PC (Europe & UK) Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/persona-3-reload-pc-europe-uk-key-5078002?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=persona-3-reload-pc-europe-uk-key-5078002",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £10.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ]
+  },
+  {
+   "id": "hukd-pc-sonic-superstars-pc-europe-uk-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Sonic Superstars PC (Europe & UK) Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/sonic-superstars-pc-europe-uk-key-5077999?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=sonic-superstars-pc-europe-uk-key-5077999",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.09 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op"
+   ]
+  },
+  {
+   "id": "hukd-ps-system-shock-ps5-ps4-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "System Shock - PS5/PS4",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/system-shock-ps5ps4-5077997?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=system-shock-ps5ps4-5077997",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £10.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/482400/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/482400/header.jpg"
+  },
+  {
+   "id": "hukd-switch-radiant-silvergun-nintendo-switch-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Radiant Silvergun (Nintendo Switch)",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/radiant-silvergun-nintendo-switch-5077847?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=radiant-silvergun-nintendo-switch-5077847",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.11 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2450820/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2450820/header.jpg"
+  },
+  {
+   "id": "hukd-ps-horizon-zero-dawn-ps4-used-free-c-c-5-ye-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Horizon: Zero Dawn PS4 - Used Free C&C + 5 Year Warranty",
+   "store": "CeX",
+   "url": "https://www.hotukdeals.com/deals/horizon-zero-dawn-ps4-free-cc-5-year-warranty-5077827?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=horizon-zero-dawn-ps4-free-cc-5-year-warranty-5077827",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.00 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-xbox-south-of-the-circle-xbox-one-xbox-series-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "South of the Circle - XBOX One / XBOX Series X|S / XBOX Cloud Gaming",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/south-of-the-circle-xbox-one-xbox-series-xs-xbox-cloud-gaming-5077818?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=south-of-the-circle-xbox-one-xbox-series-xs-xbox-cloud-gaming-5077818",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.68 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1811040/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1811040/header.jpg"
+  },
+  {
+   "id": "hukd-pc-resident-evil-4-pc-steam-w-code-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Resident Evil 4 - PC/Steam W/Code",
+   "store": "ShopTo",
+   "url": "https://www.hotukdeals.com/deals/resident-evil-4-pcsteam-wcode-5077802?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=resident-evil-4-pcsteam-wcode-5077802",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.89 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Horror"
+   ]
+  },
+  {
+   "id": "hukd-xbox-creatures-of-ava-pegi-7-xbox-series-x-s--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Creatures of Ava [PEGI 7] - XBOX Series X|S / PC / XBOX Cloud Gaming / Handheld",
+   "store": "Xbox",
+   "url": "https://www.hotukdeals.com/deals/creatures-of-ava-pegi-7-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5077806?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=creatures-of-ava-pegi-7-xbox-series-xs-pc-xbox-cloud-gaming-handheld-5077806",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £4.19 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2304440/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2304440/header.jpg"
+  },
+  {
+   "id": "hukd-ps-marvels-spider-man-miles-morales-ps5-use-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Marvels Spider-Man Miles Morales - PS5 - Used Very Good - W/Code - Sold by music",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/marvels-spider-man-miles-morales-ps5-used-very-good-wcode-sold-by-musicmagpie-5077801?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=marvels-spider-man-miles-morales-ps5-used-very-good-wcode-sold-by-musicmagpie-5077801",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £11.50 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Action"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817190/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817190/header.jpg"
+  },
+  {
+   "id": "hukd-pc-robocop-rogue-city-collection-both-games-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Robocop: Rogue City Collection (Both Games, All DLC) - [PC Steam] Sold by KeyVer",
+   "store": "Eneba",
+   "url": "https://www.hotukdeals.com/deals/robocop-rogue-city-collection-both-games-all-dlc-pc-steam-sold-by-keyverse-w-code-5077684?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=robocop-rogue-city-collection-both-games-all-dlc-pc-steam-sold-by-keyverse-w-code-5077684",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £1.90 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-x4-foundations-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "X4: Foundations (PC Steam)",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/x4-foundations-pc-steam-ps399-at-steam-90-off-was-ps3999-5075754?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=x4-foundations-pc-steam-ps399-at-steam-90-off-was-ps3999-5075754",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/392160/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/392160/header.jpg"
   },
   {
    "id": "cs-chorus-2026-12",
@@ -7190,7 +7472,7 @@
    "game": "Genshin Impact",
    "name": "240 Primogems",
    "url": "https://www.prydwen.gg/genshin-impact/codes",
-   "note": "9 active codes. Auto-checked daily.",
+   "note": "8 active codes. Auto-checked daily.",
    "codes": [
     {
      "code": "HAPPYNEWYEAR",
@@ -7238,12 +7520,6 @@
      "code": "ANASTASYA",
      "gives": "Mora ×20000, Hero's Wit ×2",
      "url": "https://genshin.hoyoverse.com/en/gift?code=ANASTASYA",
-     "type": "new"
-    },
-    {
-     "code": "GS73XIABBB",
-     "gives": "Mora ×30000, Hero's Wit ×3",
-     "url": "https://genshin.hoyoverse.com/en/gift?code=GS73XIABBB",
      "type": "new"
     }
    ],
