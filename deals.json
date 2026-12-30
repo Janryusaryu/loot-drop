@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-29T22:40:16Z",
+ "checked": "2026-12-30T03:27:30Z",
  "freeWorth": {
-  "count": 124,
-  "gbp": 450
+  "count": 123,
+  "gbp": 448
  },
  "items": [
   {
@@ -19,7 +19,8 @@
    "top": true,
    "genres": [
     "Strategy"
-   ]
+   ],
+   "was": "~£19.58"
   },
   {
    "id": "epic-mystery-game-15-holiday-sale-2026-2026-12",
@@ -64,22 +65,6 @@
    "img": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
    "ends": "2027-01-02T23:59:00.000Z",
-   "genres": [
-    "Indie"
-   ]
-  },
-  {
-   "id": "gp-3915",
-   "cat": "game",
-   "kind": "free",
-   "name": "The Seven Enchantments",
-   "store": "Epic",
-   "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
-   "note": "Explore a cursed village today!",
-   "was": "~£7.82",
-   "img": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
-   "wideImg": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
-   "ends": "2026-12-29T23:59:00.000Z",
    "genres": [
     "Indie"
    ]
@@ -506,6 +491,253 @@
    "genres": [
     "Indie"
    ]
+  },
+  {
+   "id": "hukd-switch-five-nights-at-freddy-s-into-the-pit-nin-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Five Nights at Freddy's - Into the Pit - Nintendo Switch",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/five-nights-at-freddys-into-the-pit-nintendo-switch-5077246?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=five-nights-at-freddys-into-the-pit-nintendo-switch-5077246",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £14.95 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_FiveNightsAtFreddysIntoThePit_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_FiveNightsAtFreddysIntoThePit_image500w.jpg"
+  },
+  {
+   "id": "hukd-xbox-aliens-fireteam-elite-pc-steam-aliens-fi-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Aliens: Fireteam Elite - PC Steam / Aliens: Fireteam Elite - Xbox One & Xbox Ser",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/aliens-fireteam-elite-into-the-hive-edition-ps589-pc-steam-aliens-fireteam-elite-xbox-one-xbox-series-xs-ps469-5077242?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=aliens-fireteam-elite-into-the-hive-edition-ps589-pc-steam-aliens-fireteam-elite-xbox-one-xbox-series-xs-ps469-5077242",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.79 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-kenshi-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Kenshi PC / STEAM",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/kenshi-pc-steam-5077224?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=kenshi-pc-steam-5077224",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233860/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233860/header.jpg"
+  },
+  {
+   "id": "hukd-pc-block-bash-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Block Bash PC / STEAM",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/block-bash-pc-steam-5077223?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=block-bash-pc-steam-5077223",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £0.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://cdn.fanatical.com/production/product/400x225/ad334022-a693-452c-b16d-e2fc164aed0f.jpeg",
+   "wideImg": "https://cdn.fanatical.com/production/product/400x225/ad334022-a693-452c-b16d-e2fc164aed0f.jpeg"
+  },
+  {
+   "id": "hukd-ps-windswept-nintendo-switch-game-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Windswept Nintendo Switch Game",
+   "store": "Argos",
+   "url": "https://www.hotukdeals.com/deals/windswept-for-nintendo-switch-physical-cart-5077216?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=windswept-for-nintendo-switch-physical-cart-5077216",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1660960/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1660960/header.jpg"
+  },
+  {
+   "id": "hukd-switch-taito-milestones-nintendo-switch-game-w--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Taito Milestones (Nintendo Switch Game) W/Code @ Rarewaves Outlet",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/taito-milestones-nintendo-switch-nintendo-switch-5077211?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=taito-milestones-nintendo-switch-nintendo-switch-5077211",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £13.28 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/1x1_NSwitch_TAITOMilestones_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/2x1_NSwitch_TAITOMilestones_image500w.jpg"
+  },
+  {
+   "id": "hukd-switch-cave-story-nintendo-switch-game-pegi-12-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Cave Story+ (Nintendo Switch Game) - PEGI 12",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/cave-story-nintendo-switch-5077205?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=cave-story-nintendo-switch-5077205",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.90 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Adventure"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200900/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200900/header.jpg"
+  },
+  {
+   "id": "hukd-switch-ikaruga-nintendo-switch-game-pegi-7-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Ikaruga (Nintendo Switch Game) - PEGI 7",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/ikaruga-nintendo-switch-5077198?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ikaruga-nintendo-switch-5077198",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £4.45 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253750/header.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253750/header.jpg"
+  },
+  {
+   "id": "hukd-switch-discounty-nintendo-switch-game-w-code-ra-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Discounty (Nintendo Switch Game) W/Code @ Rarewaves Outlet",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/discounty-nintendo-switch-game-5077191?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=discounty-nintendo-switch-game-5077191",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £16.77 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/discounty/1x1_Discounty_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/discounty/2x1_Discounty_image500w.jpg"
+  },
+  {
+   "id": "hukd-switch-golden-tee-arcade-classics-switch-ninten-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Golden Tee Arcade Classics - Switch (Nintendo Switch Game) W/Code @ Rarewaves Ou",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/golden-tee-arcade-classics-switch-nintendo-switch-5077190?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=golden-tee-arcade-classics-switch-nintendo-switch-5077190",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £16.52 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/goldenteearcadeclassics/1x1_GoldenTeeArcadeClassics_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/goldenteearcadeclassics/2x1_GoldenTeeArcadeClassics_image500w.jpg"
+  },
+  {
+   "id": "hukd-switch-lost-sphear-nintendo-switch-game-nintend-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Lost Sphear Nintendo Switch Game (Nintendo Switch Game) W/Code @ Rarewaves Outle",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/lost-sphear-nintendo-switch-game-5077189?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lost-sphear-nintendo-switch-game-5077189",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £16.52 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/SQ_NSwitch_LostSphear_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_LostSphear_image500w.jpg"
+  },
+  {
+   "id": "hukd-switch-neo-the-world-ends-with-you-nintendo-swi-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Neo: The World Ends with You (Nintendo Switch Game) W/Code @ Rarewaves Outlet",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/neo-the-world-ends-with-you-nintendo-switch-new-5077185?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=neo-the-world-ends-with-you-nintendo-switch-new-5077185",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £16.52 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647550/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647550/header.jpg"
+  },
+  {
+   "id": "hukd-pc-star-trek-voyager-across-the-unknown-pc--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Star Trek: Voyager - Across the Unknown - PC / Steam",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/star-trek-voyager-across-the-unknown-pc-steam-5077183?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=star-trek-voyager-across-the-unknown-pc-steam-5077183",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £11.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2643390/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2643390/header.jpg"
+  },
+  {
+   "id": "hukd-ps-earthion-ps5-game-sold-by-retro-games-eu-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Earthion - PS5 Game - Sold by Retro Games Europe / FBA",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/earthion-ps5-game-5063370?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=earthion-ps5-game-5063370",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £21",
+   "verified": false,
+   "priceNote": "Spotted at £19.34 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3597580/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3597580/header.jpg"
   },
   {
    "id": "switch-smash-buddies-tennis-2026-12",
@@ -6994,18 +7226,6 @@
    "ends": "2027-01-07T23:59:00.000Z",
    "img": "https://www.gamerpower.com/offers/1b/epicextras2026.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/epicextras2026.jpg"
-  },
-  {
-   "id": "gp-loot-3868",
-   "cat": "money",
-   "kind": "free",
-   "game": "Steam",
-   "name": "3on3 FreeStyle: 10th Anniversary Memory Pack Steam",
-   "url": "https://www.gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-pack-steam-giveaway",
-   "note": "Score 3on3 FreeStyle - 10th Anniversary Memory Pack (DLC) for free on Steam and unlock cool gear!",
-   "ends": "2026-12-29T23:59:00.000Z",
-   "img": "https://www.gamerpower.com/offers/1b/6b11719c6b265.jpg",
-   "wideImg": "https://www.gamerpower.com/offers/1b/6b11719c6b265.jpg"
   },
   {
    "id": "gp-loot-3656",
