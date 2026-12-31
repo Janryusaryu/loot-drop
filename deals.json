@@ -1,26 +1,42 @@
 {
- "checked": "2026-12-31T12:59:22Z",
+ "checked": "2026-12-31T22:37:22Z",
  "freeWorth": {
   "count": 120,
-  "gbp": 453
+  "gbp": 460
  },
  "items": [
   {
-   "id": "epic-another-crab-s-treasure-2026-12",
+   "id": "epic-payday-3-2026-12",
    "cat": "game",
    "kind": "free",
-   "name": "Another Crab's Treasure",
+   "name": "PAYDAY 3",
    "store": "Epic",
-   "url": "https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46",
+   "url": "https://store.epicgames.com/en-US/p/payday-3",
    "note": "Free to keep on Epic Games Store.",
-   "ends": "2026-12-31T16:00:00.000Z",
-   "img": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-1n70t.jpg",
-   "wideImg": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
+   "ends": "2027-01-07T16:00:00.000Z",
+   "img": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-1vuqg.jpg",
+   "wideImg": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
    "top": true,
    "genres": [
+    "Shooter"
+   ]
+  },
+  {
+   "id": "gp-3924",
+   "cat": "game",
+   "kind": "free",
+   "platform": "mobile",
+   "name": "Mark of the Deep",
+   "store": "Epic Mobile",
+   "url": "https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway",
+   "note": "Mark of the Deep is a hand-drawn isometric soulslike metroidvania and the Mobile version is free on the Epic Games Stor",
+   "was": "~£15.73",
+   "img": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg",
+   "ends": "2027-01-07T23:59:00.000Z",
+   "genres": [
     "Indie"
-   ],
-   "was": "~£23.60"
+   ]
   },
   {
    "id": "gp-3921",
@@ -36,21 +52,6 @@
    "ends": "2027-01-02T23:59:00.000Z",
    "genres": [
     "Adventure"
-   ]
-  },
-  {
-   "id": "epic-mystery-game-15-holiday-sale-2026-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "Mystery Game 15 - Holiday Sale 2026",
-   "store": "Epic",
-   "url": "https://store.epicgames.com/en-US/free-games",
-   "note": "24 hours only.",
-   "starts": "2026-12-30T16:00:00.000Z",
-   "ends": "2026-12-31T16:00:00.000Z",
-   "art": "mystery",
-   "genres": [
-    "Indie"
    ]
   },
   {
@@ -504,6 +505,294 @@
    "art": "corridor",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1781890/header.jpg",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "switch-pawfect-pet-paradise-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "PAWfect Pet Paradise",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/PAWfect-Pet-Paradise-2804218.html",
+   "note": "96% off on UK eShop. Switch deal.",
+   "price": "£1.49",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£33.99",
+   "genres": [
+    "Strategy",
+    "Puzzle"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/pawfectpetparadise/1x1_PawfectPetParadise_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/pawfectpetparadise/2x1_PawfectPetParadise_image500w.jpg"
+  },
+  {
+   "id": "hukd-pc-outlast-2-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Outlast 2 - PC/Steam",
+   "store": "Greenman Gaming",
+   "url": "https://www.hotukdeals.com/deals/outlast-2-steam-5078907?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=outlast-2-steam-5078907",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.68 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Horror"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/414700/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/414700/header.jpg"
+  },
+  {
+   "id": "hukd-pc-alan-wake-2-pc-game-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Alan Wake 2 - PC Game",
+   "store": "Epic Games",
+   "url": "https://www.hotukdeals.com/deals/alan-wake-2-epic-5078903?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=alan-wake-2-epic-5078903",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £11.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Horror"
+   ]
+  },
+  {
+   "id": "hukd-pc-indika-deluxe-edition-pc-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Indika: Deluxe Edition - PC Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/indika-deluxe-edition-pc-key-5078888?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=indika-deluxe-edition-pc-key-5078888",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £4.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-esoteric-ebb-rpg-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Esoteric Ebb RPG PC/Steam",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/esoteric-ebb-rpg-pcsteam-5078874?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=esoteric-ebb-rpg-pcsteam-5078874",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ]
+  },
+  {
+   "id": "hukd-pc-turbo-hatchback-time-attack-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Turbo Hatchback Time Attack PC/Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/turbo-hatchback-time-attack-pcsteam-5078870?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=turbo-hatchback-time-attack-pcsteam-5078870",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.59 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4488590/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4488590/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-resident-evil-raccoon-city-edition-re2-r-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Resident Evil Raccoon City Edition [RE2 + RE3 Remake Bundle] (Xbox One / Xbox Se",
+   "store": "Eneba",
+   "url": "https://www.hotukdeals.com/deals/resident-evil-raccoon-city-edition-re2-re3-remake-bundle-xbox-one-xbox-series-xssold-by-neokey-w-code-5078860?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=resident-evil-raccoon-city-edition-re2-re3-remake-bundle-xbox-one-xbox-series-xssold-by-neokey-w-code-5078860",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £7.81 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Horror"
+   ]
+  },
+  {
+   "id": "hukd-pc-yakuza-kiwami-3-dark-ties-pc-europe-uk-k-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Yakuza Kiwami 3 & Dark Ties PC (Europe & UK) Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/yakuza-kiwami-3-dark-ties-pc-europe-uk-key-5078856?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=yakuza-kiwami-3-dark-ties-pc-europe-uk-key-5078856",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £12.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Action"
+   ]
+  },
+  {
+   "id": "hukd-pc-resident-evil-raccoon-city-edition-re-2--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Resident Evil: Raccoon City Edition [RE 2 Remake + RE 3 Remake BUNDLE] (PC Steam",
+   "store": "Eneba",
+   "url": "https://www.hotukdeals.com/deals/resident-evil-raccoon-city-edition-re-2-remake-re-3-remake-bundle-pc-steam-sold-by-cdkeynogap-w-code-5078855?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=resident-evil-raccoon-city-edition-re-2-remake-re-3-remake-bundle-pc-steam-sold-by-cdkeynogap-w-code-5078855",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.75 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Horror"
+   ]
+  },
+  {
+   "id": "hukd-xbox-mass-effect-legendary-edition-xbox-one-x-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Mass Effect Legendary Edition (Xbox One / Xbox Series X|S) sold by Safe_purchase",
+   "store": "Eneba",
+   "url": "https://www.hotukdeals.com/deals/mass-effect-legendary-edition-xbox-one-xbox-series-xs-sold-by-safe-purchase-w-code-5078853?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=mass-effect-legendary-edition-xbox-one-xbox-series-xs-sold-by-safe-purchase-w-code-5078853",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £4.88 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ]
+  },
+  {
+   "id": "hukd-pc-remains-of-yith-lovecraftian-adventure-g-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Remains of Yith (Lovecraftian adventure game) PC/Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/reamins-of-yith-lovecraftian-adventure-game-pcsteam-5078836?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=reamins-of-yith-lovecraftian-adventure-game-pcsteam-5078836",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.54 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Adventure"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3507420/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3507420/header.jpg"
+  },
+  {
+   "id": "hukd-pc-probably-stolen-cyberpunk-shopkeeper-pc--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Probably Stolen (Cyberpunk Shopkeeper) PC/Steam",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/probably-stolen-cyberpunk-shopkeeper-pcsteam-5078832?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=probably-stolen-cyberpunk-shopkeeper-pcsteam-5078832",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4348910/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4348910/header.jpg"
+  },
+  {
+   "id": "hukd-pc-bioshock-the-collection-steam-key-europe-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Bioshock: The Collection Steam Key EUROPE - W/Code sold by ultimate choice",
+   "store": "Eneba",
+   "url": "https://www.hotukdeals.com/deals/bioshock-the-collection-steam-key-europe-sold-by-ultimate-choice-5078829?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=bioshock-the-collection-steam-key-europe-sold-by-ultimate-choice-5078829",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £4.29 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Shooter"
+   ]
+  },
+  {
+   "id": "hukd-pc-sandman-2d-puzzle-platformer-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Sandman (2D Puzzle Platformer) PC/Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/sandman-2d-puzzle-platformer-pcsteam-5078827?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=sandman-2d-puzzle-platformer-pcsteam-5078827",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.23 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Puzzle"
+   ]
+  },
+  {
+   "id": "hukd-pc-hollow-knight-silksong-pc-steam-steam-de-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Hollow Knight: Silksong - PC Steam / Steam Deck",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/hollow-knight-silksong-pc-steam-steam-deck-5078791?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=hollow-knight-silksong-pc-steam-steam-deck-5078791",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £9.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-xbox-hollow-knight-silksong-xbox-one-xbox-ser-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Hollow Knight: Silksong (Xbox One / Xbox Series X|S / PC) W/Code sold by Ultimat",
+   "store": "Eneba",
+   "url": "https://www.hotukdeals.com/deals/hollow-knight-silksong-xbox-one-xbox-series-xs-pc-sold-by-ultimate-choice-w-code-5078790?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=hollow-knight-silksong-xbox-one-xbox-series-xs-pc-sold-by-ultimate-choice-w-code-5078790",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.82 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-pc-steam-tomb-raider-definitive-survivor-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "[PC-Steam] Tomb Raider Definitive Survivor Trilogy - PEGI 18",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/pc-steam-tomb-raider-definitive-survivor-trilogy-pegi-18-5078727?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=pc-steam-tomb-raider-definitive-survivor-trilogy-pegi-18-5078727",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.97 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Action"
+   ],
+   "img": "https://images.gog-statics.com/c93c312826466748daef748759e7e151d4f436a75d4fb7deef1a883bf0c1dab7_product_tile_117h.webp",
+   "wideImg": "https://images.gog-statics.com/c93c312826466748daef748759e7e151d4f436a75d4fb7deef1a883bf0c1dab7_product_tile_117h.webp"
+  },
+  {
+   "id": "hukd-pc-sistema-microwave-soup-mug-656-ml-microw-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Sistema Microwave Soup Mug | 656 ml | Microwave Food Container with Steam Releas",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/sistema-microwave-soup-mug-656-ml-microwave-food-container-with-steam-release-5078899?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=all&amp;utm_content=sistema-microwave-soup-mug-656-ml-microwave-food-container-with-steam-release-5078899",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.87 on HotUKDeals UK. Check store for live price.",
    "genres": [
     "Indie"
    ]
@@ -3449,9 +3738,9 @@
    "store": "Argos",
    "url": "https://www.hotukdeals.com/deals/grand-theft-auto-the-trilogy-the-definitive-edition-nintendo-switch-switch-2-compatible-code-in-box-5075647?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=grand-theft-auto-the-trilogy-the-definitive-edition-nintendo-switch-switch-2-compatible-code-in-box-5075647",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "Under £21",
+   "price": "Under £15",
    "verified": false,
-   "priceNote": "Spotted at £19.99 on HotUKDeals UK. Check store for live price.",
+   "priceNote": "Spotted at £13.54 on HotUKDeals UK. Check store for live price.",
    "genres": [
     "Indie"
    ],
@@ -7326,9 +7615,9 @@
    "store": "Loaded",
    "url": "https://www.hotukdeals.com/deals/no-mans-sky-pcsteam-5074426?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=no-mans-sky-pcsteam-5074426",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "Under £13",
+   "price": "Under £15",
    "verified": false,
-   "priceNote": "Spotted at £11.49 on HotUKDeals UK. Check store for live price.",
+   "priceNote": "Spotted at £11.99 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275850/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275850/header.jpg",
@@ -7688,7 +7977,7 @@
    "note": "Spotted on HotUKDeals UK.",
    "price": "Under £15",
    "verified": false,
-   "priceNote": "Spotted at £13.99 on HotUKDeals UK. Check store for live price.",
+   "priceNote": "Spotted at £12.43 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "genres": [
     "Indie"
@@ -7785,7 +8074,7 @@
    "game": "Genshin Impact",
    "name": "240 Primogems",
    "url": "https://www.prydwen.gg/genshin-impact/codes",
-   "note": "8 active codes. Auto-checked daily.",
+   "note": "7 active codes. Auto-checked daily.",
    "codes": [
     {
      "code": "HAPPYNEWYEAR",
@@ -7797,12 +8086,6 @@
      "code": "TSARITSA",
      "gives": "Primogem ×30, Mora ×20000",
      "url": "https://genshin.hoyoverse.com/en/gift?code=TSARITSA",
-     "type": "new"
-    },
-    {
-     "code": "AMONGSNEZHNAYA",
-     "gives": "Mora ×20000, Hero's Wit ×3",
-     "url": "https://genshin.hoyoverse.com/en/gift?code=AMONGSNEZHNAYA",
      "type": "new"
     },
     {
