@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T03:38:58Z",
+ "checked": "2026-12-31T12:59:22Z",
  "freeWorth": {
   "count": 120,
   "gbp": 453
@@ -507,6 +507,251 @@
    "genres": [
     "Indie"
    ]
+  },
+  {
+   "id": "hukd-ps-ravenswatch-ps5-ps4-standard-edition-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Ravenswatch (PS5/PS4) - Standard Edition",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/ravenswatch-ps5ps4-standard-edition-5078531?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ravenswatch-ps5ps4-standard-edition-5078531",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £7.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2071280/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2071280/header.jpg"
+  },
+  {
+   "id": "hukd-pc-the-deus-ex-collection-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "The Deus Ex Collection - PC/Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/the-deus-ex-collection-pcsteam-5078475?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-deus-ex-collection-pcsteam-5078475",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £7.78 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-switch-lego-horizon-adventures-nintendo-switch-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "LEGO Horizon Adventures - Nintendo Switch",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/lego-horizon-adventures-switch-eshop-5078472?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lego-horizon-adventures-switch-eshop-5078472",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2428810/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2428810/header.jpg"
+  },
+  {
+   "id": "hukd-ps-the-tag-along-obsession-ps5-with-ps-plus-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "THE TAG-ALONG OBSESSION (PS5) with PS Plus",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/the-tag-along-obsession-ps5-with-ps-plus-5078460?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-tag-along-obsession-ps5-with-ps-plus-5078460",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £7.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-shinobi-art-of-vengeance-pc-steam-steam--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "SHINOBI: Art of Vengeance (PC Steam / Steam Deck) w/ code. Sold by Cdkeynogap",
+   "store": "Eneba",
+   "url": "https://www.hotukdeals.com/deals/shinobi-art-of-vengeance-pc-steam-steam-deck-sold-by-cdkeynogap-w-code-5078452?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=shinobi-art-of-vengeance-pc-steam-steam-deck-sold-by-cdkeynogap-w-code-5078452",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.46 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-star-wars-galactic-racer-pc-steam-steam--2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Star Wars: Galactic Racer (PC Steam / Steam Deck) w/ code. Sold by AJZ Keys",
+   "store": "Eneba",
+   "url": "https://www.hotukdeals.com/deals/star-wars-galactic-racer-pc-steam-steam-deck-sold-by-ajz-keys-w-code-5078443?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=star-wars-galactic-racer-pc-steam-steam-deck-sold-by-ajz-keys-w-code-5078443",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £21",
+   "verified": false,
+   "priceNote": "Spotted at £19.54 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Action"
+   ]
+  },
+  {
+   "id": "hukd-pc-ghost-of-tsushima-director-s-cut-pc-stea-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Ghost of Tsushima DIRECTOR'S CUT (PC Steam) w/ code. Sold by Digital Imperium",
+   "store": "Eneba",
+   "url": "https://www.hotukdeals.com/deals/ghost-of-tsushima-directors-cut-pc-steam-sold-by-digital-imperium-w-code-5078432?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ghost-of-tsushima-directors-cut-pc-steam-sold-by-digital-imperium-w-code-5078432",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £17.53 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-days-gone-pc-steam-steam-deck-w-code-sol-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Days Gone (PC Steam / Steam Deck) w/ code. Sold by KeyVerse",
+   "store": "Eneba",
+   "url": "https://www.hotukdeals.com/deals/days-gone-pc-steam-steam-deck-sold-by-keyverse-w-code-5078424?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=days-gone-pc-steam-steam-deck-sold-by-keyverse-w-code-5078424",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £7.69 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-the-thaumaturge-deluxe-edition-pc-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "The Thaumaturge - Deluxe Edition PC Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/the-thaumaturge-deluxe-edition-pc-key-5078394?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-thaumaturge-deluxe-edition-pc-key-5078394",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-the-thaumaturge-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "The Thaumaturge - PC Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/the-thaumaturge-steam-5078391?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-thaumaturge-steam-5078391",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £2.95 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1684350/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1684350/header.jpg"
+  },
+  {
+   "id": "hukd-pc-control-ultimate-edition-alan-wake-origi-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Control Ultimate Edition + Alan Wake Origins Bundle",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/control-ultimate-edition-alan-wake-origins-bundle-5078384?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=control-ultimate-edition-alan-wake-origins-bundle-5078384",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.11 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Horror"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/header.jpg"
+  },
+  {
+   "id": "hukd-ps-arc-raiders-standard-edition-ps5-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "ARC Raiders - Standard Edition (PS5)",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/arc-raiders-ps5-50-off-in-january-sale-ends-8th-jan-5078377?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=arc-raiders-ps5-50-off-in-january-sale-ends-8th-jan-5078377",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £17.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1808500/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1808500/header.jpg"
+  },
+  {
+   "id": "hukd-pc-hogwarts-legacy-digital-deluxe-edition-p-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Hogwarts Legacy Digital Deluxe Edition PC Steam Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/loaded-hogwarts-legacy-digital-deluxe-edition-pc-steam-key-5078299?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=loaded-hogwarts-legacy-digital-deluxe-edition-pc-steam-key-5078299",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £4.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ]
+  },
+  {
+   "id": "hukd-switch-need-for-speed-hot-pursuit-remastered-ni-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Need for Speed Hot Pursuit Remastered - Nintendo Switch",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/need-for-speed-hot-pursuit-remastered-nintendo-switch-5078170?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=need-for-speed-hot-pursuit-remastered-nintendo-switch-5078170",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Racing"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1328660/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1328660/header.jpg"
+  },
+  {
+   "id": "hukd-switch-burnout-paradise-remastered-nintendo-swi-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Burnout Paradise Remastered - Nintendo Switch",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/burnout-paradise-remastered-nintendo-switch-5078171?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=burnout-paradise-remastered-nintendo-switch-5078171",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £4.24 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Racing"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238080/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238080/header.jpg"
   },
   {
    "id": "hukd-pc-the-empty-halls-on-steam-pc-2026-12",
@@ -4436,9 +4681,9 @@
    "store": "Loaded",
    "url": "https://www.hotukdeals.com/deals/tunic-steampc-key-5072804?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=tunic-steampc-key-5072804",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "Under £5",
+   "price": "Under £10",
    "verified": false,
-   "priceNote": "Spotted at £4.29 on HotUKDeals UK. Check store for live price.",
+   "priceNote": "Spotted at £5.79 on HotUKDeals UK. Check store for live price.",
    "tier": "u5",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553420/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553420/header.jpg",
@@ -7192,9 +7437,9 @@
    "store": "Loaded",
    "url": "https://www.hotukdeals.com/deals/red-dead-redemption-nintendo-switch-switch-2-free-upgrade-to-4k-60fps-5073803?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=red-dead-redemption-nintendo-switch-switch-2-free-upgrade-to-4k-60fps-5073803",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "Under £16",
+   "price": "Under £15",
    "verified": false,
-   "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
+   "priceNote": "Spotted at £13.95 on HotUKDeals UK. Check store for live price.",
    "tier": "u15",
    "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
    "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
@@ -7832,29 +8077,6 @@
    "ends": "2026-12-31T23:59:00.000Z",
    "img": "https://www.gamerpower.com/offers/1b/664f58a123dcd.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/664f58a123dcd.jpg"
-  },
-  {
-   "id": "fan-bundle-movember-charity-bundle-2026-2026-12",
-   "cat": "bundle",
-   "kind": "cheap",
-   "name": "Movember Charity Bundle (2026)",
-   "store": "Fanatical",
-   "url": "https://www.fanatical.com/en/bundle/movember-charity-bundle-2026",
-   "note": "10 official Steam keys to keep forever on Fanatical.",
-   "price": "£8.99",
-   "was": "£220.16",
-   "games": 10,
-   "img": "https://cdn.fanatical.com/production/product/400x225/dea286f9-b20e-4872-a9ec-da43fc243dc7.jpeg",
-   "wideImg": "https://cdn.fanatical.com/production/product/400x225/dea286f9-b20e-4872-a9ec-da43fc243dc7.jpeg",
-   "ends": "2026-12-31T08:00:00.000Z",
-   "tiers": [
-    {
-     "label": "10 games",
-     "price": "£8.99"
-    }
-   ],
-   "verified": true,
-   "priceNote": "Verified Fanatical UK bundle price."
   },
   {
    "id": "fan-bundle-mystery-festive-bundle-2026-12",
