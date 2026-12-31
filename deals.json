@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-30T22:44:14Z",
+ "checked": "2026-12-31T03:38:58Z",
  "freeWorth": {
-  "count": 124,
-  "gbp": 468
+  "count": 120,
+  "gbp": 453
  },
  "items": [
   {
@@ -19,7 +19,8 @@
    "top": true,
    "genres": [
     "Indie"
-   ]
+   ],
+   "was": "~£23.60"
   },
   {
    "id": "gp-3921",
@@ -508,6 +509,73 @@
    ]
   },
   {
+   "id": "hukd-pc-the-empty-halls-on-steam-pc-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "The Empty Halls on Steam/PC",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/the-empty-halls-on-steampc-5078131?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-empty-halls-on-steampc-5078131",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.54 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-payday-3-pc-steam-key-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "PAYDAY 3 (PC / Steam Key)",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/payday-3-pc-steam-key-5078106?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=payday-3-pc-steam-key-5078106",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £9.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Shooter"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1272080/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1272080/header.jpg"
+  },
+  {
+   "id": "hukd-pc-syntherapy-pc-steam-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Syntherapy - (PC/Steam)",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/syntherapy-pcsteam-5078084?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=syntherapy-pcsteam-5078084",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.19 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1077470/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1077470/header.jpg"
+  },
+  {
+   "id": "hukd-switch-saints-row-the-big-purple-package-ninten-2026-12",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Saints Row: The Big Purple Package - Nintendo Switch",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/saints-row-the-big-purple-package-nintendo-switch-5078167?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=all&amp;utm_content=saints-row-the-big-purple-package-nintendo-switch-5078167",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.39 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_SaintsRowTheBigPurplePackage_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_SaintsRowTheBigPurplePackage_image500w.jpg"
+  },
+  {
    "id": "hukd-pc-ikaruga-pc-steam-deck-verified-2026-12",
    "cat": "game",
    "kind": "cheap",
@@ -533,9 +601,9 @@
    "store": "Xbox",
    "url": "https://www.hotukdeals.com/deals/death-stranding-directors-cut-xbox-series-xs-5078017?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=death-stranding-directors-cut-xbox-series-xs-5078017",
    "note": "Spotted on HotUKDeals UK.",
-   "price": "Under £10",
+   "price": "Under £15",
    "verified": false,
-   "priceNote": "Spotted at £8.74 on HotUKDeals UK. Check store for live price.",
+   "priceNote": "Spotted at £9.99 on HotUKDeals UK. Check store for live price.",
    "genres": [
     "Indie"
    ],
