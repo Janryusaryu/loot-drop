@@ -1,10 +1,26 @@
 {
- "checked": "2026-12-31T22:37:22Z",
+ "checked": "2027-01-01T03:44:21Z",
  "freeWorth": {
-  "count": 120,
-  "gbp": 460
+  "count": 113,
+  "gbp": 436
  },
  "items": [
+  {
+   "id": "gp-3096",
+   "cat": "game",
+   "kind": "free",
+   "name": "Madness Inside",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+   "note": "Download Madness Inside for free on Itch.io!",
+   "was": "~£5.51",
+   "img": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
+   "wideImg": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
+   "ends": "2027-12-31T23:59:59.000Z",
+   "genres": [
+    "Puzzle"
+   ]
+  },
   {
    "id": "epic-payday-3-2026-12",
    "cat": "game",
@@ -19,7 +35,8 @@
    "top": true,
    "genres": [
     "Shooter"
-   ]
+   ],
+   "was": "~£23.62"
   },
   {
    "id": "gp-3924",
@@ -136,38 +153,6 @@
    ]
   },
   {
-   "id": "gp-3697",
-   "cat": "game",
-   "kind": "free",
-   "name": "NIGHTBELL",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/nightbell-itch-io-giveaway",
-   "note": "Download NIGHTBELL for free on Itch.io until December 31 2026.",
-   "was": "~£3.12",
-   "img": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
-   "wideImg": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
-   "ends": "2026-12-31T23:59:00.000Z",
-   "genres": [
-    "Indie"
-   ]
-  },
-  {
-   "id": "gp-3676",
-   "cat": "game",
-   "kind": "free",
-   "name": "Dire Echo",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway",
-   "note": "Explore deep space with this giveaway.",
-   "was": "~£4.69",
-   "img": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
-   "wideImg": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
-   "ends": "2026-12-31T23:59:00.000Z",
-   "genres": [
-    "Indie"
-   ]
-  },
-  {
    "id": "gp-3628",
    "cat": "game",
    "kind": "free",
@@ -232,22 +217,6 @@
    ]
   },
   {
-   "id": "gp-3096",
-   "cat": "game",
-   "kind": "free",
-   "name": "Madness Inside",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
-   "note": "Download Madness Inside for free on Itch.io!",
-   "was": "~£5.47",
-   "img": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
-   "wideImg": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
-   "ends": "2026-12-31T23:59:59.000Z",
-   "genres": [
-    "Puzzle"
-   ]
-  },
-  {
    "id": "gp-3595",
    "cat": "game",
    "kind": "free",
@@ -296,23 +265,6 @@
    ]
   },
   {
-   "id": "gp-3909",
-   "cat": "game",
-   "kind": "free",
-   "platform": "mobile",
-   "name": "Calico",
-   "store": "Epic Mobile",
-   "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
-   "note": "Calico is a cozy day-in-the-life sim about rebuilding a cat café.",
-   "was": "~£9.40",
-   "img": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
-   "wideImg": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
-   "ends": "2026-12-31T23:59:00.000Z",
-   "genres": [
-    "Indie"
-   ]
-  },
-  {
    "id": "gp-1482",
    "cat": "game",
    "kind": "free",
@@ -324,22 +276,6 @@
    "img": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
    "was": "~£2.34",
-   "genres": [
-    "Indie"
-   ]
-  },
-  {
-   "id": "gp-3861",
-   "cat": "game",
-   "kind": "free",
-   "name": "Rulebound",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
-   "note": "Score Rulebound for free via itch.io!",
-   "ends": "2026-12-31T23:59:00.000Z",
-   "img": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-   "wideImg": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-   "was": "~£5.47",
    "genres": [
     "Indie"
    ]
@@ -478,23 +414,6 @@
    ]
   },
   {
-   "id": "epic-bunnyhop-2026-12",
-   "cat": "game",
-   "kind": "free",
-   "name": "Bunnyhop",
-   "store": "Epic",
-   "url": "https://gg.deals/freebie/another-surprise-freebie-from-epic-is-here-and-its-hopping-with-bunnies",
-   "note": "Small bunny platformer.",
-   "ends": "2026-12-31T23:59:00Z",
-   "art": "bunny",
-   "img": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-   "wideImg": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-   "was": "~£3.90",
-   "genres": [
-    "Puzzle"
-   ]
-  },
-  {
    "id": "prime-coma-2b-2026-12",
    "cat": "game",
    "kind": "free",
@@ -508,6 +427,231 @@
    "genres": [
     "Indie"
    ]
+  },
+  {
+   "id": "hukd-switch-nine-sols-nintendo-eshop-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Nine Sols Nintendo eShop",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/nine-sols-nintendo-eshop-5079011?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=nine-sols-nintendo-eshop-5079011",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £12.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/ninesols/1x1_NineSols_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/ninesols/2x1_NineSols_image500w.jpg"
+  },
+  {
+   "id": "hukd-pc-monster-boy-and-the-cursed-kingdom-pc-st-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Monster Boy and the Cursed Kingdom - PC Steam",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/monster-boy-and-the-cursed-kingdom-pc-steam-5078992?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=monster-boy-and-the-cursed-kingdom-pc-steam-5078992",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.79 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/449610/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/449610/header.jpg"
+  },
+  {
+   "id": "hukd-pc-lego-city-undercover-pc-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "LEGO CITY Undercover - PC",
+   "store": "ShopTo",
+   "url": "https://www.hotukdeals.com/deals/lego-city-undercover-pc-5078970?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=lego-city-undercover-pc-5078970",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.78 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578330/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578330/header.jpg"
+  },
+  {
+   "id": "hukd-switch-terminator-2d-no-fate-nintendo-switch-ga-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Terminator 2D: NO FATE - Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/terminator-2d-no-fate-nintendo-switch-5078967?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=terminator-2d-no-fate-nintendo-switch-5078967",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £17.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1718460/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1718460/header.jpg"
+  },
+  {
+   "id": "hukd-pc-3-steam-games-delivered-build-your-own-n-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "3 Steam Games Delivered - Build Your Own New Year Bundle (Sniper Elite V2 / Zomb",
+   "store": "Fanatical",
+   "url": "https://www.hotukdeals.com/deals/ps299-for-3-steam-games-delivered-build-your-own-new-year-bundle-sniper-elite-v2-zombie-army-evil-genius-2-at-fanatical-5078964?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ps299-for-3-steam-games-delivered-build-your-own-new-year-bundle-sniper-elite-v2-zombie-army-evil-genius-2-at-fanatical-5078964",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £2.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Shooter"
+   ]
+  },
+  {
+   "id": "hukd-switch-thumper-nintendo-switch-game-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Thumper - Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/thumper-nintendo-switch-5078961?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=thumper-nintendo-switch-5078961",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.19 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/356400/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/356400/header.jpg"
+  },
+  {
+   "id": "hukd-pc-raccoin-coin-pusher-roguelike-pc-steam-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Raccoin: Coin Pusher Roguelike (PC/Steam)",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/raccoin-coin-pusher-roguelike-pcsteam-5078959?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=raccoin-coin-pusher-roguelike-pcsteam-5078959",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £4.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3784030/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3784030/header.jpg"
+  },
+  {
+   "id": "hukd-switch-shinobi-art-of-vengeance-nintendo-switch-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "SHINOBI: Art of Vengeance - Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/shinobi-art-of-vengeance-nintendo-switch-5078956?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=shinobi-art-of-vengeance-nintendo-switch-5078956",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £9.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2361770/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2361770/header.jpg"
+  },
+  {
+   "id": "hukd-switch-serious-sam-collection-trilogy-dlc-ninte-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Serious Sam Collection (Trilogy + DLC) - Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/serious-sam-collection-trilogy-dlc-nintendo-switch-5078951?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=serious-sam-collection-trilogy-dlc-nintendo-switch-5078951",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.69 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_SeriousSamCollection_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_SeriousSamCollection_image500w.jpg"
+  },
+  {
+   "id": "hukd-switch-sonic-x-shadow-generations-digital-delux-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "SONIC X SHADOW GENERATIONS - Digital Deluxe Edition / Standard Edition £11.24 (N",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/sonic-x-shadow-generations-digital-deluxe-edition-standard-edition-ps1124-nintendo-switch-2-5078949?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=sonic-x-shadow-generations-digital-deluxe-edition-standard-edition-ps1124-nintendo-switch-2-5078949",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £13.74 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/1x1_NSwitch_SonicXShadowGenerations_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/2x1_NSwitch_SonicXShadowGenerations_image500w.jpg"
+  },
+  {
+   "id": "hukd-switch-efootball-kick-off-nintendo-switch-2-gam-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "eFootball Kick-Off! - Nintendo Switch 2 Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/efootball-kick-off-nintendo-switch-2-5078947?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=efootball-kick-off-nintendo-switch-2-5078947",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £7.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/efootballkickoff/1x1_EfootballKickOff_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/efootballkickoff/1x1_EfootballKickOff_image500w.jpg"
+  },
+  {
+   "id": "hukd-pc-medal-of-honor-allied-assault-warchest-p-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Medal of Honor: Allied Assault Warchest PC",
+   "store": "GOG",
+   "url": "https://www.hotukdeals.com/deals/medal-of-honor-allied-assault-warchest-5078657?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=medal-of-honor-allied-assault-warchest-5078657",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.95 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-switch-lego-harry-potter-collection-nintendo-sw-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "LEGO Harry Potter Collection - Nintendo Switch Game",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/lego-harry-potter-collection-nintendo-switch-game-5078676?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=lego-harry-potter-collection-nintendo-switch-game-5078676",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £4.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Family & Co-op"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2950340/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2950340/header.jpg"
   },
   {
    "id": "switch-pawfect-pet-paradise-2026-12",
@@ -8348,18 +8492,6 @@
    "ends": "2027-05-27T23:59:00.000Z",
    "img": "https://www.gamerpower.com/offers/1b/6a171b5b30add.jpg",
    "wideImg": "https://www.gamerpower.com/offers/1b/6a171b5b30add.jpg"
-  },
-  {
-   "id": "gp-loot-2856",
-   "cat": "money",
-   "kind": "free",
-   "game": "Steam",
-   "name": "DAVE THE DIVER - Godzilla Content Pack",
-   "url": "https://www.gamerpower.com/open/dave-the-diver-godzilla-content-pack-steam-giveaway",
-   "note": "Grab your free Godzilla DLC for DAVE THE DIVER on Steam!",
-   "ends": "2026-12-31T23:59:00.000Z",
-   "img": "https://www.gamerpower.com/offers/1b/664f58a123dcd.jpg",
-   "wideImg": "https://www.gamerpower.com/offers/1b/664f58a123dcd.jpg"
   },
   {
    "id": "fan-bundle-mystery-festive-bundle-2026-12",
