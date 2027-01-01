@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T03:44:21Z",
+ "checked": "2027-01-01T13:33:18Z",
  "freeWorth": {
   "count": 113,
   "gbp": 436
@@ -429,6 +429,276 @@
    ]
   },
   {
+   "id": "switch-crash-drive-3-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Crash Drive 3",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Crash-Drive-3-1995205.html",
+   "note": "93% off on UK eShop. Switch deal.",
+   "price": "£0.99",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£14.99",
+   "genres": [
+    "Action",
+    "Racing"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_CrashDrive3_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_CrashDrive3_image500w.jpg"
+  },
+  {
+   "id": "switch-puzzle-games-bundle-5-in-1-vol-2-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Puzzle Games Bundle (5 in 1) vol.2",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Puzzle-Games-Bundle-5-in-1-vol-2-2444585.html",
+   "note": "93% off on UK eShop. Switch deal.",
+   "price": "£0.89",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£13.49",
+   "genres": [
+    "Puzzle"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_PuzzleGamesBundle5In1Vol2_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_PuzzleGamesBundle5In1Vol2_image500w.jpg"
+  },
+  {
+   "id": "hukd-xbox-prey-digital-deluxe-edition-xbox-series--2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Prey: Digital Deluxe Edition - Xbox Series X/S & One",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/prey-digital-deluxe-edition-xbox-series-xs-one-5079406?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=prey-digital-deluxe-edition-xbox-series-xs-one-5079406",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £5.89 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://images.greenmangaming.com/dcb14c94823b43fe8bf2f69e848ad0b9/2fcc9562dece49b9adeb2796e9468bda.jpg",
+   "wideImg": "https://images.greenmangaming.com/dcb14c94823b43fe8bf2f69e848ad0b9/2fcc9562dece49b9adeb2796e9468bda.jpg"
+  },
+  {
+   "id": "hukd-ps-dunjungle-premium-edition-ps5-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Dunjungle Premium Edition (PS5)",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/dunjungle-premium-edition-playstation-5-5079346?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=dunjungle-premium-edition-playstation-5-5079346",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £13.14 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-ps-resident-evil-7-biohazard-gold-edition-p-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Resident Evil 7 biohazard Gold Edition - PlayStation 5",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/resident-evil-7-biohazard-gold-edition-playstation-5-5079255?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=resident-evil-7-biohazard-gold-edition-playstation-5-5079255",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £9.97 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Horror"
+   ]
+  },
+  {
+   "id": "hukd-switch-grim-fandango-remastered-nintendo-switch-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Grim Fandango Remastered (Nintendo Switch Game) - PEGI 12",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/grim-fandango-remastered-nintendo-switch-game-pegi-12-5079248?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=grim-fandango-remastered-nintendo-switch-game-pegi-12-5079248",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £2.87 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/316790/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/316790/header.jpg"
+  },
+  {
+   "id": "hukd-pc-outlast-trinity-bundle-pc-steam-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Outlast Trinity Bundle - PC/Steam",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/outlast-trinity-bundle-steam-5079234?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=outlast-trinity-bundle-steam-5079234",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £2.87 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Horror"
+   ]
+  },
+  {
+   "id": "hukd-ps-ps4-ikaruga-pegi-7-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "[PS4] Ikaruga - PEGI 7",
+   "store": "Playstation Store",
+   "url": "https://www.hotukdeals.com/deals/ps4-ikaruga-pegi-7-5079178?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ps4-ikaruga-pegi-7-5079178",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £3.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253750/header.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253750/header.jpg"
+  },
+  {
+   "id": "hukd-pc-song-of-nunu-a-league-of-legends-story-p-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Song of Nunu: A League of Legends Story (PC) - DRM-Free",
+   "store": "GOG",
+   "url": "https://www.hotukdeals.com/deals/song-of-nunu-a-league-of-legends-story-pc-drm-free-gog-winter-sale-ends-3-jan-5079175?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=song-of-nunu-a-league-of-legends-story-pc-drm-free-gog-winter-sale-ends-3-jan-5079175",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.25 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Adventure"
+   ]
+  },
+  {
+   "id": "hukd-pc-ruined-king-a-league-of-legends-story-pc-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Ruined King: A League of Legends Story PC - DRM-Free",
+   "store": "GOG",
+   "url": "https://www.hotukdeals.com/deals/ruined-king-a-league-of-legends-story-pc-drm-free-gog-winter-sale-ends-3-jan-5079164?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=ruined-king-a-league-of-legends-story-pc-drm-free-gog-winter-sale-ends-3-jan-5079164",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £6.25 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Adventure"
+   ]
+  },
+  {
+   "id": "hukd-ps-tomb-raider-iv-vi-remastered-starring-la-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Tomb Raider IV-VI Remastered Starring Lara Croft - PS5",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/tomb-raider-iv-vi-remastered-starring-lara-croft-ps5-5079159?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=tomb-raider-iv-vi-remastered-starring-lara-croft-ps5-5079159",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £14.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Action"
+   ]
+  },
+  {
+   "id": "hukd-xbox-marvel-s-guardians-of-the-galaxy-xbox-on-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Marvel's Guardians of the Galaxy - Xbox One/Series X - Used - w/code Student or ",
+   "store": "musicMagpie",
+   "url": "https://www.hotukdeals.com/deals/marvels-guardians-of-the-galaxy-xbox-oneseries-x-used-wcode-student-or-graduate-beans-5079144?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=marvels-guardians-of-the-galaxy-xbox-oneseries-x-used-wcode-student-or-graduate-beans-5079144",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £11.24 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/header.jpg"
+  },
+  {
+   "id": "hukd-xbox-kingdom-come-deliverance-ii-xbox-series--2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Kingdom Come: Deliverance II Xbox Series X|S (Europe & UK) Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/kingdom-come-deliverance-ii-xbox-series-xs-europe-uk-key-5079085?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=kingdom-come-deliverance-ii-xbox-series-xs-europe-uk-key-5079085",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £17.19 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ]
+  },
+  {
+   "id": "hukd-xbox-arc-raiders-deluxe-edition-xbox-series-x-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "ARC Raiders - Deluxe Edition Xbox Series X|S/PC (Europe & UK) Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/arc-raiders-deluxe-edition-xbox-series-xspc-europe-uk-key-5079080?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=arc-raiders-deluxe-edition-xbox-series-xspc-europe-uk-key-5079080",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £18.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-xbox-mafia-trilogy-xbox-eu-uk-key-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "Mafia: Trilogy Xbox (EU & UK) Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/mafia-trilogy-xbox-eu-uk-key-5079076?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=mafia-trilogy-xbox-eu-uk-key-5079076",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £10",
+   "verified": false,
+   "priceNote": "Spotted at £8.59 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-switch-nine-sols-nintendo-switch-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Nine Sols - Nintendo Switch",
+   "store": "Nintendo eShop",
+   "url": "https://www.hotukdeals.com/deals/nine-sols-nintendo-eshop-5079011?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=nine-sols-nintendo-eshop-5079011",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £12.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1809540/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1809540/header.jpg"
+  },
+  {
    "id": "hukd-switch-nine-sols-nintendo-eshop-2027-01",
    "cat": "game",
    "kind": "cheap",
@@ -683,7 +953,7 @@
    "note": "Spotted on HotUKDeals UK.",
    "price": "Under £2",
    "verified": false,
-   "priceNote": "Spotted at £1.68 on HotUKDeals UK. Check store for live price.",
+   "priceNote": "Spotted at £1.67 on HotUKDeals UK. Check store for live price.",
    "genres": [
     "Horror"
    ],
