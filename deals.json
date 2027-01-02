@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T03:21:31Z",
+ "checked": "2027-01-02T12:05:29Z",
  "freeWorth": {
   "count": 108,
   "gbp": 425
@@ -347,6 +347,247 @@
    "genres": [
     "Indie"
    ]
+  },
+  {
+   "id": "switch-summer-daze-tilly-s-tale-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Summer Daze: Tilly's Tale",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Summer-Daze-Tilly-s-Tale-2391977.html",
+   "note": "93% off on UK eShop. Switch deal.",
+   "price": "£0.89",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£13.49",
+   "genres": [
+    "RPG",
+    "Puzzle"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/1x1_NSwitchDS_SummerDazeTillysTale_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_SummerDazeTillysTale_image500w.jpg"
+  },
+  {
+   "id": "switch-woodle-tree-bundle-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Woodle Tree Bundle",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Woodle-Tree-Bundle-2980002.html",
+   "note": "93% off on UK eShop. Switch deal.",
+   "price": "£1.00",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£14.39",
+   "genres": [
+    "Action",
+    "Puzzle"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/woodletreebundle/1x1_WoodleTreeBundle_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/woodletreebundle/1x1_WoodleTreeBundle_image500w.jpg"
+  },
+  {
+   "id": "switch-the-lego-ninjago-movie-videogame-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "The LEGO NINJAGO Movie Videogame",
+   "store": "Nintendo eShop",
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-LEGO-NINJAGO-Movie-Videogame-1282923.html",
+   "note": "93% off on UK eShop. Switch deal.",
+   "price": "£3.49",
+   "verified": true,
+   "priceNote": "Verified UK eShop price.",
+   "was": "£49.99",
+   "genres": [
+    "Action",
+    "Family & Co-op"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_5/SQ_NSwitch_LegoNinjagoMovieVideoGame_enGB_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_LegoNinjagoMovieVideoGame_image500w.jpg"
+  },
+  {
+   "id": "hukd-switch-rugrats-adventures-in-gameland-switch-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Rugrats Adventures in Gameland - Switch",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/rugrats-adventures-in-gameland-switch-5079952?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=rugrats-adventures-in-gameland-switch-5079952",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £15.48 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2633950/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2633950/header.jpg"
+  },
+  {
+   "id": "hukd-ps-atlus-metaphor-refantazio-ps5-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Atlus Metaphor: ReFantazio (PS5)",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/atlus-metaphor-refantazio-playstation-5-5079928?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=atlus-metaphor-refantazio-playstation-5-5079928",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £21",
+   "verified": false,
+   "priceNote": "Spotted at £19.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-ps-wb-harry-potter-quidditch-champions-delu-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "WB Harry Potter Quidditch Champions Deluxe Edition PS5 | New & Sealed w/ code - ",
+   "store": "eBay",
+   "url": "https://www.hotukdeals.com/deals/wb-harry-potter-quidditch-champions-deluxe-edition-ps5-new-sealed-w-code-5079910?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=wb-harry-potter-quidditch-champions-deluxe-edition-ps5-new-sealed-w-code-5079910",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £2.81 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-xbox-the-witcher-3-wild-hunt-complete-edition-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "xbox",
+   "name": "The Witcher 3: Wild Hunt Complete Edition (Xbox Series X) - Discount at Checkout",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/the-witcher-3-wild-hunt-complete-edition-xbox-series-x-discount-at-checkout-5079895?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-witcher-3-wild-hunt-complete-edition-xbox-series-x-discount-at-checkout-5079895",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £9.44 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ]
+  },
+  {
+   "id": "hukd-ps-bluey-s-happy-snaps-deluxe-edition-ps5-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "ps",
+   "name": "Bluey's Happy Snaps: Deluxe Edition (PS5)",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/blueys-happy-snaps-deluxe-edition-playstation-5-5079894?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=blueys-happy-snaps-deluxe-edition-playstation-5-5079894",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £20",
+   "verified": false,
+   "priceNote": "Spotted at £16.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-fatal-fury-city-of-the-wolves-pc-key-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "FATAL FURY: City of the Wolves PC Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/fatal-fury-city-of-the-wolves-pc-key-5079892?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=fatal-fury-city-of-the-wolves-pc-key-5079892",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.29 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-the-quarry-pc-key-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "The Quarry PC Key",
+   "store": "Loaded",
+   "url": "https://www.hotukdeals.com/deals/the-quarry-pc-key-5079890?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-quarry-pc-key-5079890",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £5",
+   "verified": false,
+   "priceNote": "Spotted at £4.49 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ]
+  },
+  {
+   "id": "hukd-pc-alex-kidd-in-miracle-world-dx-steam-deck-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "Alex Kidd in Miracle World DX (Steam Deck Verified) - PC/Steam",
+   "store": "WinGameStore",
+   "url": "https://www.hotukdeals.com/deals/alex-kidd-in-miracle-world-dx-steam-deck-verified-pcsteam-5079884?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=alex-kidd-in-miracle-world-dx-steam-deck-verified-pcsteam-5079884",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.59 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1333470/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1333470/header.jpg"
+  },
+  {
+   "id": "hukd-pc-the-elder-scrolls-iv-oblivion-game-of-th-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "The Elder Scrolls IV: Oblivion Game of the Year Edition Deluxe - PC/Steam",
+   "store": "Greenman Gaming",
+   "url": "https://www.hotukdeals.com/deals/the-elder-scrolls-iv-oblivion-game-of-the-year-edition-deluxe-pcsteam-5079836?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=the-elder-scrolls-iv-oblivion-game-of-the-year-edition-deluxe-pcsteam-5079836",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £3",
+   "verified": false,
+   "priceNote": "Spotted at £2.69 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "RPG"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/900883/header.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/900883/header.jpg"
+  },
+  {
+   "id": "hukd-switch-capcom-arcade-stadium-bundle-code-in-box-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "platform": "switch",
+   "name": "Capcom Arcade Stadium Bundle - Code In Box (Nintendo Switch Game)",
+   "store": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/capcom-arcade-stadium-bundle-nintendo-switch-game-5079793?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-gaming&amp;utm_content=capcom-arcade-stadium-bundle-nintendo-switch-game-5079793",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £15",
+   "verified": false,
+   "priceNote": "Spotted at £12.99 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Indie"
+   ],
+   "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_CapcomArcadeStadium_image500w.jpg",
+   "wideImg": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_CapcomArcadeStadium_image500w.jpg"
+  },
+  {
+   "id": "hukd-pc-steam-tomb-raider-game-of-the-year-pc-2027-01",
+   "cat": "game",
+   "kind": "cheap",
+   "name": "[Steam] Tomb Raider Game of the Year (PC)",
+   "store": "Steam",
+   "url": "https://www.hotukdeals.com/deals/steam-tomb-raider-game-of-the-year-pc-ps164-was-ps1649-90-5068509?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hot&amp;utm_content=steam-tomb-raider-game-of-the-year-pc-ps164-was-ps1649-90-5068509",
+   "note": "Spotted on HotUKDeals UK.",
+   "price": "Under £2",
+   "verified": false,
+   "priceNote": "Spotted at £1.64 on HotUKDeals UK. Check store for live price.",
+   "genres": [
+    "Action"
+   ],
+   "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/203160/library_600x900.jpg",
+   "wideImg": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/203160/header.jpg"
   },
   {
    "id": "hukd-xbox-the-making-of-karateka-xbox-one-xbox-ser-2027-01",
